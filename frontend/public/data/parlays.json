@@ -6,12 +6,12 @@
     "num_legs": 2,
     "combined_odds": 2.288930892944336,
     "potential_payout": 22.88930892944336,
-    "won": null,
-    "actual_payout": 0.0,
-    "profit": null,
+    "won": true,
+    "actual_payout": 22.88930892944336,
+    "profit": 12.88930892944336,
     "strategy": "parlay_high_confidence_conservative",
-    "settled": false,
-    "settled_at": null,
+    "settled": true,
+    "settled_at": "2026-11-29T20:03:21.743331",
     "legs": [
       {
         "leg_number": 1,
@@ -20,13 +20,13 @@
         "opponent": "Buffalo",
         "moneyline": -192,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
-        "home_team": "Buffalo",
-        "away_team": "Towson",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "won": true,
+        "actual_winner": "Towson",
+        "home_team": "Towson",
+        "away_team": "Buffalo",
+        "home_score": 73,
+        "away_score": 69,
+        "game_status": "Final"
       },
       {
         "leg_number": 2,
@@ -35,13 +35,13 @@
         "opponent": "Monmouth",
         "moneyline": -198,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": true,
+        "actual_winner": "Saint Joseph's",
         "home_team": "Monmouth",
         "away_team": "Saint Joseph's",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 68,
+        "away_score": 79,
+        "game_status": "Final"
       }
     ]
   },
