@@ -1,15 +1,15 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-11-29 14:03:21 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `61f8173`
+**Last Updated**: 2026-11-30 19:08:31 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `7378df6`
 
 ---
 
 ## 🔎 Today Snapshot
 
-- **Games Predicted Today**: 26
-- **Average Confidence**: 71.3%
-- **High (≥70%)**: 15 · **Medium (60-70%)**: 6 · **Other (<60%)**: 5
+- **Games Predicted Today**: 0
+- **Average Confidence**: 0.0%
+- **High (≥70%)**: 0 · **Medium (60-70%)**: 0 · **Other (<60%)**: 0
 
 ### 🏅 Pick Streaks
 
@@ -26,59 +26,13 @@
 | 2025-11-29 | 31 | ✅ | ❌ |
 | 2025-11-30 | 19 | ❌ | ❌ |
 
-### 🎯 High Confidence Picks (≥70%)
-
-| # | Winner | Opponent | Confidence |
-|---|--------|---------|------------|
-| 1 | **Florida State** | West Florida Argonauts | 85.0% |
-| 2 | **Longwood** | Maryland-Eastern Shore | 85.0% |
-| 3 | **Houston** | Queens University | 85.0% |
-| 4 | **Alabama State** | Arkansas Monticello Boll Weevils | 85.0% |
-| 5 | **Grand Canyon Lopes** | Incarnate Word | 85.0% |
-| 6 | **Ohio State** | Lipscomb | 85.0% |
-| 7 | **Samford** | Point | 85.0% |
-| 8 | **Iona** | Bryant | 83.1% |
-| 9 | **Florida Gulf Coast** | LSU New Orleans | 77.4% |
-| 10 | **Texas State** | Nicholls State | 76.2% |
-| 11 | **Oklahoma State** | Tennessee State | 76.2% |
-| 12 | **Stanford Cardinal** | Portland | 76.2% |
-| 13 | **American University** | Hampton | 76.2% |
-| 14 | **Washington** | Norfolk State | 76.2% |
-| 15 | **Kent State Golden Flashes** | Malone Pioneers | 71.0% |
-
-### 📊 Medium Confidence Picks (60–70%)
-
-| # | Winner | Opponent | Confidence |
-|---|--------|---------|------------|
-| 1 | **Western Carolina** | Charlotte | 65.4% |
-| 2 | **Tarleton** | Texas Southern | 65.4% |
-| 3 | **Morehead State** | East Tennessee State | 65.4% |
-| 4 | **South Dakota State Jackrabbits** | Fresno State | 65.4% |
-| 5 | **William & Mary** | James Madison | 62.2% |
-| 6 | **Drake** | North Texas | 62.2% |
-
 ### 👀 Games to Watch
 
-| # | Matchup | Confidence | Note |
-|---|---------|------------|------|
-| 1 | SIU Edwardsville vs UTSA | 52.2% | Toss-Up |
-| 2 | Southern Miss vs Grambling | 52.2% | Toss-Up |
-| 3 | Boise State vs North Dakota State | 52.2% | Toss-Up |
-| 4 | Saint Louis vs South Florida | 52.2% | Toss-Up |
-| 5 | Wyoming vs Eastern Washington | 52.2% | Toss-Up |
-| 6 | North Texas vs Drake | 62.2% |  |
-| 7 | James Madison vs William & Mary | 62.2% |  |
-
-### 📈 Distribution Summary
-
-- Home Teams Favored: 13
-- Away Teams Favored: 13
-- Max Confidence: 85.0%
-- Min Confidence: 52.2%
+*No games available.*
 
 ### 📋 Full Data
 
-[→ View full predictions CSV (390 rows)](data/NCAA_Game_Predictions.csv)
+[→ View full predictions CSV (425 rows)](data/NCAA_Game_Predictions.csv)
 
 ---
 
