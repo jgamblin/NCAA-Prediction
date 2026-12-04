@@ -1,11 +1,11 @@
 [
   {
-    "id": 101,
-    "date": "2026-12-03T00:00:00",
+    "id": 102,
+    "date": "2026-12-04T00:00:00",
     "bet_amount": 10.0,
     "num_legs": 2,
-    "combined_odds": 3.049180269241333,
-    "potential_payout": 30.491804122924805,
+    "combined_odds": 3.023617744445801,
+    "potential_payout": 30.236177444458008,
     "won": null,
     "actual_payout": 0.0,
     "profit": null,
@@ -15,18 +15,64 @@
     "legs": [
       {
         "leg_number": 1,
+        "game_id": "401921099",
+        "bet_team": "Sam Houston State",
+        "opponent": "Rice",
+        "moneyline": -115,
+        "confidence": 0.8500000238418579,
+        "won": null,
+        "actual_winner": null,
+        "home_team": "Rice",
+        "away_team": "Sam Houston State",
+        "home_score": 0,
+        "away_score": 0,
+        "game_status": "Scheduled"
+      },
+      {
+        "leg_number": 2,
+        "game_id": "401920281",
+        "bet_team": "Canisius Golden Griffins",
+        "opponent": "Rider",
+        "moneyline": -162,
+        "confidence": 0.8500000238418579,
+        "won": null,
+        "actual_winner": null,
+        "home_team": "Canisius Golden Griffins",
+        "away_team": "Rider",
+        "home_score": 0,
+        "away_score": 0,
+        "game_status": "Scheduled"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "date": "2026-12-03T00:00:00",
+    "bet_amount": 10.0,
+    "num_legs": 2,
+    "combined_odds": 3.049180269241333,
+    "potential_payout": 30.491804122924805,
+    "won": false,
+    "actual_payout": 0.0,
+    "profit": -10.0,
+    "strategy": "parlay_high_confidence_conservative",
+    "settled": true,
+    "settled_at": "2026-12-04T20:29:01.246239",
+    "legs": [
+      {
+        "leg_number": 1,
         "game_id": "401925068",
         "bet_team": "UT Rio Grande Valley Vaqueros",
         "opponent": "Nicholls State",
         "moneyline": -122,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": true,
+        "actual_winner": "UT Rio Grande Valley Vaqueros",
         "home_team": "Nicholls State",
         "away_team": "UT Rio Grande Valley Vaqueros",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 72,
+        "away_score": 77,
+        "game_status": "Final"
       },
       {
         "leg_number": 2,
@@ -35,13 +81,13 @@
         "opponent": "Elon",
         "moneyline": -148,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": false,
+        "actual_winner": "Elon",
         "home_team": "Elon",
         "away_team": "James Madison",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 78,
+        "away_score": 70,
+        "game_status": "Final"
       }
     ]
   },

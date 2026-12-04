@@ -1,15 +1,15 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-12-03 08:36:37 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `5d68156`
+**Last Updated**: 2026-12-04 14:29:01 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `22d207e`
 
 ---
 
 ## 🔎 Today Snapshot
 
-- **Games Predicted Today**: 29
-- **Average Confidence**: 76.3%
-- **High (≥70%)**: 19 · **Medium (60-70%)**: 7 · **Other (<60%)**: 3
+- **Games Predicted Today**: 21
+- **Average Confidence**: 74.4%
+- **High (≥70%)**: 14 · **Medium (60-70%)**: 3 · **Other (<60%)**: 4
 
 ### 🏅 Pick Streaks
 
@@ -30,59 +30,50 @@
 
 | # | Winner | Opponent | Confidence |
 |---|--------|---------|------------|
-| 1 | **Indiana** | Western Illinois | 85.0% |
-| 2 | **Vermont** | Princeton | 85.0% |
-| 3 | **Central Connecticut** | Mitchell Mariners | 85.0% |
-| 4 | **South Dakota** | North Florida Ospreys | 85.0% |
-| 5 | **Radford** | Virginia Lynchburg | 85.0% |
-| 6 | **James Madison** | Elon | 85.0% |
-| 7 | **Virginia Commonwealth** | Coppin State | 85.0% |
-| 8 | **Fordham** | St. Francis (IL) Fighting Saints | 85.0% |
-| 9 | **UT Rio Grande Valley Vaqueros** | Nicholls State | 85.0% |
-| 10 | **St. Thomas Tommies** | North Central (MN) | 85.0% |
-| 11 | **Wright State** | Milwaukee | 85.0% |
-| 12 | **Cal State Fullerton** | Sacramento State | 85.0% |
-| 13 | **UC Santa Barbara** | Cal State Bakersfield | 85.0% |
-| 14 | **UC Irvine** | UC Riverside | 85.0% |
-| 15 | **Utah Valley** | Long Beach State Beach | 85.0% |
-| 16 | **Washington State** | Southern Illinois | 81.9% |
-| 17 | **Montana** | Northern Arizona | 81.9% |
-| 18 | **California Baptist** | UC San Diego Tritons | 80.9% |
-| 19 | **Eastern Washington** | Portland State | 80.9% |
+| 1 | **Prairie View A&M** | Jarvis Christian | 85.0% |
+| 2 | **Mount St. Mary's** | Niagara Purple | 85.0% |
+| 3 | **Duke** | Harvard | 85.0% |
+| 4 | **Sam Houston State** | Rice | 85.0% |
+| 5 | **Canisius Golden Griffins** | Rider | 85.0% |
+| 6 | **High Point** | Wagner Seahawks | 85.0% |
+| 7 | **Northern Iowa** | Wartburg | 85.0% |
+| 8 | **Hawai'i Rainbow** | Loyola Marymount | 82.3% |
+| 9 | **UConn** | Illinois Fighting | 82.3% |
+| 10 | **Augustana (IL)** | Loyola Chicago | 79.1% |
+| 11 | **Merrimack** | Siena Saints | 79.1% |
+| 12 | **Columbia** | New Haven Chargers | 79.1% |
+| 13 | **Florida A&M Rattlers** | Norfolk State | 79.1% |
+| 14 | **Quinnipiac** | Iona | 77.3% |
 
 ### 📊 Medium Confidence Picks (60–70%)
 
 | # | Winner | Opponent | Confidence |
 |---|--------|---------|------------|
-| 1 | **Idaho** | Northern Colorado | 67.3% |
-| 2 | **Missouri State** | Arkansas State | 67.3% |
-| 3 | **Northern Illinois** | Green Bay | 67.3% |
-| 4 | **UC Davis** | North Dakota State | 67.3% |
-| 5 | **Mission** | Southeast Missouri State | 63.9% |
-| 6 | **Howard** | Grambling | 61.8% |
-| 7 | **Cal State Northridge** | Cal Poly | 61.8% |
+| 1 | **Bradley** | North Texas | 69.0% |
+| 2 | **Seton Hall** | Kansas State | 64.5% |
+| 3 | **Lafayette** | Fairleigh Dickinson | 64.3% |
 
 ### 👀 Games to Watch
 
 | # | Matchup | Confidence | Note |
 |---|---------|------------|------|
-| 1 | Southern Utah Thunderbirds vs Idaho State Bengals | 51.3% | Toss-Up |
-| 2 | Utah Tech vs Weber State | 51.3% | Toss-Up |
-| 3 | Binghamton @ Le Moyne | 52.6% | Toss-Up |
-| 4 | Grambling @ Howard | 61.8% |  |
-| 5 | Cal Poly @ Cal State Northridge | 61.8% |  |
-| 6 | Southeast Missouri State vs Mission | 63.9% |  |
+| 1 | Tennessee State vs Grambling | 50.9% | Toss-Up |
+| 2 | Marist Red Foxes vs Sacred Heart Pioneers | 50.9% | Toss-Up |
+| 3 | Fairfield vs Manhattan | 50.9% | Toss-Up |
+| 4 | Bryant vs Brown | 57.7% | Close |
+| 5 | Fairleigh Dickinson vs Lafayette | 64.3% |  |
+| 6 | Kansas State @ Seton Hall | 64.5% |  |
 
 ### 📈 Distribution Summary
 
-- Home Teams Favored: 12
-- Away Teams Favored: 17
+- Home Teams Favored: 6
+- Away Teams Favored: 15
 - Max Confidence: 85.0%
-- Min Confidence: 51.3%
+- Min Confidence: 50.9%
 
 ### 📋 Full Data
 
-[→ View full predictions CSV (361 rows)](data/NCAA_Game_Predictions.csv)
+[→ View full predictions CSV (349 rows)](data/NCAA_Game_Predictions.csv)
 
 ---
 
