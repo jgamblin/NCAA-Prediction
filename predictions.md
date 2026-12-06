@@ -1,15 +1,15 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-12-06 13:22:45 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `ca98153`
+**Last Updated**: 2026-12-06 14:04:11 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `23bf048`
 
 ---
 
 ## 🔎 Today Snapshot
 
 - **Games Predicted Today**: 18
-- **Average Confidence**: 71.0%
-- **High (≥70%)**: 9 · **Medium (60-70%)**: 6 · **Other (<60%)**: 3
+- **Average Confidence**: 72.5%
+- **High (≥70%)**: 10 · **Medium (60-70%)**: 4 · **Other (<60%)**: 4
 
 ### 🏅 Pick Streaks
 
@@ -35,41 +35,36 @@
 | 3 | **Texas A&M** | Arkansas-Pine Bluff Golden | 85.0% |
 | 4 | **Auburn** | Eastern Kentucky Colonels | 85.0% |
 | 5 | **New Haven Chargers** | Medgar Evers | 85.0% |
-| 6 | **Vanderbilt** | California | 85.0% |
-| 7 | **Tulsa Golden Hurricane** | Missouri State | 85.0% |
-| 8 | **Kansas** | Missouri | 75.4% |
-| 9 | **Murray State** | Georgia Tech | 74.8% |
+| 6 | **Tulsa Golden Hurricane** | Missouri State | 84.8% |
+| 7 | **Vanderbilt** | California | 84.8% |
+| 8 | **Murray State** | Georgia Tech | 75.5% |
+| 9 | **Kansas** | Missouri | 75.5% |
+| 10 | **James Madison** | Longwood | 71.7% |
 
 ### 📊 Medium Confidence Picks (60–70%)
 
 | # | Winner | Opponent | Confidence |
 |---|--------|---------|------------|
-| 1 | **North Carolina** | Butler | 66.2% |
-| 2 | **James Madison** | Longwood | 61.9% |
-| 3 | **Stanford Cardinal** | Pacific | 61.9% |
-| 4 | **North Dakota State** | Washington State | 61.7% |
-| 5 | **Louisiana Tech** | Jacksonville State | 61.7% |
-| 6 | **Life University Running** | West Georgia | 61.7% |
+| 1 | **Brown** | Central Connecticut | 67.1% |
+| 2 | **North Dakota State** | Washington State | 67.1% |
+| 3 | **Louisiana Tech** | Jacksonville State | 67.1% |
+| 4 | **Life University Running** | West Georgia | 67.1% |
 
 ### 👀 Games to Watch
 
 | # | Matchup | Confidence | Note |
 |---|---------|------------|------|
-| 1 | Arkansas State vs Little Rock | 51.4% | Toss-Up |
-| 2 | Tennessee vs NC State | 51.4% | Toss-Up |
-| 3 | Central Connecticut vs Brown | 54.9% | Toss-Up |
-| 4 | Washington State vs North Dakota State | 61.7% |  |
-| 5 | Jacksonville State vs Louisiana Tech | 61.7% |  |
-| 6 | West Georgia vs Life University Running | 61.7% |  |
-| 7 | Pacific @ Stanford Cardinal | 61.9% |  |
-| 8 | Longwood @ James Madison | 61.9% |  |
+| 1 | Little Rock @ Arkansas State | 50.6% | Toss-Up |
+| 2 | Tennessee vs NC State | 51.5% | Toss-Up |
+| 3 | Butler @ North Carolina | 58.2% | Close |
+| 4 | Pacific @ Stanford Cardinal | 58.2% | Close |
 
 ### 📈 Distribution Summary
 
-- Home Teams Favored: 8
-- Away Teams Favored: 10
+- Home Teams Favored: 9
+- Away Teams Favored: 9
 - Max Confidence: 85.0%
-- Min Confidence: 51.4%
+- Min Confidence: 50.6%
 
 ### 📋 Full Data
 
