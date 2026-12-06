@@ -6,12 +6,12 @@
     "num_legs": 2,
     "combined_odds": 3.1011314392089844,
     "potential_payout": 31.011314392089844,
-    "won": null,
-    "actual_payout": 0.0,
-    "profit": null,
+    "won": true,
+    "actual_payout": 31.011314392089844,
+    "profit": 21.011314392089844,
     "strategy": "parlay_high_confidence_conservative",
-    "settled": false,
-    "settled_at": null,
+    "settled": true,
+    "settled_at": "2026-12-06T19:22:45.882702",
     "legs": [
       {
         "leg_number": 1,
@@ -20,13 +20,13 @@
         "opponent": "Cal State Bakersfield",
         "moneyline": -122,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": true,
+        "actual_winner": "Cal State Northridge",
         "home_team": "Cal State Bakersfield",
         "away_team": "Cal State Northridge",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 84,
+        "away_score": 90,
+        "game_status": "Final"
       },
       {
         "leg_number": 2,
@@ -35,13 +35,13 @@
         "opponent": "Troy",
         "moneyline": -142,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": true,
+        "actual_winner": "UAB",
         "home_team": "Troy",
         "away_team": "UAB",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 75,
+        "away_score": 84,
+        "game_status": "Final"
       }
     ]
   },
