@@ -51,29 +51,18 @@
     "correct_predictions": 31,
     "prediction_accuracy": 0.9117646813392639,
     "avg_confidence": 0.7691501536790062,
-    "team_wins": 42,
+    "team_wins": 43,
     "team_losses": 5
-  },
-  {
-    "team_id": "Miami (OH)",
-    "display_name": "Miami (OH)",
-    "conference": null,
-    "predictions_made": 34,
-    "correct_predictions": 31,
-    "prediction_accuracy": 0.9117646813392639,
-    "avg_confidence": 0.8001190651865566,
-    "team_wins": 39,
-    "team_losses": 3
   },
   {
     "team_id": "Michigan State",
     "display_name": "Michigan State",
     "conference": null,
-    "predictions_made": 32,
-    "correct_predictions": 29,
-    "prediction_accuracy": 0.90625,
-    "avg_confidence": 0.7775110024958849,
-    "team_wins": 36,
+    "predictions_made": 33,
+    "correct_predictions": 30,
+    "prediction_accuracy": 0.9090909361839294,
+    "avg_confidence": 0.7797076395063689,
+    "team_wins": 37,
     "team_losses": 9
   },
   {
@@ -88,26 +77,15 @@
     "team_losses": 8
   },
   {
-    "team_id": "St. John's",
-    "display_name": "St. John's",
+    "team_id": "Arizona",
+    "display_name": "Arizona",
     "conference": null,
-    "predictions_made": 37,
-    "correct_predictions": 33,
-    "prediction_accuracy": 0.8918918967247009,
-    "avg_confidence": 0.8006666012712427,
-    "team_wins": 40,
-    "team_losses": 8
-  },
-  {
-    "team_id": "Kansas",
-    "display_name": "Kansas",
-    "conference": null,
-    "predictions_made": 27,
-    "correct_predictions": 24,
+    "predictions_made": 36,
+    "correct_predictions": 32,
     "prediction_accuracy": 0.8888888955116272,
-    "avg_confidence": 0.7695686044516387,
-    "team_wins": 33,
-    "team_losses": 12
+    "avg_confidence": 0.8095507770776749,
+    "team_wins": 45,
+    "team_losses": 5
   },
   {
     "team_id": "Wyoming",
@@ -121,15 +99,15 @@
     "team_losses": 18
   },
   {
-    "team_id": "Arizona",
-    "display_name": "Arizona",
+    "team_id": "Miami (OH)",
+    "display_name": "Miami (OH)",
     "conference": null,
     "predictions_made": 35,
     "correct_predictions": 31,
     "prediction_accuracy": 0.8857142925262451,
-    "avg_confidence": 0.8083950843129839,
-    "team_wins": 44,
-    "team_losses": 5
+    "avg_confidence": 0.7951303482055664,
+    "team_wins": 39,
+    "team_losses": 4
   },
   {
     "team_id": "Central Arkansas",
@@ -176,6 +154,17 @@
     "team_losses": 7
   },
   {
+    "team_id": "St. John's",
+    "display_name": "St. John's",
+    "conference": null,
+    "predictions_made": 38,
+    "correct_predictions": 33,
+    "prediction_accuracy": 0.8684210777282715,
+    "avg_confidence": 0.7999890070212515,
+    "team_wins": 40,
+    "team_losses": 9
+  },
+  {
     "team_id": "Nebraska Cornhuskers",
     "display_name": "Nebraska Cornhuskers",
     "conference": null,
@@ -183,41 +172,41 @@
     "correct_predictions": 26,
     "prediction_accuracy": 0.8666666746139526,
     "avg_confidence": 0.7983260850111643,
-    "team_wins": 37,
+    "team_wins": 38,
     "team_losses": 8
   },
   {
     "team_id": "Michigan",
     "display_name": "Michigan",
     "conference": null,
-    "predictions_made": 36,
-    "correct_predictions": 31,
-    "prediction_accuracy": 0.8611111044883728,
-    "avg_confidence": 0.8071202403969235,
-    "team_wins": 43,
+    "predictions_made": 37,
+    "correct_predictions": 32,
+    "prediction_accuracy": 0.8648648858070374,
+    "avg_confidence": 0.8065710969873376,
+    "team_wins": 44,
     "team_losses": 8
   },
   {
     "team_id": "UNC Wilmington Seahawks",
     "display_name": "UNC Wilmington Seahawks",
     "conference": null,
-    "predictions_made": 28,
-    "correct_predictions": 24,
-    "prediction_accuracy": 0.8571428656578064,
-    "avg_confidence": 0.7946934274264744,
-    "team_wins": 37,
+    "predictions_made": 29,
+    "correct_predictions": 25,
+    "prediction_accuracy": 0.8620689511299133,
+    "avg_confidence": 0.796600551440798,
+    "team_wins": 38,
     "team_losses": 8
   },
   {
-    "team_id": "Saint Mary's",
-    "display_name": "Saint Mary's",
+    "team_id": "Kansas",
+    "display_name": "Kansas",
     "conference": null,
-    "predictions_made": 34,
-    "correct_predictions": 29,
-    "prediction_accuracy": 0.8529411554336548,
-    "avg_confidence": 0.7932859028086943,
-    "team_wins": 36,
-    "team_losses": 9
+    "predictions_made": 28,
+    "correct_predictions": 24,
+    "prediction_accuracy": 0.8571428656578064,
+    "avg_confidence": 0.7600798734596798,
+    "team_wins": 33,
+    "team_losses": 13
   },
   {
     "team_id": "Utah State",
@@ -231,15 +220,15 @@
     "team_losses": 8
   },
   {
-    "team_id": "Stephen F. Austin",
-    "display_name": "Stephen F. Austin",
+    "team_id": "Florida",
+    "display_name": "Florida",
     "conference": null,
     "predictions_made": 33,
     "correct_predictions": 28,
     "prediction_accuracy": 0.8484848737716675,
-    "avg_confidence": 0.8085160237370115,
+    "avg_confidence": 0.8002182263316531,
     "team_wins": 36,
-    "team_losses": 8
+    "team_losses": 10
   },
   {
     "team_id": "Saint Joseph's",
@@ -253,6 +242,17 @@
     "team_losses": 14
   },
   {
+    "team_id": "South Carolina Gamecocks",
+    "display_name": "South Carolina Gamecocks",
+    "conference": null,
+    "predictions_made": 13,
+    "correct_predictions": 11,
+    "prediction_accuracy": 0.8461538553237915,
+    "avg_confidence": 0.7124206194510827,
+    "team_wins": 22,
+    "team_losses": 20
+  },
+  {
     "team_id": "LSU",
     "display_name": "LSU",
     "conference": null,
@@ -262,17 +262,6 @@
     "avg_confidence": 0.7625255768115704,
     "team_wins": 25,
     "team_losses": 17
-  },
-  {
-    "team_id": "Florida",
-    "display_name": "Florida",
-    "conference": null,
-    "predictions_made": 32,
-    "correct_predictions": 27,
-    "prediction_accuracy": 0.84375,
-    "avg_confidence": 0.7986625451594591,
-    "team_wins": 35,
-    "team_losses": 10
   },
   {
     "team_id": "Santa Clara",
@@ -293,19 +282,19 @@
     "correct_predictions": 35,
     "prediction_accuracy": 0.8333333134651184,
     "avg_confidence": 0.8081469365528652,
-    "team_wins": 40,
+    "team_wins": 41,
     "team_losses": 9
   },
   {
-    "team_id": "South Carolina Gamecocks",
-    "display_name": "South Carolina Gamecocks",
+    "team_id": "Duquesne",
+    "display_name": "Duquesne",
     "conference": null,
-    "predictions_made": 12,
-    "correct_predictions": 10,
+    "predictions_made": 18,
+    "correct_predictions": 15,
     "prediction_accuracy": 0.8333333134651184,
-    "avg_confidence": 0.7235458344221115,
-    "team_wins": 21,
-    "team_losses": 20
+    "avg_confidence": 0.7819691797097524,
+    "team_wins": 26,
+    "team_losses": 18
   },
   {
     "team_id": "San Diego Toreros",
@@ -319,15 +308,26 @@
     "team_losses": 24
   },
   {
-    "team_id": "Utah Valley",
-    "display_name": "Utah Valley",
+    "team_id": "Saint Mary's",
+    "display_name": "Saint Mary's",
     "conference": null,
-    "predictions_made": 29,
-    "correct_predictions": 24,
-    "prediction_accuracy": 0.8275862336158752,
-    "avg_confidence": 0.8008038401603699,
-    "team_wins": 31,
-    "team_losses": 12
+    "predictions_made": 35,
+    "correct_predictions": 29,
+    "prediction_accuracy": 0.8285714387893677,
+    "avg_confidence": 0.7890909416334969,
+    "team_wins": 36,
+    "team_losses": 10
+  },
+  {
+    "team_id": "Stephen F. Austin",
+    "display_name": "Stephen F. Austin",
+    "conference": null,
+    "predictions_made": 34,
+    "correct_predictions": 28,
+    "prediction_accuracy": 0.8235294222831726,
+    "avg_confidence": 0.8094759828904096,
+    "team_wins": 36,
+    "team_losses": 9
   },
   {
     "team_id": "Iowa State",
@@ -341,15 +341,37 @@
     "team_losses": 11
   },
   {
-    "team_id": "Duquesne",
-    "display_name": "Duquesne",
+    "team_id": "California",
+    "display_name": "California",
     "conference": null,
-    "predictions_made": 17,
-    "correct_predictions": 14,
-    "prediction_accuracy": 0.8235294222831726,
-    "avg_confidence": 0.7853849319850698,
-    "team_wins": 25,
-    "team_losses": 18
+    "predictions_made": 28,
+    "correct_predictions": 23,
+    "prediction_accuracy": 0.8214285969734192,
+    "avg_confidence": 0.7603186645678112,
+    "team_wins": 31,
+    "team_losses": 15
+  },
+  {
+    "team_id": "Villanova",
+    "display_name": "Villanova",
+    "conference": null,
+    "predictions_made": 33,
+    "correct_predictions": 27,
+    "prediction_accuracy": 0.8181818127632141,
+    "avg_confidence": 0.8020571452198606,
+    "team_wins": 32,
+    "team_losses": 12
+  },
+  {
+    "team_id": "Davidson",
+    "display_name": "Davidson",
+    "conference": null,
+    "predictions_made": 22,
+    "correct_predictions": 18,
+    "prediction_accuracy": 0.8181818127632141,
+    "avg_confidence": 0.7656018788164313,
+    "team_wins": 30,
+    "team_losses": 16
   },
   {
     "team_id": "Georgia Tech",
@@ -360,40 +382,18 @@
     "prediction_accuracy": 0.8181818127632141,
     "avg_confidence": 0.7390692288225348,
     "team_wins": 18,
-    "team_losses": 24
+    "team_losses": 25
   },
   {
-    "team_id": "California",
-    "display_name": "California",
+    "team_id": "Saint Louis",
+    "display_name": "Saint Louis",
     "conference": null,
-    "predictions_made": 27,
-    "correct_predictions": 22,
-    "prediction_accuracy": 0.8148148059844971,
-    "avg_confidence": 0.7569971327428464,
-    "team_wins": 30,
-    "team_losses": 15
-  },
-  {
-    "team_id": "Villanova",
-    "display_name": "Villanova",
-    "conference": null,
-    "predictions_made": 32,
-    "correct_predictions": 26,
-    "prediction_accuracy": 0.8125,
-    "avg_confidence": 0.8029052428901196,
-    "team_wins": 31,
-    "team_losses": 12
-  },
-  {
-    "team_id": "Butler",
-    "display_name": "Butler",
-    "conference": null,
-    "predictions_made": 16,
-    "correct_predictions": 13,
-    "prediction_accuracy": 0.8125,
-    "avg_confidence": 0.7574390135705471,
-    "team_wins": 22,
-    "team_losses": 20
+    "predictions_made": 38,
+    "correct_predictions": 31,
+    "prediction_accuracy": 0.8157894611358643,
+    "avg_confidence": 0.791426807641983,
+    "team_wins": 36,
+    "team_losses": 10
   },
   {
     "team_id": "Charlotte",
@@ -407,37 +407,37 @@
     "team_losses": 19
   },
   {
-    "team_id": "Saint Louis",
-    "display_name": "Saint Louis",
-    "conference": null,
-    "predictions_made": 37,
-    "correct_predictions": 30,
-    "prediction_accuracy": 0.8108108043670654,
-    "avg_confidence": 0.7971702846320899,
-    "team_wins": 35,
-    "team_losses": 10
-  },
-  {
-    "team_id": "Davidson",
-    "display_name": "Davidson",
+    "team_id": "Syracuse Orange",
+    "display_name": "Syracuse Orange",
     "conference": null,
     "predictions_made": 21,
     "correct_predictions": 17,
     "prediction_accuracy": 0.8095238208770752,
-    "avg_confidence": 0.7675876106534686,
-    "team_wins": 29,
-    "team_losses": 16
+    "avg_confidence": 0.7476084601311457,
+    "team_wins": 23,
+    "team_losses": 19
   },
   {
     "team_id": "Tulsa Golden Hurricane",
     "display_name": "Tulsa Golden Hurricane",
     "conference": null,
-    "predictions_made": 35,
-    "correct_predictions": 28,
-    "prediction_accuracy": 0.800000011920929,
-    "avg_confidence": 0.7950418080602374,
-    "team_wins": 37,
+    "predictions_made": 36,
+    "correct_predictions": 29,
+    "prediction_accuracy": 0.8055555820465088,
+    "avg_confidence": 0.7965684251652824,
+    "team_wins": 38,
     "team_losses": 11
+  },
+  {
+    "team_id": "Utah Valley",
+    "display_name": "Utah Valley",
+    "conference": null,
+    "predictions_made": 30,
+    "correct_predictions": 24,
+    "prediction_accuracy": 0.800000011920929,
+    "avg_confidence": 0.7949608445167542,
+    "team_wins": 31,
+    "team_losses": 13
   },
   {
     "team_id": "Grand Canyon Lopes",
@@ -451,39 +451,6 @@
     "team_losses": 13
   },
   {
-    "team_id": "Louisville",
-    "display_name": "Louisville",
-    "conference": null,
-    "predictions_made": 25,
-    "correct_predictions": 20,
-    "prediction_accuracy": 0.800000011920929,
-    "avg_confidence": 0.7665144371986389,
-    "team_wins": 31,
-    "team_losses": 14
-  },
-  {
-    "team_id": "Texas Longhorns",
-    "display_name": "Texas Longhorns",
-    "conference": null,
-    "predictions_made": 20,
-    "correct_predictions": 16,
-    "prediction_accuracy": 0.800000011920929,
-    "avg_confidence": 0.7510642439126969,
-    "team_wins": 31,
-    "team_losses": 15
-  },
-  {
-    "team_id": "Syracuse Orange",
-    "display_name": "Syracuse Orange",
-    "conference": null,
-    "predictions_made": 20,
-    "correct_predictions": 16,
-    "prediction_accuracy": 0.800000011920929,
-    "avg_confidence": 0.74248888194561,
-    "team_wins": 22,
-    "team_losses": 19
-  },
-  {
     "team_id": "Mercer",
     "display_name": "Mercer",
     "conference": null,
@@ -495,15 +462,15 @@
     "team_losses": 19
   },
   {
-    "team_id": "UAB",
-    "display_name": "UAB",
+    "team_id": "Texas Longhorns",
+    "display_name": "Texas Longhorns",
     "conference": null,
     "predictions_made": 20,
     "correct_predictions": 16,
     "prediction_accuracy": 0.800000011920929,
-    "avg_confidence": 0.7705846488475799,
-    "team_wins": 26,
-    "team_losses": 17
+    "avg_confidence": 0.7510642439126969,
+    "team_wins": 32,
+    "team_losses": 15
   },
   {
     "team_id": "Hampton",
@@ -513,7 +480,7 @@
     "correct_predictions": 8,
     "prediction_accuracy": 0.800000011920929,
     "avg_confidence": 0.7208167016506195,
-    "team_wins": 14,
+    "team_wins": 15,
     "team_losses": 28
   },
   {
@@ -528,17 +495,6 @@
     "team_losses": 13
   },
   {
-    "team_id": "Ohio State",
-    "display_name": "Ohio State",
-    "conference": null,
-    "predictions_made": 24,
-    "correct_predictions": 19,
-    "prediction_accuracy": 0.7916666865348816,
-    "avg_confidence": 0.750806545217832,
-    "team_wins": 27,
-    "team_losses": 17
-  },
-  {
     "team_id": "Texas State",
     "display_name": "Texas State",
     "conference": null,
@@ -548,5 +504,49 @@
     "avg_confidence": 0.7541665509343147,
     "team_wins": 31,
     "team_losses": 14
+  },
+  {
+    "team_id": "TCU Horned Frogs",
+    "display_name": "TCU Horned Frogs",
+    "conference": null,
+    "predictions_made": 24,
+    "correct_predictions": 19,
+    "prediction_accuracy": 0.7916666865348816,
+    "avg_confidence": 0.7226170226931572,
+    "team_wins": 32,
+    "team_losses": 14
+  },
+  {
+    "team_id": "Tennessee State",
+    "display_name": "Tennessee State",
+    "conference": null,
+    "predictions_made": 24,
+    "correct_predictions": 19,
+    "prediction_accuracy": 0.7916666865348816,
+    "avg_confidence": 0.7431008319060007,
+    "team_wins": 29,
+    "team_losses": 14
+  },
+  {
+    "team_id": "South Florida",
+    "display_name": "South Florida",
+    "conference": null,
+    "predictions_made": 28,
+    "correct_predictions": 22,
+    "prediction_accuracy": 0.7857142686843872,
+    "avg_confidence": 0.7823581269809178,
+    "team_wins": 33,
+    "team_losses": 12
+  },
+  {
+    "team_id": "Boston College",
+    "display_name": "Boston College",
+    "conference": null,
+    "predictions_made": 14,
+    "correct_predictions": 11,
+    "prediction_accuracy": 0.7857142686843872,
+    "avg_confidence": 0.7244605081421989,
+    "team_wins": 20,
+    "team_losses": 23
   }
 ]

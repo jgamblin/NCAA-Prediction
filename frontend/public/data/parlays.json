@@ -1,5 +1,51 @@
 [
   {
+    "id": 105,
+    "date": "2026-12-13T00:00:00",
+    "bet_amount": 10.0,
+    "num_legs": 2,
+    "combined_odds": 2.427191972732544,
+    "potential_payout": 24.271921157836914,
+    "won": null,
+    "actual_payout": 0.0,
+    "profit": null,
+    "strategy": "parlay_high_confidence_conservative",
+    "settled": false,
+    "settled_at": null,
+    "legs": [
+      {
+        "leg_number": 1,
+        "game_id": "401917571",
+        "bet_team": "McNeese",
+        "opponent": "Loyola Marymount",
+        "moneyline": -146,
+        "confidence": 0.8500000238418579,
+        "won": null,
+        "actual_winner": null,
+        "home_team": "McNeese",
+        "away_team": "Loyola Marymount",
+        "home_score": 0,
+        "away_score": 0,
+        "game_status": "Scheduled"
+      },
+      {
+        "leg_number": 2,
+        "game_id": "401921246",
+        "bet_team": "West Florida Argonauts",
+        "opponent": "Navy",
+        "moneyline": -227,
+        "confidence": 0.8500000238418579,
+        "won": null,
+        "actual_winner": null,
+        "home_team": "West Florida Argonauts",
+        "away_team": "Navy",
+        "home_score": 0,
+        "away_score": 0,
+        "game_status": "Scheduled"
+      }
+    ]
+  },
+  {
     "id": 104,
     "date": "2026-12-12T00:00:00",
     "bet_amount": 10.0,
@@ -24,9 +70,9 @@
         "actual_winner": null,
         "home_team": "Creighton",
         "away_team": "Gonzaga",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 28,
+        "away_score": 28,
+        "game_status": "In Progress"
       },
       {
         "leg_number": 2,
@@ -39,9 +85,9 @@
         "actual_winner": null,
         "home_team": "Little Rock",
         "away_team": "Southern Illinois",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 93,
+        "away_score": 99,
+        "game_status": "Final"
       }
     ]
   },
