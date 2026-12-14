@@ -6,12 +6,12 @@
     "num_legs": 2,
     "combined_odds": 2.427191972732544,
     "potential_payout": 24.271921157836914,
-    "won": null,
+    "won": false,
     "actual_payout": 0.0,
-    "profit": null,
+    "profit": -10.0,
     "strategy": "parlay_high_confidence_conservative",
-    "settled": false,
-    "settled_at": null,
+    "settled": true,
+    "settled_at": "2026-12-14T03:20:01.543363",
     "legs": [
       {
         "leg_number": 1,
@@ -20,13 +20,13 @@
         "opponent": "Loyola Marymount",
         "moneyline": -146,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
-        "home_team": "McNeese",
-        "away_team": "Loyola Marymount",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "won": true,
+        "actual_winner": "McNeese",
+        "home_team": "Loyola Marymount",
+        "away_team": "McNeese",
+        "home_score": 56,
+        "away_score": 75,
+        "game_status": "Final"
       },
       {
         "leg_number": 2,
@@ -35,13 +35,13 @@
         "opponent": "Navy",
         "moneyline": -227,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": false,
+        "actual_winner": "Navy",
         "home_team": "West Florida Argonauts",
         "away_team": "Navy",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 73,
+        "away_score": 76,
+        "game_status": "Final"
       }
     ]
   },
@@ -52,12 +52,12 @@
     "num_legs": 2,
     "combined_odds": 2.849012851715088,
     "potential_payout": 28.490127563476562,
-    "won": null,
+    "won": false,
     "actual_payout": 0.0,
-    "profit": null,
+    "profit": -10.0,
     "strategy": "parlay_high_confidence_conservative",
-    "settled": false,
-    "settled_at": null,
+    "settled": true,
+    "settled_at": "2026-12-14T03:20:01.536635",
     "legs": [
       {
         "leg_number": 1,
@@ -66,13 +66,13 @@
         "opponent": "Creighton",
         "moneyline": -123,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": false,
+        "actual_winner": "Creighton",
         "home_team": "Creighton",
         "away_team": "Gonzaga",
-        "home_score": 28,
-        "away_score": 28,
-        "game_status": "In Progress"
+        "home_score": 73,
+        "away_score": 69,
+        "game_status": "Final"
       },
       {
         "leg_number": 2,
@@ -81,8 +81,8 @@
         "opponent": "Little Rock",
         "moneyline": -175,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": true,
+        "actual_winner": "Southern Illinois",
         "home_team": "Little Rock",
         "away_team": "Southern Illinois",
         "home_score": 93,

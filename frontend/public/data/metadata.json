@@ -1,14 +1,13 @@
 {
-  "last_updated": "2026-12-13T04:05:11.696305",
+  "last_updated": "2026-12-14T03:20:03.959849",
   "database_stats": {
-    "total_games": 37928,
+    "total_games": 37991,
     "games_by_status": {
-      "Scheduled": 364,
-      "Final": 37556,
-      "In Progress": 8
+      "Final": 37602,
+      "Scheduled": 389
     },
-    "total_teams": 1697,
-    "total_predictions": 8113
+    "total_teams": 1699,
+    "total_predictions": 8176
   },
   "current_season": "2025-26",
   "data_source": "DuckDB via daily pipeline",
