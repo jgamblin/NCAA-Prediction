@@ -1,15 +1,15 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-12-15 23:43:35 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `b67d810`
+**Last Updated**: 2026-12-16 14:53:51 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `f5e8af2`
 
 ---
 
 ## 🔎 Today Snapshot
 
-- **Games Predicted Today**: 0
-- **Average Confidence**: 0.0%
-- **High (≥70%)**: 0 · **Medium (60-70%)**: 0 · **Other (<60%)**: 0
+- **Games Predicted Today**: 50
+- **Average Confidence**: 71.4%
+- **High (≥70%)**: 27 · **Medium (60-70%)**: 7 · **Other (<60%)**: 16
 
 ### 🏅 Pick Streaks
 
@@ -26,13 +26,73 @@
 | 2025-11-29 | 31 | ✅ | ❌ |
 | 2025-11-30 | 19 | ❌ | ❌ |
 
+### 🎯 High Confidence Picks (≥70%)
+
+| # | Winner | Opponent | Confidence |
+|---|--------|---------|------------|
+| 1 | **Georgia** | West Georgia | 85.0% |
+| 2 | **Rutgers** | Saint Peter's | 85.0% |
+| 3 | **Furman** | Tennessee Wesleyan | 85.0% |
+| 4 | **Miami (FL)** | Alcorn State | 85.0% |
+| 5 | **West Virginia** | Northern Arizona | 85.0% |
+| 6 | **Hampton** | Mid Atlantic Christian | 85.0% |
+| 7 | **Citadel** | Toccoa Falls | 85.0% |
+| 8 | **Saint Joseph's** | Maryland-Eastern Shore | 85.0% |
+| 9 | **UCF** | Florida International | 85.0% |
+| 10 | **Butler** | South Carolina Upstate | 85.0% |
+| 11 | **Tennessee** | Morehead State | 85.0% |
+| 12 | **Denver Pioneers** | Colorado Christian | 85.0% |
+| 13 | **Louisville** | Long Island University | 85.0% |
+| 14 | **Florida State** | Jacksonville | 85.0% |
+| 15 | **Syracuse Orange** | Canisius Golden Griffins | 85.0% |
+| 16 | **Minnesota** | Texas Southern | 85.0% |
+| 17 | **UTEP** | UT Permian Basin | 85.0% |
+| 18 | **Oklahoma State** | Oral Roberts | 85.0% |
+| 19 | **Northwestern** | Mercyhurst | 85.0% |
+| 20 | **Bellarmine** | Southern Indiana | 84.9% |
+| 21 | **Akron** | Buffalo | 84.9% |
+| 22 | **Miami (OH)** | Bowling Green | 84.9% |
+| 23 | **Coastal Carolina** | Georgia Southern | 84.9% |
+| 24 | **Ohio** | Ball State | 84.9% |
+| 25 | **Charleston Southern** | North Florida Ospreys | 76.8% |
+| 26 | **Louisiana Ragin' Cajuns** | UL Monroe Warhawks | 73.6% |
+| 27 | **Wright State** | Stetson | 73.6% |
+
+### 📊 Medium Confidence Picks (60–70%)
+
+| # | Winner | Opponent | Confidence |
+|---|--------|---------|------------|
+| 1 | **Oregon Ducks** | Southern | 68.4% |
+| 2 | **Georgetown Hoyas** | Sacred Heart Pioneers | 68.4% |
+| 3 | **Norfolk State** | Columbia | 65.6% |
+| 4 | **Fisher** | UMass Lowell River | 65.6% |
+| 5 | **Alabama Crimson Tide** | South Florida | 65.6% |
+| 6 | **South Carolina State** | Chattanooga Mocs | 65.6% |
+| 7 | **Queens University** | UNC Asheville | 64.6% |
+
 ### 👀 Games to Watch
 
-*No games available.*
+| # | Matchup | Confidence | Note |
+|---|---------|------------|------|
+| 1 | Temple vs Dartmouth Big Green | 52.0% | Toss-Up |
+| 2 | Elon vs Longwood | 52.0% | Toss-Up |
+| 3 | James Madison vs Georgia State | 52.0% | Toss-Up |
+| 4 | Texas Longhorns vs Memphis | 52.0% | Toss-Up |
+| 5 | Texas State vs San Francisco Dons | 52.0% | Toss-Up |
+| 6 | Troy vs Louisiana Tech | 52.0% | Toss-Up |
+| 7 | North Texas vs Winthrop | 52.0% | Toss-Up |
+| 8 | Arkansas State vs South Alabama | 52.0% | Toss-Up |
+
+### 📈 Distribution Summary
+
+- Home Teams Favored: 30
+- Away Teams Favored: 20
+- Max Confidence: 85.0%
+- Min Confidence: 52.0%
 
 ### 📋 Full Data
 
-[→ View full predictions CSV (401 rows)](data/NCAA_Game_Predictions.csv)
+[→ View full predictions CSV (398 rows)](data/NCAA_Game_Predictions.csv)
 
 ---
 
