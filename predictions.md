@@ -1,15 +1,15 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-12-15 03:39:56 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `35e7af7`
+**Last Updated**: 2026-12-15 23:43:35 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `b67d810`
 
 ---
 
 ## 🔎 Today Snapshot
 
-- **Games Predicted Today**: 45
-- **Average Confidence**: 73.5%
-- **High (≥70%)**: 24 · **Medium (60-70%)**: 12 · **Other (<60%)**: 9
+- **Games Predicted Today**: 0
+- **Average Confidence**: 0.0%
+- **High (≥70%)**: 0 · **Medium (60-70%)**: 0 · **Other (<60%)**: 0
 
 ### 🏅 Pick Streaks
 
@@ -26,75 +26,13 @@
 | 2025-11-29 | 31 | ✅ | ❌ |
 | 2025-11-30 | 19 | ❌ | ❌ |
 
-### 🎯 High Confidence Picks (≥70%)
-
-| # | Winner | Opponent | Confidence |
-|---|--------|---------|------------|
-| 1 | **UT Arlington** | LeTourneau | 85.0% |
-| 2 | **Presbyterian** | Allen | 85.0% |
-| 3 | **Ohio State** | Stony Brook | 85.0% |
-| 4 | **Duke** | Campbell Fighting | 85.0% |
-| 5 | **UConn** | Delaware State | 85.0% |
-| 6 | **Radford** | Bluefield | 85.0% |
-| 7 | **Virginia Commonwealth** | Central Connecticut | 85.0% |
-| 8 | **High Point** | North Carolina Central | 85.0% |
-| 9 | **Wake Forest** | Gardner-Webb Runnin' | 85.0% |
-| 10 | **New Mexico** | Mercer | 85.0% |
-| 11 | **Texas Tech** | Incarnate Word | 85.0% |
-| 12 | **Our Lady of the Lake Saints** | UTSA | 85.0% |
-| 13 | **Mississippi State** | Mississippi Valley State | 85.0% |
-| 14 | **Central Arkansas** | East Texas A&M | 85.0% |
-| 15 | **Auburn** | Middle Tennessee | 85.0% |
-| 16 | **Tulsa Golden Hurricane** | Jackson State | 85.0% |
-| 17 | **Saint Louis** | Florida A&M Rattlers | 85.0% |
-| 18 | **Brigham Young** | Weber State | 85.0% |
-| 19 | **Lesley Lynx** | Holy Cross | 84.8% |
-| 20 | **Clemson** | South Carolina Gamecocks | 83.2% |
-| 21 | **North Carolina** | NC State | 83.2% |
-| 22 | **Drake** | Evansville Purple Aces | 78.0% |
-| 23 | **LeMoyne-Owen Magicians** | Alabama A%26M | 78.0% |
-| 24 | **Westminster (MO)** | Lindenwood | 72.5% |
-
-### 📊 Medium Confidence Picks (60–70%)
-
-| # | Winner | Opponent | Confidence |
-|---|--------|---------|------------|
-| 1 | **Seton Hall** | UNC Greensboro | 69.2% |
-| 2 | **Morehead State** | North Alabama | 69.2% |
-| 3 | **Maryland** | Morgan State | 69.2% |
-| 4 | **Colorado** | Cal Poly | 69.2% |
-| 5 | **Creighton** | Mount St. Mary's | 69.2% |
-| 6 | **Regis College Pride** | Stonehill | 67.0% |
-| 7 | **Siena Saints** | Monmouth | 64.1% |
-| 8 | **Texas College Steers** | Prairie View A&M | 64.1% |
-| 9 | **Milwaukee** | Little Rock | 64.1% |
-| 10 | **Northern Kentucky Norse** | East Tennessee State | 64.1% |
-| 11 | **Pacific** | New Mexico State | 64.1% |
-| 12 | **Sam Houston State** | Omaha | 64.1% |
-
 ### 👀 Games to Watch
 
-| # | Matchup | Confidence | Note |
-|---|---------|------------|------|
-| 1 | Youngstown State @ Ole Miss | 50.7% | Toss-Up |
-| 2 | UT Rio Grande Valley Vaqueros @ Dayton | 50.7% | Toss-Up |
-| 3 | Charlotte vs Iona | 55.9% | Close |
-| 4 | Duquesne vs Delaware Blue Hens | 55.9% | Close |
-| 5 | Pittsburgh vs Drexel | 55.9% | Close |
-| 6 | Samford vs Bryan | 55.9% | Close |
-| 7 | UIC vs Indiana State | 58.4% | Close |
-| 8 | St. Thomas Tommies vs UC San Diego Tritons | 58.4% | Close |
-
-### 📈 Distribution Summary
-
-- Home Teams Favored: 24
-- Away Teams Favored: 21
-- Max Confidence: 85.0%
-- Min Confidence: 50.7%
+*No games available.*
 
 ### 📋 Full Data
 
-[→ View full predictions CSV (436 rows)](data/NCAA_Game_Predictions.csv)
+[→ View full predictions CSV (401 rows)](data/NCAA_Game_Predictions.csv)
 
 ---
 
