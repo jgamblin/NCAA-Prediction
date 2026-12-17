@@ -6,12 +6,12 @@
     "num_legs": 2,
     "combined_odds": 2.672240734100342,
     "potential_payout": 26.722408294677734,
-    "won": null,
-    "actual_payout": 0.0,
-    "profit": null,
+    "won": true,
+    "actual_payout": 26.722408294677734,
+    "profit": 16.722408294677734,
     "strategy": "parlay_high_confidence_conservative",
-    "settled": false,
-    "settled_at": null,
+    "settled": true,
+    "settled_at": "2026-12-17T17:45:28.184043",
     "legs": [
       {
         "leg_number": 1,
@@ -20,13 +20,13 @@
         "opponent": "Bowling Green",
         "moneyline": -138,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": true,
+        "actual_winner": "Miami (OH)",
         "home_team": "Bowling Green",
         "away_team": "Miami (OH)",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 83,
+        "away_score": 86,
+        "game_status": "Final"
       },
       {
         "leg_number": 2,
@@ -35,13 +35,13 @@
         "opponent": "Buffalo",
         "moneyline": -182,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": true,
+        "actual_winner": "Akron",
         "home_team": "Buffalo",
         "away_team": "Akron",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 73,
+        "away_score": 85,
+        "game_status": "Final"
       }
     ]
   },
