@@ -1,15 +1,15 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-12-17 11:45:28 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `70231fe`
+**Last Updated**: 2026-12-18 11:29:40 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `6f9d4ae`
 
 ---
 
 ## 🔎 Today Snapshot
 
-- **Games Predicted Today**: 18
-- **Average Confidence**: 75.4%
-- **High (≥70%)**: 12 · **Medium (60-70%)**: 3 · **Other (<60%)**: 3
+- **Games Predicted Today**: 39
+- **Average Confidence**: 69.8%
+- **High (≥70%)**: 18 · **Medium (60-70%)**: 10 · **Other (<60%)**: 11
 
 ### 🏅 Pick Streaks
 
@@ -30,45 +30,63 @@
 
 | # | Winner | Opponent | Confidence |
 |---|--------|---------|------------|
-| 1 | **Nebraska Cornhuskers** | Mount St. Mary's | 85.0% |
-| 2 | **Texas A&M** | Holy Cross | 85.0% |
-| 3 | **Liberty** | Coppin State | 85.0% |
-| 4 | **Duke** | Grambling | 85.0% |
-| 5 | **Oregon State** | Cleveland State | 85.0% |
-| 6 | **Oklahoma** | Jackson State | 85.0% |
-| 7 | **Iowa** | Bethune-Cookman | 85.0% |
-| 8 | **Central Arkansas** | Champion Christian | 85.0% |
-| 9 | **Judson** | IU Indianapolis | 83.2% |
-| 10 | **Middle Tennessee** | UAB | 80.9% |
-| 11 | **Nicholls State** | Houston Christian | 76.5% |
-| 12 | **Green Bay** | North Dakota Fighting | 76.5% |
+| 1 | **South Carolina Upstate** | Paine | 85.0% |
+| 2 | **Charleston Southern** | Piedmont | 85.0% |
+| 3 | **Vanderbilt** | Southern Indiana | 85.0% |
+| 4 | **Gardner-Webb Runnin'** | Toccoa Falls | 85.0% |
+| 5 | **Western Michigan** | Great Lakes Christian | 85.0% |
+| 6 | **Norfolk State** | Virginia Lynchburg | 85.0% |
+| 7 | **Wichita State** | South Carolina State | 85.0% |
+| 8 | **La Salle** | Delaware Valley | 85.0% |
+| 9 | **Saint Mary's** | Iona | 85.0% |
+| 10 | **Tulane Green Wave** | Mississippi Valley State | 85.0% |
+| 11 | **Iowa State** | Missouri State | 85.0% |
+| 12 | **Idaho** | Northwest Indian | 85.0% |
+| 13 | **Immaculata Mighty Macs** | Bucknell | 84.5% |
+| 14 | **South Dakota State Jackrabbits** | Eastern Kentucky Colonels | 78.6% |
+| 15 | **Belmont** | Bradley | 78.6% |
+| 16 | **Northern Iowa** | Southern Illinois | 78.6% |
+| 17 | **High Point** | LSU | 78.6% |
+| 18 | **New Mexico** | UC Irvine | 78.6% |
 
 ### 📊 Medium Confidence Picks (60–70%)
 
 | # | Winner | Opponent | Confidence |
 |---|--------|---------|------------|
-| 1 | **Southwest** | New Mexico State | 68.2% |
-| 2 | **Seattle Pacific** | Eastern Washington | 67.2% |
-| 3 | **Howard** | North Carolina A&T | 66.4% |
+| 1 | **Saint Peter's** | Le Moyne | 68.7% |
+| 2 | **Kansas State** | Little Rock | 68.7% |
+| 3 | **Pacific** | Southern | 68.7% |
+| 4 | **Campbell** | Campbell Fighting | 61.7% |
+| 5 | **Utah Tech** | UC Riverside | 61.7% |
+| 6 | **Fairleigh Dickinson** | Loyola Maryland | 61.7% |
+| 7 | **Florida Atlantic** | Loyola Chicago | 61.7% |
+| 8 | **Binghamton** | Niagara Purple | 60.9% |
+| 9 | **Drake** | Davidson | 60.9% |
+| 10 | **Alabama State** | Air Force | 60.9% |
 
 ### 👀 Games to Watch
 
 | # | Matchup | Confidence | Note |
 |---|---------|------------|------|
-| 1 | UC Davis vs Idaho State Bengals | 51.0% | Toss-Up |
-| 2 | Murray State vs Illinois State | 53.8% | Toss-Up |
-| 3 | Wagner Seahawks vs Manhattan | 53.8% | Toss-Up |
+| 1 | Indiana vs Missouri | 51.4% | Toss-Up |
+| 2 | Colorado State @ Nevada Wolf Pack | 53.6% | Toss-Up |
+| 3 | Weber State @ UC Santa Barbara | 53.6% | Toss-Up |
+| 4 | San Jose State @ Stanford Cardinal | 53.6% | Toss-Up |
+| 5 | Georgia State @ Pittsburgh | 53.6% | Toss-Up |
+| 6 | Charleston vs Northern Colorado | 53.7% | Toss-Up |
+| 7 | Valparaiso Beacons vs SIU Edwardsville | 54.0% | Toss-Up |
+| 8 | Stony Brook vs New Haven Chargers | 54.0% | Toss-Up |
 
 ### 📈 Distribution Summary
 
-- Home Teams Favored: 9
-- Away Teams Favored: 9
+- Home Teams Favored: 18
+- Away Teams Favored: 21
 - Max Confidence: 85.0%
-- Min Confidence: 51.0%
+- Min Confidence: 51.4%
 
 ### 📋 Full Data
 
-[→ View full predictions CSV (348 rows)](data/NCAA_Game_Predictions.csv)
+[→ View full predictions CSV (327 rows)](data/NCAA_Game_Predictions.csv)
 
 ---
 
