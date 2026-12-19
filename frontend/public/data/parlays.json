@@ -1,5 +1,51 @@
 [
   {
+    "id": 107,
+    "date": "2026-12-19T00:00:00",
+    "bet_amount": 10.0,
+    "num_legs": 2,
+    "combined_odds": 3.5176002979278564,
+    "potential_payout": 35.176002502441406,
+    "won": null,
+    "actual_payout": 0.0,
+    "profit": null,
+    "strategy": "parlay_high_confidence_conservative",
+    "settled": false,
+    "settled_at": null,
+    "legs": [
+      {
+        "leg_number": 1,
+        "game_id": "401911193",
+        "bet_team": "Dayton",
+        "opponent": "Liberty",
+        "moneyline": -108,
+        "confidence": 0.8500000238418579,
+        "won": null,
+        "actual_winner": null,
+        "home_team": "Liberty",
+        "away_team": "Dayton",
+        "home_score": 0,
+        "away_score": 0,
+        "game_status": "Scheduled"
+      },
+      {
+        "leg_number": 2,
+        "game_id": "401925092",
+        "bet_team": "Stephen F. Austin",
+        "opponent": "UT Rio Grande Valley Vaqueros",
+        "moneyline": -121,
+        "confidence": 0.8500000238418579,
+        "won": null,
+        "actual_winner": null,
+        "home_team": "UT Rio Grande Valley Vaqueros",
+        "away_team": "Stephen F. Austin",
+        "home_score": 0,
+        "away_score": 0,
+        "game_status": "Scheduled"
+      }
+    ]
+  },
+  {
     "id": 106,
     "date": "2026-12-16T00:00:00",
     "bet_amount": 10.0,
