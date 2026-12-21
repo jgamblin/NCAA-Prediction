@@ -8,7 +8,7 @@
     "predictions_made": 46,
     "correct_predictions": 28,
     "prediction_accuracy": 0.6086956521739131,
-    "avg_confidence": 0.725040078163147,
+    "avg_confidence": 0.7246135473251343,
     "conference": "WAC"
   },
   {
@@ -92,7 +92,7 @@
     "predictions_made": 42,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5476190476190477,
-    "avg_confidence": 0.7010782361030579,
+    "avg_confidence": 0.7022509574890137,
     "conference": ""
   },
   {
@@ -104,7 +104,7 @@
     "predictions_made": 44,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5454545454545454,
-    "avg_confidence": 0.7561372518539429,
+    "avg_confidence": 0.7493932843208313,
     "conference": ""
   },
   {
@@ -145,13 +145,13 @@
   },
   {
     "display_name": "Alcorn State",
-    "games_played": 44,
+    "games_played": 45,
     "wins": 9,
-    "losses": 35,
-    "win_pct": 0.20454545454545456,
+    "losses": 36,
+    "win_pct": 0.2,
     "predictions_made": 42,
-    "correct_predictions": 31,
-    "prediction_accuracy": 0.7380952380952381,
+    "correct_predictions": 32,
+    "prediction_accuracy": 0.7619047619047619,
     "avg_confidence": 0.7466201782226562,
     "conference": ""
   },
@@ -248,7 +248,7 @@
     "predictions_made": 41,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5609756097560976,
-    "avg_confidence": 0.7216706871986389,
+    "avg_confidence": 0.7211921215057373,
     "conference": ""
   },
   {
@@ -329,21 +329,21 @@
     "wins": 46,
     "losses": 5,
     "win_pct": 0.9019607843137255,
-    "predictions_made": 49,
+    "predictions_made": 50,
     "correct_predictions": 34,
-    "prediction_accuracy": 0.6938775510204082,
-    "avg_confidence": 0.7716273069381714,
+    "prediction_accuracy": 0.68,
+    "avg_confidence": 0.7731947898864746,
     "conference": "Big 12"
   },
   {
     "display_name": "Arizona State",
-    "games_played": 44,
-    "wins": 25,
+    "games_played": 45,
+    "wins": 26,
     "losses": 19,
-    "win_pct": 0.5681818181818182,
+    "win_pct": 0.5777777777777777,
     "predictions_made": 41,
-    "correct_predictions": 26,
-    "prediction_accuracy": 0.6341463414634146,
+    "correct_predictions": 27,
+    "prediction_accuracy": 0.6585365853658537,
     "avg_confidence": 0.7378606200218201,
     "conference": ""
   },
@@ -392,7 +392,7 @@
     "predictions_made": 44,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5227272727272727,
-    "avg_confidence": 0.7244464755058289,
+    "avg_confidence": 0.726963460445404,
     "conference": ""
   },
   {
@@ -433,13 +433,13 @@
   },
   {
     "display_name": "Arlington Baptist",
-    "games_played": 4,
+    "games_played": 5,
     "wins": 0,
-    "losses": 4,
+    "losses": 5,
     "win_pct": 0.0,
     "predictions_made": 4,
-    "correct_predictions": 3,
-    "prediction_accuracy": 0.75,
+    "correct_predictions": 4,
+    "prediction_accuracy": 1.0,
     "avg_confidence": 0.8504461646080017,
     "conference": ""
   },
@@ -457,13 +457,13 @@
   },
   {
     "display_name": "Army Black",
-    "games_played": 35,
+    "games_played": 36,
     "wins": 14,
-    "losses": 21,
-    "win_pct": 0.4,
+    "losses": 22,
+    "win_pct": 0.3888888888888889,
     "predictions_made": 36,
-    "correct_predictions": 9,
-    "prediction_accuracy": 0.25,
+    "correct_predictions": 10,
+    "prediction_accuracy": 0.2777777777777778,
     "avg_confidence": 0.7619843482971191,
     "conference": ""
   },
@@ -521,10 +521,10 @@
     "wins": 26,
     "losses": 17,
     "win_pct": 0.6046511627906976,
-    "predictions_made": 41,
+    "predictions_made": 42,
     "correct_predictions": 24,
-    "prediction_accuracy": 0.5853658536585366,
-    "avg_confidence": 0.7371432781219482,
+    "prediction_accuracy": 0.5714285714285714,
+    "avg_confidence": 0.7398602366447449,
     "conference": ""
   },
   {
@@ -613,13 +613,13 @@
   },
   {
     "display_name": "Bellarmine",
-    "games_played": 47,
-    "wins": 21,
+    "games_played": 48,
+    "wins": 22,
     "losses": 26,
-    "win_pct": 0.44680851063829785,
+    "win_pct": 0.4583333333333333,
     "predictions_made": 46,
-    "correct_predictions": 27,
-    "prediction_accuracy": 0.5869565217391305,
+    "correct_predictions": 28,
+    "prediction_accuracy": 0.6086956521739131,
     "avg_confidence": 0.7865416407585144,
     "conference": "ASUN"
   },
@@ -632,7 +632,7 @@
     "predictions_made": 41,
     "correct_predictions": 20,
     "prediction_accuracy": 0.4878048780487805,
-    "avg_confidence": 0.743385374546051,
+    "avg_confidence": 0.7441240549087524,
     "conference": "Missouri Valley"
   },
   {
@@ -697,13 +697,13 @@
   },
   {
     "display_name": "Bethany (WV)",
-    "games_played": 2,
+    "games_played": 3,
     "wins": 0,
-    "losses": 2,
+    "losses": 3,
     "win_pct": 0.0,
     "predictions_made": 2,
-    "correct_predictions": 1,
-    "prediction_accuracy": 0.5,
+    "correct_predictions": 2,
+    "prediction_accuracy": 1.0,
     "avg_confidence": 0.8500000238418579,
     "conference": ""
   },
@@ -713,10 +713,10 @@
     "wins": 0,
     "losses": 2,
     "win_pct": 0.0,
-    "predictions_made": 2,
+    "predictions_made": 3,
     "correct_predictions": 2,
-    "prediction_accuracy": 1.0,
-    "avg_confidence": 0.8281106948852539,
+    "prediction_accuracy": 0.6666666666666666,
+    "avg_confidence": 0.8354070782661438,
     "conference": ""
   },
   {
@@ -733,10 +733,10 @@
   },
   {
     "display_name": "Bethune-Cookman",
-    "games_played": 43,
-    "wins": 18,
+    "games_played": 44,
+    "wins": 19,
     "losses": 25,
-    "win_pct": 0.4186046511627907,
+    "win_pct": 0.4318181818181818,
     "predictions_made": 42,
     "correct_predictions": 28,
     "prediction_accuracy": 0.6666666666666666,
@@ -884,30 +884,30 @@
     "predictions_made": 42,
     "correct_predictions": 21,
     "prediction_accuracy": 0.5,
-    "avg_confidence": 0.7130350470542908,
+    "avg_confidence": 0.7146074175834656,
     "conference": ""
   },
   {
     "display_name": "Boston College",
-    "games_played": 43,
-    "wins": 20,
+    "games_played": 44,
+    "wins": 21,
     "losses": 23,
-    "win_pct": 0.46511627906976744,
+    "win_pct": 0.4772727272727273,
     "predictions_made": 41,
-    "correct_predictions": 27,
-    "prediction_accuracy": 0.6585365853658537,
+    "correct_predictions": 28,
+    "prediction_accuracy": 0.6829268292682927,
     "avg_confidence": 0.7671709060668945,
     "conference": "ACC"
   },
   {
     "display_name": "Boston University",
-    "games_played": 46,
-    "wins": 25,
+    "games_played": 47,
+    "wins": 26,
     "losses": 21,
-    "win_pct": 0.5434782608695652,
+    "win_pct": 0.5531914893617021,
     "predictions_made": 44,
-    "correct_predictions": 22,
-    "prediction_accuracy": 0.5,
+    "correct_predictions": 23,
+    "prediction_accuracy": 0.5227272727272727,
     "avg_confidence": 0.7240421175956726,
     "conference": "Patriot"
   },
@@ -956,7 +956,7 @@
     "predictions_made": 42,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5714285714285714,
-    "avg_confidence": 0.7497838139533997,
+    "avg_confidence": 0.7500624656677246,
     "conference": "Missouri Valley"
   },
   {
@@ -977,9 +977,9 @@
     "wins": 0,
     "losses": 5,
     "win_pct": 0.0,
-    "predictions_made": 4,
+    "predictions_made": 5,
     "correct_predictions": 4,
-    "prediction_accuracy": 1.0,
+    "prediction_accuracy": 0.8,
     "avg_confidence": 0.8500000238418579,
     "conference": ""
   },
@@ -1052,7 +1052,7 @@
     "predictions_made": 39,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5897435897435898,
-    "avg_confidence": 0.7319390773773193,
+    "avg_confidence": 0.7337102890014648,
     "conference": "Ivy League"
   },
   {
@@ -1081,10 +1081,10 @@
   },
   {
     "display_name": "Bryant",
-    "games_played": 44,
-    "wins": 14,
+    "games_played": 45,
+    "wins": 15,
     "losses": 30,
-    "win_pct": 0.3181818181818182,
+    "win_pct": 0.3333333333333333,
     "predictions_made": 43,
     "correct_predictions": 26,
     "prediction_accuracy": 0.6046511627906976,
@@ -1160,7 +1160,7 @@
     "predictions_made": 44,
     "correct_predictions": 25,
     "prediction_accuracy": 0.5681818181818182,
-    "avg_confidence": 0.7275515198707581,
+    "avg_confidence": 0.724777102470398,
     "conference": "Patriot"
   },
   {
@@ -1184,7 +1184,7 @@
     "predictions_made": 42,
     "correct_predictions": 20,
     "prediction_accuracy": 0.47619047619047616,
-    "avg_confidence": 0.7551586627960205,
+    "avg_confidence": 0.7546914219856262,
     "conference": "MAC"
   },
   {
@@ -1196,7 +1196,7 @@
     "predictions_made": 43,
     "correct_predictions": 31,
     "prediction_accuracy": 0.7209302325581395,
-    "avg_confidence": 0.7186377048492432,
+    "avg_confidence": 0.719929575920105,
     "conference": "Big East"
   },
   {
@@ -1208,7 +1208,7 @@
     "predictions_made": 39,
     "correct_predictions": 28,
     "prediction_accuracy": 0.717948717948718,
-    "avg_confidence": 0.7422472834587097,
+    "avg_confidence": 0.739869236946106,
     "conference": "Big West"
   },
   {
@@ -1232,18 +1232,18 @@
     "predictions_made": 39,
     "correct_predictions": 27,
     "prediction_accuracy": 0.6923076923076923,
-    "avg_confidence": 0.7393941283226013,
+    "avg_confidence": 0.7386796474456787,
     "conference": ""
   },
   {
     "display_name": "Cal State Fullerton",
-    "games_played": 44,
-    "wins": 24,
+    "games_played": 45,
+    "wins": 25,
     "losses": 20,
-    "win_pct": 0.5454545454545454,
+    "win_pct": 0.5555555555555556,
     "predictions_made": 42,
-    "correct_predictions": 23,
-    "prediction_accuracy": 0.5476190476190477,
+    "correct_predictions": 24,
+    "prediction_accuracy": 0.5714285714285714,
     "avg_confidence": 0.7552566528320312,
     "conference": "Big West"
   },
@@ -1256,7 +1256,7 @@
     "predictions_made": 43,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5581395348837209,
-    "avg_confidence": 0.7147542238235474,
+    "avg_confidence": 0.7160460948944092,
     "conference": "Big West"
   },
   {
@@ -1285,14 +1285,14 @@
   },
   {
     "display_name": "California",
-    "games_played": 46,
-    "wins": 31,
+    "games_played": 47,
+    "wins": 32,
     "losses": 15,
-    "win_pct": 0.6739130434782609,
+    "win_pct": 0.6808510638297872,
     "predictions_made": 45,
-    "correct_predictions": 33,
-    "prediction_accuracy": 0.7333333333333333,
-    "avg_confidence": 0.7462165951728821,
+    "correct_predictions": 34,
+    "prediction_accuracy": 0.7555555555555555,
+    "avg_confidence": 0.750097930431366,
     "conference": "ACC"
   },
   {
@@ -1304,7 +1304,7 @@
     "predictions_made": 41,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5853658536585366,
-    "avg_confidence": 0.7647548913955688,
+    "avg_confidence": 0.7690147757530212,
     "conference": ""
   },
   {
@@ -1373,10 +1373,10 @@
     "wins": 19,
     "losses": 20,
     "win_pct": 0.48717948717948717,
-    "predictions_made": 39,
+    "predictions_made": 40,
     "correct_predictions": 14,
-    "prediction_accuracy": 0.358974358974359,
-    "avg_confidence": 0.7572246193885803,
+    "prediction_accuracy": 0.35,
+    "avg_confidence": 0.75212562084198,
     "conference": ""
   },
   {
@@ -1441,13 +1441,13 @@
   },
   {
     "display_name": "Carolina University",
-    "games_played": 6,
+    "games_played": 7,
     "wins": 0,
-    "losses": 6,
+    "losses": 7,
     "win_pct": 0.0,
     "predictions_made": 6,
-    "correct_predictions": 5,
-    "prediction_accuracy": 0.8333333333333334,
+    "correct_predictions": 6,
+    "prediction_accuracy": 1.0,
     "avg_confidence": 0.8411154747009277,
     "conference": ""
   },
@@ -1529,10 +1529,10 @@
     "wins": 32,
     "losses": 16,
     "win_pct": 0.6666666666666666,
-    "predictions_made": 45,
+    "predictions_made": 46,
     "correct_predictions": 35,
-    "prediction_accuracy": 0.7777777777777778,
-    "avg_confidence": 0.8079687356948853,
+    "prediction_accuracy": 0.7608695652173914,
+    "avg_confidence": 0.8088825345039368,
     "conference": "ASUN"
   },
   {
@@ -1573,13 +1573,13 @@
   },
   {
     "display_name": "Central Connecticut",
-    "games_played": 42,
+    "games_played": 43,
     "wins": 24,
-    "losses": 18,
-    "win_pct": 0.5714285714285714,
+    "losses": 19,
+    "win_pct": 0.5581395348837209,
     "predictions_made": 38,
-    "correct_predictions": 23,
-    "prediction_accuracy": 0.6052631578947368,
+    "correct_predictions": 24,
+    "prediction_accuracy": 0.631578947368421,
     "avg_confidence": 0.7314255833625793,
     "conference": "NEC"
   },
@@ -1597,13 +1597,13 @@
   },
   {
     "display_name": "Central Penn",
-    "games_played": 5,
+    "games_played": 6,
     "wins": 0,
-    "losses": 5,
+    "losses": 6,
     "win_pct": 0.0,
     "predictions_made": 5,
-    "correct_predictions": 4,
-    "prediction_accuracy": 0.8,
+    "correct_predictions": 5,
+    "prediction_accuracy": 1.0,
     "avg_confidence": 0.8516960144042969,
     "conference": ""
   },
@@ -1688,7 +1688,7 @@
     "predictions_made": 41,
     "correct_predictions": 22,
     "prediction_accuracy": 0.5365853658536586,
-    "avg_confidence": 0.7482334971427917,
+    "avg_confidence": 0.7483606934547424,
     "conference": "CAA"
   },
   {
@@ -1697,10 +1697,10 @@
     "wins": 22,
     "losses": 24,
     "win_pct": 0.4782608695652174,
-    "predictions_made": 42,
+    "predictions_made": 43,
     "correct_predictions": 23,
-    "prediction_accuracy": 0.5476190476190477,
-    "avg_confidence": 0.7261998057365417,
+    "prediction_accuracy": 0.5348837209302325,
+    "avg_confidence": 0.7234699130058289,
     "conference": "Big South"
   },
   {
@@ -1712,7 +1712,7 @@
     "predictions_made": 42,
     "correct_predictions": 28,
     "prediction_accuracy": 0.6666666666666666,
-    "avg_confidence": 0.7333315014839172,
+    "avg_confidence": 0.732864260673523,
     "conference": "American"
   },
   {
@@ -1724,7 +1724,7 @@
     "predictions_made": 39,
     "correct_predictions": 22,
     "prediction_accuracy": 0.5641025641025641,
-    "avg_confidence": 0.7567847371101379,
+    "avg_confidence": 0.7566491961479187,
     "conference": ""
   },
   {
@@ -1880,7 +1880,7 @@
     "predictions_made": 41,
     "correct_predictions": 27,
     "prediction_accuracy": 0.6585365853658537,
-    "avg_confidence": 0.763920247554779,
+    "avg_confidence": 0.7616581916809082,
     "conference": ""
   },
   {
@@ -1928,7 +1928,7 @@
     "predictions_made": 43,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5348837209302325,
-    "avg_confidence": 0.7435206174850464,
+    "avg_confidence": 0.7441501021385193,
     "conference": ""
   },
   {
@@ -1940,7 +1940,7 @@
     "predictions_made": 5,
     "correct_predictions": 4,
     "prediction_accuracy": 0.8,
-    "avg_confidence": 0.8019406199455261,
+    "avg_confidence": 0.7775251269340515,
     "conference": ""
   },
   {
@@ -1957,10 +1957,10 @@
   },
   {
     "display_name": "Colgate",
-    "games_played": 45,
-    "wins": 24,
+    "games_played": 46,
+    "wins": 25,
     "losses": 21,
-    "win_pct": 0.5333333333333333,
+    "win_pct": 0.5434782608695652,
     "predictions_made": 42,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5476190476190477,
@@ -1985,10 +1985,10 @@
     "wins": 0,
     "losses": 6,
     "win_pct": 0.0,
-    "predictions_made": 6,
+    "predictions_made": 7,
     "correct_predictions": 6,
-    "prediction_accuracy": 1.0,
-    "avg_confidence": 0.8500000834465027,
+    "prediction_accuracy": 0.8571428571428571,
+    "avg_confidence": 0.8500000238418579,
     "conference": ""
   },
   {
@@ -2000,7 +2000,7 @@
     "predictions_made": 40,
     "correct_predictions": 25,
     "prediction_accuracy": 0.625,
-    "avg_confidence": 0.732442319393158,
+    "avg_confidence": 0.7319517731666565,
     "conference": "Big 12"
   },
   {
@@ -2041,13 +2041,13 @@
   },
   {
     "display_name": "Colorado State",
-    "games_played": 47,
-    "wins": 29,
+    "games_played": 48,
+    "wins": 30,
     "losses": 18,
-    "win_pct": 0.6170212765957447,
+    "win_pct": 0.625,
     "predictions_made": 44,
-    "correct_predictions": 24,
-    "prediction_accuracy": 0.5454545454545454,
+    "correct_predictions": 25,
+    "prediction_accuracy": 0.5681818181818182,
     "avg_confidence": 0.7467285394668579,
     "conference": ""
   },
@@ -2081,10 +2081,10 @@
     "wins": 0,
     "losses": 1,
     "win_pct": 0.0,
-    "predictions_made": 1,
+    "predictions_made": 2,
     "correct_predictions": 0,
     "prediction_accuracy": 0.0,
-    "avg_confidence": 0.8188967704772949,
+    "avg_confidence": 0.8344483971595764,
     "conference": ""
   },
   {
@@ -2105,10 +2105,10 @@
     "wins": 0,
     "losses": 3,
     "win_pct": 0.0,
-    "predictions_made": 3,
+    "predictions_made": 4,
     "correct_predictions": 3,
-    "prediction_accuracy": 1.0,
-    "avg_confidence": 0.8378464579582214,
+    "prediction_accuracy": 0.75,
+    "avg_confidence": 0.840884804725647,
     "conference": ""
   },
   {
@@ -2168,7 +2168,7 @@
     "predictions_made": 46,
     "correct_predictions": 32,
     "prediction_accuracy": 0.6956521739130435,
-    "avg_confidence": 0.8090589642524719,
+    "avg_confidence": 0.8080664873123169,
     "conference": ""
   },
   {
@@ -2213,10 +2213,10 @@
     "wins": 18,
     "losses": 14,
     "win_pct": 0.5625,
-    "predictions_made": 34,
+    "predictions_made": 35,
     "correct_predictions": 5,
-    "prediction_accuracy": 0.14705882352941177,
-    "avg_confidence": 0.7015570402145386,
+    "prediction_accuracy": 0.14285714285714285,
+    "avg_confidence": 0.699816107749939,
     "conference": ""
   },
   {
@@ -2252,7 +2252,7 @@
     "predictions_made": 46,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5217391304347826,
-    "avg_confidence": 0.7595869302749634,
+    "avg_confidence": 0.760794460773468,
     "conference": "Big East"
   },
   {
@@ -2401,10 +2401,10 @@
   },
   {
     "display_name": "Dartmouth Big Green",
-    "games_played": 39,
-    "wins": 17,
+    "games_played": 40,
+    "wins": 18,
     "losses": 22,
-    "win_pct": 0.4358974358974359,
+    "win_pct": 0.45,
     "predictions_made": 39,
     "correct_predictions": 21,
     "prediction_accuracy": 0.5384615384615384,
@@ -2420,7 +2420,7 @@
     "predictions_made": 45,
     "correct_predictions": 28,
     "prediction_accuracy": 0.6222222222222222,
-    "avg_confidence": 0.7492610216140747,
+    "avg_confidence": 0.7488248944282532,
     "conference": "Atlantic 10"
   },
   {
@@ -2473,10 +2473,10 @@
   },
   {
     "display_name": "Delaware Blue Hens",
-    "games_played": 43,
+    "games_played": 44,
     "wins": 18,
-    "losses": 25,
-    "win_pct": 0.4186046511627907,
+    "losses": 26,
+    "win_pct": 0.4090909090909091,
     "predictions_made": 41,
     "correct_predictions": 18,
     "prediction_accuracy": 0.43902439024390244,
@@ -2633,10 +2633,10 @@
     "wins": 23,
     "losses": 22,
     "win_pct": 0.5111111111111111,
-    "predictions_made": 43,
+    "predictions_made": 44,
     "correct_predictions": 28,
-    "prediction_accuracy": 0.6511627906976745,
-    "avg_confidence": 0.7263361215591431,
+    "prediction_accuracy": 0.6363636363636364,
+    "avg_confidence": 0.723004162311554,
     "conference": "CAA"
   },
   {
@@ -2648,15 +2648,15 @@
     "predictions_made": 48,
     "correct_predictions": 37,
     "prediction_accuracy": 0.7708333333333334,
-    "avg_confidence": 0.762908935546875,
+    "avg_confidence": 0.7625001072883606,
     "conference": "ACC"
   },
   {
     "display_name": "Duquesne",
-    "games_played": 45,
+    "games_played": 46,
     "wins": 26,
-    "losses": 19,
-    "win_pct": 0.5777777777777777,
+    "losses": 20,
+    "win_pct": 0.5652173913043478,
     "predictions_made": 43,
     "correct_predictions": 28,
     "prediction_accuracy": 0.6511627906976745,
@@ -2708,7 +2708,7 @@
     "predictions_made": 45,
     "correct_predictions": 25,
     "prediction_accuracy": 0.5555555555555556,
-    "avg_confidence": 0.7253167629241943,
+    "avg_confidence": 0.7249302268028259,
     "conference": ""
   },
   {
@@ -2816,7 +2816,7 @@
     "predictions_made": 44,
     "correct_predictions": 22,
     "prediction_accuracy": 0.5,
-    "avg_confidence": 0.740779459476471,
+    "avg_confidence": 0.7424038052558899,
     "conference": "Big Sky"
   },
   {
@@ -2876,7 +2876,7 @@
     "predictions_made": 43,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5348837209302325,
-    "avg_confidence": 0.7526655793190002,
+    "avg_confidence": 0.7553045749664307,
     "conference": "CAA"
   },
   {
@@ -2984,7 +2984,7 @@
     "predictions_made": 41,
     "correct_predictions": 26,
     "prediction_accuracy": 0.6341463414634146,
-    "avg_confidence": 0.7963253259658813,
+    "avg_confidence": 0.7890878319740295,
     "conference": ""
   },
   {
@@ -2993,10 +2993,10 @@
     "wins": 0,
     "losses": 3,
     "win_pct": 0.0,
-    "predictions_made": 2,
+    "predictions_made": 3,
     "correct_predictions": 2,
-    "prediction_accuracy": 1.0,
-    "avg_confidence": 0.8500000238418579,
+    "prediction_accuracy": 0.6666666666666666,
+    "avg_confidence": 0.8500000834465027,
     "conference": ""
   },
   {
@@ -3008,19 +3008,19 @@
     "predictions_made": 44,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5454545454545454,
-    "avg_confidence": 0.7413455843925476,
+    "avg_confidence": 0.7425630688667297,
     "conference": "MAAC"
   },
   {
     "display_name": "Fairleigh Dickinson",
-    "games_played": 44,
+    "games_played": 45,
     "wins": 19,
-    "losses": 25,
-    "win_pct": 0.4318181818181818,
-    "predictions_made": 43,
-    "correct_predictions": 21,
-    "prediction_accuracy": 0.4883720930232558,
-    "avg_confidence": 0.7574268579483032,
+    "losses": 26,
+    "win_pct": 0.4222222222222222,
+    "predictions_made": 44,
+    "correct_predictions": 22,
+    "prediction_accuracy": 0.5,
+    "avg_confidence": 0.759530782699585,
     "conference": "NEC"
   },
   {
@@ -3109,14 +3109,14 @@
   },
   {
     "display_name": "Florida Atlantic",
-    "games_played": 45,
+    "games_played": 46,
     "wins": 25,
-    "losses": 20,
-    "win_pct": 0.5555555555555556,
-    "predictions_made": 42,
-    "correct_predictions": 23,
-    "prediction_accuracy": 0.5476190476190477,
-    "avg_confidence": 0.722714900970459,
+    "losses": 21,
+    "win_pct": 0.5434782608695652,
+    "predictions_made": 43,
+    "correct_predictions": 24,
+    "prediction_accuracy": 0.5581395348837209,
+    "avg_confidence": 0.7187741994857788,
     "conference": ""
   },
   {
@@ -3125,18 +3125,18 @@
     "wins": 22,
     "losses": 25,
     "win_pct": 0.46808510638297873,
-    "predictions_made": 46,
+    "predictions_made": 47,
     "correct_predictions": 28,
-    "prediction_accuracy": 0.6086956521739131,
-    "avg_confidence": 0.7467889189720154,
+    "prediction_accuracy": 0.5957446808510638,
+    "avg_confidence": 0.7485674023628235,
     "conference": "ASUN"
   },
   {
     "display_name": "Florida International",
-    "games_played": 43,
-    "wins": 22,
+    "games_played": 44,
+    "wins": 23,
     "losses": 21,
-    "win_pct": 0.5116279069767442,
+    "win_pct": 0.5227272727272727,
     "predictions_made": 43,
     "correct_predictions": 21,
     "prediction_accuracy": 0.4883720930232558,
@@ -3193,25 +3193,25 @@
   },
   {
     "display_name": "Florida State",
-    "games_played": 45,
+    "games_played": 46,
     "wins": 27,
-    "losses": 18,
-    "win_pct": 0.6,
+    "losses": 19,
+    "win_pct": 0.5869565217391305,
     "predictions_made": 43,
-    "correct_predictions": 23,
-    "prediction_accuracy": 0.5348837209302325,
+    "correct_predictions": 24,
+    "prediction_accuracy": 0.5581395348837209,
     "avg_confidence": 0.7882877588272095,
     "conference": ""
   },
   {
     "display_name": "Fordham",
-    "games_played": 45,
-    "wins": 28,
+    "games_played": 46,
+    "wins": 29,
     "losses": 17,
-    "win_pct": 0.6222222222222222,
+    "win_pct": 0.6304347826086957,
     "predictions_made": 41,
-    "correct_predictions": 23,
-    "prediction_accuracy": 0.5609756097560976,
+    "correct_predictions": 24,
+    "prediction_accuracy": 0.5853658536585366,
     "avg_confidence": 0.7322992086410522,
     "conference": "Atlantic 10"
   },
@@ -3221,10 +3221,10 @@
     "wins": 0,
     "losses": 4,
     "win_pct": 0.0,
-    "predictions_made": 3,
+    "predictions_made": 4,
     "correct_predictions": 3,
-    "prediction_accuracy": 1.0,
-    "avg_confidence": 0.7613077759742737,
+    "prediction_accuracy": 0.75,
+    "avg_confidence": 0.7834808230400085,
     "conference": ""
   },
   {
@@ -3308,7 +3308,7 @@
     "predictions_made": 41,
     "correct_predictions": 26,
     "prediction_accuracy": 0.6341463414634146,
-    "avg_confidence": 0.7704921364784241,
+    "avg_confidence": 0.7718469500541687,
     "conference": ""
   },
   {
@@ -3344,7 +3344,7 @@
     "predictions_made": 46,
     "correct_predictions": 30,
     "prediction_accuracy": 0.6521739130434783,
-    "avg_confidence": 0.7694010734558105,
+    "avg_confidence": 0.7690228819847107,
     "conference": "Southern"
   },
   {
@@ -3361,14 +3361,14 @@
   },
   {
     "display_name": "Gardner-Webb Runnin'",
-    "games_played": 46,
+    "games_played": 47,
     "wins": 8,
-    "losses": 38,
-    "win_pct": 0.17391304347826086,
-    "predictions_made": 41,
-    "correct_predictions": 32,
-    "prediction_accuracy": 0.7804878048780488,
-    "avg_confidence": 0.8230417966842651,
+    "losses": 39,
+    "win_pct": 0.1702127659574468,
+    "predictions_made": 42,
+    "correct_predictions": 33,
+    "prediction_accuracy": 0.7857142857142857,
+    "avg_confidence": 0.8236836791038513,
     "conference": ""
   },
   {
@@ -3416,7 +3416,7 @@
     "predictions_made": 47,
     "correct_predictions": 25,
     "prediction_accuracy": 0.5319148936170213,
-    "avg_confidence": 0.7350843548774719,
+    "avg_confidence": 0.7349718809127808,
     "conference": "Atlantic 10"
   },
   {
@@ -3433,13 +3433,13 @@
   },
   {
     "display_name": "Georgia",
-    "games_played": 45,
-    "wins": 31,
+    "games_played": 46,
+    "wins": 32,
     "losses": 14,
-    "win_pct": 0.6888888888888889,
+    "win_pct": 0.6956521739130435,
     "predictions_made": 43,
-    "correct_predictions": 29,
-    "prediction_accuracy": 0.6744186046511628,
+    "correct_predictions": 30,
+    "prediction_accuracy": 0.6976744186046512,
     "avg_confidence": 0.7673553824424744,
     "conference": "SEC"
   },
@@ -3500,7 +3500,7 @@
     "predictions_made": 44,
     "correct_predictions": 19,
     "prediction_accuracy": 0.4318181818181818,
-    "avg_confidence": 0.7187950611114502,
+    "avg_confidence": 0.7160205841064453,
     "conference": ""
   },
   {
@@ -3512,7 +3512,7 @@
     "predictions_made": 41,
     "correct_predictions": 31,
     "prediction_accuracy": 0.7560975609756098,
-    "avg_confidence": 0.7315070629119873,
+    "avg_confidence": 0.7310284376144409,
     "conference": "ACC"
   },
   {
@@ -3581,10 +3581,10 @@
     "wins": 17,
     "losses": 20,
     "win_pct": 0.4594594594594595,
-    "predictions_made": 39,
+    "predictions_made": 40,
     "correct_predictions": 12,
-    "prediction_accuracy": 0.3076923076923077,
-    "avg_confidence": 0.7163411378860474,
+    "prediction_accuracy": 0.3,
+    "avg_confidence": 0.7196825742721558,
     "conference": "SWAC"
   },
   {
@@ -3632,7 +3632,7 @@
     "predictions_made": 42,
     "correct_predictions": 16,
     "prediction_accuracy": 0.38095238095238093,
-    "avg_confidence": 0.7356603741645813,
+    "avg_confidence": 0.7368916869163513,
     "conference": "Horizon"
   },
   {
@@ -3733,14 +3733,14 @@
   },
   {
     "display_name": "Harvard",
-    "games_played": 40,
+    "games_played": 41,
     "wins": 20,
-    "losses": 20,
-    "win_pct": 0.5,
+    "losses": 21,
+    "win_pct": 0.4878048780487805,
     "predictions_made": 40,
-    "correct_predictions": 22,
-    "prediction_accuracy": 0.55,
-    "avg_confidence": 0.7578357458114624,
+    "correct_predictions": 23,
+    "prediction_accuracy": 0.575,
+    "avg_confidence": 0.7547837495803833,
     "conference": "Ivy League"
   },
   {
@@ -3781,14 +3781,14 @@
   },
   {
     "display_name": "Hawai'i Rainbow",
-    "games_played": 43,
+    "games_played": 44,
     "wins": 31,
-    "losses": 12,
-    "win_pct": 0.7209302325581395,
+    "losses": 13,
+    "win_pct": 0.7045454545454546,
     "predictions_made": 41,
-    "correct_predictions": 27,
-    "prediction_accuracy": 0.6585365853658537,
-    "avg_confidence": 0.7511311769485474,
+    "correct_predictions": 28,
+    "prediction_accuracy": 0.6829268292682927,
+    "avg_confidence": 0.7438938021659851,
     "conference": ""
   },
   {
@@ -3809,10 +3809,10 @@
     "wins": 44,
     "losses": 6,
     "win_pct": 0.88,
-    "predictions_made": 48,
+    "predictions_made": 49,
     "correct_predictions": 34,
-    "prediction_accuracy": 0.7083333333333334,
-    "avg_confidence": 0.764040470123291,
+    "prediction_accuracy": 0.6938775510204082,
+    "avg_confidence": 0.7657948136329651,
     "conference": "Big South"
   },
   {
@@ -3836,7 +3836,7 @@
     "predictions_made": 42,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5714285714285714,
-    "avg_confidence": 0.7553143501281738,
+    "avg_confidence": 0.7524077296257019,
     "conference": ""
   },
   {
@@ -3889,13 +3889,13 @@
   },
   {
     "display_name": "Houston",
-    "games_played": 49,
-    "wins": 41,
+    "games_played": 50,
+    "wins": 42,
     "losses": 8,
-    "win_pct": 0.8367346938775511,
+    "win_pct": 0.84,
     "predictions_made": 46,
-    "correct_predictions": 36,
-    "prediction_accuracy": 0.782608695652174,
+    "correct_predictions": 37,
+    "prediction_accuracy": 0.8043478260869565,
     "avg_confidence": 0.8038907051086426,
     "conference": "Big 12"
   },
@@ -3913,14 +3913,14 @@
   },
   {
     "display_name": "Howard",
-    "games_played": 48,
+    "games_played": 49,
     "wins": 31,
-    "losses": 17,
-    "win_pct": 0.6458333333333334,
-    "predictions_made": 46,
+    "losses": 18,
+    "win_pct": 0.6326530612244898,
+    "predictions_made": 47,
     "correct_predictions": 29,
-    "prediction_accuracy": 0.6304347826086957,
-    "avg_confidence": 0.7541856169700623,
+    "prediction_accuracy": 0.6170212765957447,
+    "avg_confidence": 0.7530825138092041,
     "conference": "MEAC"
   },
   {
@@ -3973,13 +3973,13 @@
   },
   {
     "display_name": "IU Columbus Crimson Pride",
-    "games_played": 2,
+    "games_played": 3,
     "wins": 0,
-    "losses": 2,
+    "losses": 3,
     "win_pct": 0.0,
     "predictions_made": 3,
-    "correct_predictions": 2,
-    "prediction_accuracy": 0.6666666666666666,
+    "correct_predictions": 3,
+    "prediction_accuracy": 1.0,
     "avg_confidence": 0.8511191010475159,
     "conference": ""
   },
@@ -3992,7 +3992,7 @@
     "predictions_made": 43,
     "correct_predictions": 28,
     "prediction_accuracy": 0.6511627906976745,
-    "avg_confidence": 0.8039454221725464,
+    "avg_confidence": 0.8052372336387634,
     "conference": ""
   },
   {
@@ -4033,14 +4033,14 @@
   },
   {
     "display_name": "Idaho State Bengals",
-    "games_played": 45,
+    "games_played": 46,
     "wins": 17,
-    "losses": 28,
-    "win_pct": 0.37777777777777777,
-    "predictions_made": 41,
-    "correct_predictions": 24,
-    "prediction_accuracy": 0.5853658536585366,
-    "avg_confidence": 0.7262811660766602,
+    "losses": 29,
+    "win_pct": 0.3695652173913043,
+    "predictions_made": 42,
+    "correct_predictions": 25,
+    "prediction_accuracy": 0.5952380952380952,
+    "avg_confidence": 0.72922682762146,
     "conference": ""
   },
   {
@@ -4057,10 +4057,10 @@
   },
   {
     "display_name": "Illinois Fighting",
-    "games_played": 40,
-    "wins": 32,
+    "games_played": 41,
+    "wins": 33,
     "losses": 8,
-    "win_pct": 0.8,
+    "win_pct": 0.8048780487804879,
     "predictions_made": 41,
     "correct_predictions": 3,
     "prediction_accuracy": 0.07317073170731707,
@@ -4076,7 +4076,7 @@
     "predictions_made": 46,
     "correct_predictions": 22,
     "prediction_accuracy": 0.4782608695652174,
-    "avg_confidence": 0.7321285605430603,
+    "avg_confidence": 0.7327869534492493,
     "conference": ""
   },
   {
@@ -4105,14 +4105,14 @@
   },
   {
     "display_name": "Incarnate Word",
-    "games_played": 44,
-    "wins": 13,
+    "games_played": 45,
+    "wins": 14,
     "losses": 31,
-    "win_pct": 0.29545454545454547,
-    "predictions_made": 40,
+    "win_pct": 0.3111111111111111,
+    "predictions_made": 41,
     "correct_predictions": 27,
-    "prediction_accuracy": 0.675,
-    "avg_confidence": 0.772558331489563,
+    "prediction_accuracy": 0.6585365853658537,
+    "avg_confidence": 0.7744471430778503,
     "conference": "Southland"
   },
   {
@@ -4172,7 +4172,7 @@
     "predictions_made": 46,
     "correct_predictions": 30,
     "prediction_accuracy": 0.6521739130434783,
-    "avg_confidence": 0.7493222951889038,
+    "avg_confidence": 0.7503930926322937,
     "conference": "Big Ten"
   },
   {
@@ -4189,14 +4189,14 @@
   },
   {
     "display_name": "Jackson State",
-    "games_played": 44,
+    "games_played": 45,
     "wins": 14,
-    "losses": 30,
-    "win_pct": 0.3181818181818182,
-    "predictions_made": 43,
-    "correct_predictions": 28,
-    "prediction_accuracy": 0.6511627906976745,
-    "avg_confidence": 0.7494807839393616,
+    "losses": 31,
+    "win_pct": 0.3111111111111111,
+    "predictions_made": 44,
+    "correct_predictions": 29,
+    "prediction_accuracy": 0.6590909090909091,
+    "avg_confidence": 0.7513192892074585,
     "conference": ""
   },
   {
@@ -4205,10 +4205,10 @@
     "wins": 16,
     "losses": 30,
     "win_pct": 0.34782608695652173,
-    "predictions_made": 43,
+    "predictions_made": 44,
     "correct_predictions": 33,
-    "prediction_accuracy": 0.7674418604651163,
-    "avg_confidence": 0.794872522354126,
+    "prediction_accuracy": 0.75,
+    "avg_confidence": 0.7961254119873047,
     "conference": "ASUN"
   },
   {
@@ -4220,7 +4220,7 @@
     "predictions_made": 44,
     "correct_predictions": 20,
     "prediction_accuracy": 0.45454545454545453,
-    "avg_confidence": 0.750786542892456,
+    "avg_confidence": 0.7480120062828064,
     "conference": ""
   },
   {
@@ -4229,10 +4229,10 @@
     "wins": 27,
     "losses": 19,
     "win_pct": 0.5869565217391305,
-    "predictions_made": 45,
+    "predictions_made": 46,
     "correct_predictions": 31,
-    "prediction_accuracy": 0.6888888888888889,
-    "avg_confidence": 0.7166377305984497,
+    "prediction_accuracy": 0.6739130434782609,
+    "avg_confidence": 0.7185444235801697,
     "conference": "Sun Belt"
   },
   {
@@ -4460,7 +4460,7 @@
     "predictions_made": 40,
     "correct_predictions": 28,
     "prediction_accuracy": 0.7,
-    "avg_confidence": 0.7470191121101379,
+    "avg_confidence": 0.7465285062789917,
     "conference": ""
   },
   {
@@ -4472,7 +4472,7 @@
     "predictions_made": 1,
     "correct_predictions": 0,
     "prediction_accuracy": 0.0,
-    "avg_confidence": 0.5722867846488953,
+    "avg_confidence": 0.5444225072860718,
     "conference": ""
   },
   {
@@ -4489,14 +4489,14 @@
   },
   {
     "display_name": "Kent State Golden Flashes",
-    "games_played": 45,
-    "wins": 32,
+    "games_played": 46,
+    "wins": 33,
     "losses": 13,
-    "win_pct": 0.7111111111111111,
-    "predictions_made": 42,
+    "win_pct": 0.717391304347826,
+    "predictions_made": 43,
     "correct_predictions": 26,
-    "prediction_accuracy": 0.6190476190476191,
-    "avg_confidence": 0.7023030519485474,
+    "prediction_accuracy": 0.6046511627906976,
+    "avg_confidence": 0.7054875493049622,
     "conference": ""
   },
   {
@@ -4517,21 +4517,21 @@
     "wins": 31,
     "losses": 17,
     "win_pct": 0.6458333333333334,
-    "predictions_made": 47,
+    "predictions_made": 48,
     "correct_predictions": 26,
-    "prediction_accuracy": 0.5531914893617021,
-    "avg_confidence": 0.7174673676490784,
+    "prediction_accuracy": 0.5416666666666666,
+    "avg_confidence": 0.7202284932136536,
     "conference": "SEC"
   },
   {
     "display_name": "Kentucky Christian",
-    "games_played": 8,
+    "games_played": 9,
     "wins": 0,
-    "losses": 8,
+    "losses": 9,
     "win_pct": 0.0,
     "predictions_made": 8,
-    "correct_predictions": 7,
-    "prediction_accuracy": 0.875,
+    "correct_predictions": 8,
+    "prediction_accuracy": 1.0,
     "avg_confidence": 0.8475713133811951,
     "conference": ""
   },
@@ -4613,18 +4613,18 @@
     "wins": 27,
     "losses": 17,
     "win_pct": 0.6136363636363636,
-    "predictions_made": 42,
+    "predictions_made": 43,
     "correct_predictions": 26,
-    "prediction_accuracy": 0.6190476190476191,
-    "avg_confidence": 0.7559027671813965,
+    "prediction_accuracy": 0.6046511627906976,
+    "avg_confidence": 0.7520192265510559,
     "conference": "SEC"
   },
   {
     "display_name": "LSU New Orleans",
-    "games_played": 12,
+    "games_played": 13,
     "wins": 3,
-    "losses": 9,
-    "win_pct": 0.25,
+    "losses": 10,
+    "win_pct": 0.23076923076923078,
     "predictions_made": 13,
     "correct_predictions": 6,
     "prediction_accuracy": 0.46153846153846156,
@@ -4688,7 +4688,7 @@
     "predictions_made": 42,
     "correct_predictions": 19,
     "prediction_accuracy": 0.4523809523809524,
-    "avg_confidence": 0.7210681438446045,
+    "avg_confidence": 0.721449613571167,
     "conference": "Patriot"
   },
   {
@@ -4700,7 +4700,7 @@
     "predictions_made": 43,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5581395348837209,
-    "avg_confidence": 0.7221488952636719,
+    "avg_confidence": 0.7216925621032715,
     "conference": "Southland"
   },
   {
@@ -4813,10 +4813,10 @@
   },
   {
     "display_name": "Lehigh Mountain",
-    "games_played": 46,
+    "games_played": 47,
     "wins": 24,
-    "losses": 22,
-    "win_pct": 0.5217391304347826,
+    "losses": 23,
+    "win_pct": 0.5106382978723404,
     "predictions_made": 42,
     "correct_predictions": 19,
     "prediction_accuracy": 0.4523809523809524,
@@ -4952,7 +4952,7 @@
     "predictions_made": 44,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5227272727272727,
-    "avg_confidence": 0.7462409734725952,
+    "avg_confidence": 0.7457950115203857,
     "conference": "Ohio Valley"
   },
   {
@@ -4976,7 +4976,7 @@
     "predictions_made": 47,
     "correct_predictions": 32,
     "prediction_accuracy": 0.6808510638297872,
-    "avg_confidence": 0.7777355909347534,
+    "avg_confidence": 0.7777622938156128,
     "conference": "ASUN"
   },
   {
@@ -5012,7 +5012,7 @@
     "predictions_made": 38,
     "correct_predictions": 22,
     "prediction_accuracy": 0.5789473684210527,
-    "avg_confidence": 0.7218770980834961,
+    "avg_confidence": 0.7214193344116211,
     "conference": ""
   },
   {
@@ -5033,10 +5033,10 @@
     "wins": 24,
     "losses": 22,
     "win_pct": 0.5217391304347826,
-    "predictions_made": 42,
+    "predictions_made": 43,
     "correct_predictions": 25,
-    "prediction_accuracy": 0.5952380952380952,
-    "avg_confidence": 0.7215228080749512,
+    "prediction_accuracy": 0.5813953488372093,
+    "avg_confidence": 0.7240543365478516,
     "conference": "Big South"
   },
   {
@@ -5084,7 +5084,7 @@
     "predictions_made": 48,
     "correct_predictions": 30,
     "prediction_accuracy": 0.625,
-    "avg_confidence": 0.7448039650917053,
+    "avg_confidence": 0.7443951964378357,
     "conference": "Conference USA"
   },
   {
@@ -5113,13 +5113,13 @@
   },
   {
     "display_name": "Loyola Chicago",
-    "games_played": 45,
+    "games_played": 46,
     "wins": 17,
-    "losses": 28,
-    "win_pct": 0.37777777777777777,
+    "losses": 29,
+    "win_pct": 0.3695652173913043,
     "predictions_made": 42,
-    "correct_predictions": 19,
-    "prediction_accuracy": 0.4523809523809524,
+    "correct_predictions": 20,
+    "prediction_accuracy": 0.47619047619047616,
     "avg_confidence": 0.7305771708488464,
     "conference": "Atlantic 10"
   },
@@ -5144,7 +5144,7 @@
     "predictions_made": 43,
     "correct_predictions": 19,
     "prediction_accuracy": 0.4418604651162791,
-    "avg_confidence": 0.745288074016571,
+    "avg_confidence": 0.7454094290733337,
     "conference": "WCC"
   },
   {
@@ -5165,10 +5165,10 @@
     "wins": 0,
     "losses": 1,
     "win_pct": 0.0,
-    "predictions_made": 0,
+    "predictions_made": 1,
     "correct_predictions": 0,
     "prediction_accuracy": 0.0,
-    "avg_confidence": 0.0,
+    "avg_confidence": 0.8500000238418579,
     "conference": ""
   },
   {
@@ -5305,13 +5305,13 @@
   },
   {
     "display_name": "Manhattan",
-    "games_played": 45,
-    "wins": 18,
+    "games_played": 46,
+    "wins": 19,
     "losses": 27,
-    "win_pct": 0.4,
+    "win_pct": 0.41304347826086957,
     "predictions_made": 42,
-    "correct_predictions": 30,
-    "prediction_accuracy": 0.7142857142857143,
+    "correct_predictions": 31,
+    "prediction_accuracy": 0.7380952380952381,
     "avg_confidence": 0.760496973991394,
     "conference": "MAAC"
   },
@@ -5333,10 +5333,10 @@
     "wins": 0,
     "losses": 1,
     "win_pct": 0.0,
-    "predictions_made": 1,
+    "predictions_made": 2,
     "correct_predictions": 1,
-    "prediction_accuracy": 1.0,
-    "avg_confidence": 0.7964606881141663,
+    "prediction_accuracy": 0.5,
+    "avg_confidence": 0.8232303857803345,
     "conference": ""
   },
   {
@@ -5365,13 +5365,13 @@
   },
   {
     "display_name": "Marist Red Foxes",
-    "games_played": 41,
+    "games_played": 42,
     "wins": 23,
-    "losses": 18,
-    "win_pct": 0.5609756097560976,
+    "losses": 19,
+    "win_pct": 0.5476190476190477,
     "predictions_made": 40,
-    "correct_predictions": 23,
-    "prediction_accuracy": 0.575,
+    "correct_predictions": 24,
+    "prediction_accuracy": 0.6,
     "avg_confidence": 0.7353802919387817,
     "conference": ""
   },
@@ -5384,7 +5384,7 @@
     "predictions_made": 43,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5581395348837209,
-    "avg_confidence": 0.7774587273597717,
+    "avg_confidence": 0.7787505984306335,
     "conference": "Big East"
   },
   {
@@ -5461,10 +5461,10 @@
   },
   {
     "display_name": "Massachusetts",
-    "games_played": 44,
-    "wins": 23,
+    "games_played": 45,
+    "wins": 24,
     "losses": 21,
-    "win_pct": 0.5227272727272727,
+    "win_pct": 0.5333333333333333,
     "predictions_made": 41,
     "correct_predictions": 21,
     "prediction_accuracy": 0.5121951219512195,
@@ -5612,7 +5612,7 @@
     "predictions_made": 44,
     "correct_predictions": 32,
     "prediction_accuracy": 0.7272727272727273,
-    "avg_confidence": 0.7539665102958679,
+    "avg_confidence": 0.7552289962768555,
     "conference": "Southern"
   },
   {
@@ -5665,13 +5665,13 @@
   },
   {
     "display_name": "Miami (FL)",
-    "games_played": 48,
-    "wins": 36,
+    "games_played": 49,
+    "wins": 37,
     "losses": 12,
-    "win_pct": 0.75,
+    "win_pct": 0.7551020408163265,
     "predictions_made": 44,
-    "correct_predictions": 30,
-    "prediction_accuracy": 0.6818181818181818,
+    "correct_predictions": 31,
+    "prediction_accuracy": 0.7045454545454546,
     "avg_confidence": 0.7684993743896484,
     "conference": ""
   },
@@ -5684,7 +5684,7 @@
     "predictions_made": 42,
     "correct_predictions": 33,
     "prediction_accuracy": 0.7857142857142857,
-    "avg_confidence": 0.7872010469436646,
+    "avg_confidence": 0.7865232825279236,
     "conference": "MAC"
   },
   {
@@ -5821,10 +5821,10 @@
   },
   {
     "display_name": "Middle Tennessee",
-    "games_played": 45,
-    "wins": 25,
+    "games_played": 46,
+    "wins": 26,
     "losses": 20,
-    "win_pct": 0.5555555555555556,
+    "win_pct": 0.5652173913043478,
     "predictions_made": 43,
     "correct_predictions": 29,
     "prediction_accuracy": 0.6744186046511628,
@@ -5905,13 +5905,13 @@
   },
   {
     "display_name": "Minnesota",
-    "games_played": 45,
-    "wins": 23,
+    "games_played": 46,
+    "wins": 24,
     "losses": 22,
-    "win_pct": 0.5111111111111111,
+    "win_pct": 0.5217391304347826,
     "predictions_made": 42,
-    "correct_predictions": 25,
-    "prediction_accuracy": 0.5952380952380952,
+    "correct_predictions": 26,
+    "prediction_accuracy": 0.6190476190476191,
     "avg_confidence": 0.7488300800323486,
     "conference": "Big Ten"
   },
@@ -5957,10 +5957,10 @@
     "wins": 22,
     "losses": 23,
     "win_pct": 0.4888888888888889,
-    "predictions_made": 41,
+    "predictions_made": 42,
     "correct_predictions": 27,
-    "prediction_accuracy": 0.6585365853658537,
-    "avg_confidence": 0.7515987157821655,
+    "prediction_accuracy": 0.6428571428571429,
+    "avg_confidence": 0.7468765377998352,
     "conference": ""
   },
   {
@@ -5993,18 +5993,18 @@
     "wins": 3,
     "losses": 41,
     "win_pct": 0.06818181818181818,
-    "predictions_made": 41,
+    "predictions_made": 42,
     "correct_predictions": 32,
-    "prediction_accuracy": 0.7804878048780488,
-    "avg_confidence": 0.8335496783256531,
+    "prediction_accuracy": 0.7619047619047619,
+    "avg_confidence": 0.8339413404464722,
     "conference": ""
   },
   {
     "display_name": "Missouri",
-    "games_played": 45,
+    "games_played": 46,
     "wins": 27,
-    "losses": 18,
-    "win_pct": 0.6,
+    "losses": 19,
+    "win_pct": 0.5869565217391305,
     "predictions_made": 44,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5454545454545454,
@@ -6077,9 +6077,9 @@
     "wins": 0,
     "losses": 1,
     "win_pct": 0.0,
-    "predictions_made": 1,
+    "predictions_made": 2,
     "correct_predictions": 1,
-    "prediction_accuracy": 1.0,
+    "prediction_accuracy": 0.5,
     "avg_confidence": 0.8500000238418579,
     "conference": ""
   },
@@ -6104,7 +6104,7 @@
     "predictions_made": 46,
     "correct_predictions": 29,
     "prediction_accuracy": 0.6304347826086957,
-    "avg_confidence": 0.7030860185623169,
+    "avg_confidence": 0.7042102813720703,
     "conference": "CAA"
   },
   {
@@ -6128,18 +6128,18 @@
     "predictions_made": 44,
     "correct_predictions": 25,
     "prediction_accuracy": 0.5681818181818182,
-    "avg_confidence": 0.7326030135154724,
+    "avg_confidence": 0.7337783575057983,
     "conference": "Big Sky"
   },
   {
     "display_name": "Montana State",
-    "games_played": 43,
-    "wins": 23,
+    "games_played": 44,
+    "wins": 24,
     "losses": 20,
-    "win_pct": 0.5348837209302325,
+    "win_pct": 0.5454545454545454,
     "predictions_made": 41,
-    "correct_predictions": 27,
-    "prediction_accuracy": 0.6585365853658537,
+    "correct_predictions": 28,
+    "prediction_accuracy": 0.6829268292682927,
     "avg_confidence": 0.7679715752601624,
     "conference": ""
   },
@@ -6181,13 +6181,13 @@
   },
   {
     "display_name": "Morehead State",
-    "games_played": 47,
-    "wins": 26,
+    "games_played": 48,
+    "wins": 27,
     "losses": 21,
-    "win_pct": 0.5531914893617021,
+    "win_pct": 0.5625,
     "predictions_made": 44,
-    "correct_predictions": 27,
-    "prediction_accuracy": 0.6136363636363636,
+    "correct_predictions": 28,
+    "prediction_accuracy": 0.6363636363636364,
     "avg_confidence": 0.7261598110198975,
     "conference": ""
   },
@@ -6221,10 +6221,10 @@
     "wins": 0,
     "losses": 1,
     "win_pct": 0.0,
-    "predictions_made": 1,
+    "predictions_made": 2,
     "correct_predictions": 0,
     "prediction_accuracy": 0.0,
-    "avg_confidence": 0.5045945644378662,
+    "avg_confidence": 0.6772972941398621,
     "conference": ""
   },
   {
@@ -6313,13 +6313,13 @@
   },
   {
     "display_name": "Mount St. Mary's",
-    "games_played": 44,
-    "wins": 18,
+    "games_played": 45,
+    "wins": 19,
     "losses": 26,
-    "win_pct": 0.4090909090909091,
+    "win_pct": 0.4222222222222222,
     "predictions_made": 43,
-    "correct_predictions": 30,
-    "prediction_accuracy": 0.6976744186046512,
+    "correct_predictions": 31,
+    "prediction_accuracy": 0.7209302325581395,
     "avg_confidence": 0.7588701248168945,
     "conference": ""
   },
@@ -6368,7 +6368,7 @@
     "predictions_made": 45,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5333333333333333,
-    "avg_confidence": 0.7560986280441284,
+    "avg_confidence": 0.7572478652000427,
     "conference": "America East"
   },
   {
@@ -6385,13 +6385,13 @@
   },
   {
     "display_name": "Nebraska Cornhuskers",
-    "games_played": 47,
-    "wins": 39,
+    "games_played": 48,
+    "wins": 40,
     "losses": 8,
-    "win_pct": 0.8297872340425532,
+    "win_pct": 0.8333333333333334,
     "predictions_made": 42,
-    "correct_predictions": 31,
-    "prediction_accuracy": 0.7380952380952381,
+    "correct_predictions": 32,
+    "prediction_accuracy": 0.7619047619047619,
     "avg_confidence": 0.772424042224884,
     "conference": ""
   },
@@ -6421,13 +6421,13 @@
   },
   {
     "display_name": "Nevada Wolf Pack",
-    "games_played": 49,
-    "wins": 34,
+    "games_played": 50,
+    "wins": 35,
     "losses": 15,
-    "win_pct": 0.6938775510204082,
+    "win_pct": 0.7,
     "predictions_made": 45,
-    "correct_predictions": 31,
-    "prediction_accuracy": 0.6888888888888889,
+    "correct_predictions": 32,
+    "prediction_accuracy": 0.7111111111111111,
     "avg_confidence": 0.7255632281303406,
     "conference": ""
   },
@@ -6457,25 +6457,25 @@
   },
   {
     "display_name": "New Hampshire",
-    "games_played": 43,
+    "games_played": 44,
     "wins": 15,
-    "losses": 28,
-    "win_pct": 0.3488372093023256,
+    "losses": 29,
+    "win_pct": 0.3409090909090909,
     "predictions_made": 43,
-    "correct_predictions": 31,
-    "prediction_accuracy": 0.7209302325581395,
-    "avg_confidence": 0.7688387632369995,
+    "correct_predictions": 32,
+    "prediction_accuracy": 0.7441860465116279,
+    "avg_confidence": 0.7700844407081604,
     "conference": "America East"
   },
   {
     "display_name": "New Haven Chargers",
-    "games_played": 44,
+    "games_played": 45,
     "wins": 20,
-    "losses": 24,
-    "win_pct": 0.45454545454545453,
+    "losses": 25,
+    "win_pct": 0.4444444444444444,
     "predictions_made": 40,
-    "correct_predictions": 18,
-    "prediction_accuracy": 0.45,
+    "correct_predictions": 19,
+    "prediction_accuracy": 0.475,
     "avg_confidence": 0.7252002954483032,
     "conference": ""
   },
@@ -6488,7 +6488,7 @@
     "predictions_made": 45,
     "correct_predictions": 31,
     "prediction_accuracy": 0.6888888888888889,
-    "avg_confidence": 0.7710498571395874,
+    "avg_confidence": 0.7725173830986023,
     "conference": "Mountain West"
   },
   {
@@ -6553,10 +6553,10 @@
   },
   {
     "display_name": "Niagara Purple",
-    "games_played": 42,
-    "wins": 13,
+    "games_played": 43,
+    "wins": 14,
     "losses": 29,
-    "win_pct": 0.30952380952380953,
+    "win_pct": 0.32558139534883723,
     "predictions_made": 38,
     "correct_predictions": 26,
     "prediction_accuracy": 0.6842105263157895,
@@ -6596,7 +6596,7 @@
     "predictions_made": 45,
     "correct_predictions": 27,
     "prediction_accuracy": 0.6,
-    "avg_confidence": 0.7382299900054932,
+    "avg_confidence": 0.7377939224243164,
     "conference": ""
   },
   {
@@ -6644,7 +6644,7 @@
     "predictions_made": 42,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5714285714285714,
-    "avg_confidence": 0.7498399019241333,
+    "avg_confidence": 0.7493727207183838,
     "conference": "CAA"
   },
   {
@@ -6653,10 +6653,10 @@
     "wins": 17,
     "losses": 29,
     "win_pct": 0.3695652173913043,
-    "predictions_made": 46,
+    "predictions_made": 47,
     "correct_predictions": 30,
-    "prediction_accuracy": 0.6521739130434783,
-    "avg_confidence": 0.7497713565826416,
+    "prediction_accuracy": 0.6382978723404256,
+    "avg_confidence": 0.7516748309135437,
     "conference": "MEAC"
   },
   {
@@ -6709,26 +6709,26 @@
   },
   {
     "display_name": "North Dakota Fighting",
-    "games_played": 40,
+    "games_played": 41,
     "wins": 23,
-    "losses": 17,
-    "win_pct": 0.575,
+    "losses": 18,
+    "win_pct": 0.5609756097560976,
     "predictions_made": 42,
-    "correct_predictions": 12,
-    "prediction_accuracy": 0.2857142857142857,
-    "avg_confidence": 0.7360935807228088,
+    "correct_predictions": 13,
+    "prediction_accuracy": 0.30952380952380953,
+    "avg_confidence": 0.7356263399124146,
     "conference": ""
   },
   {
     "display_name": "North Dakota State",
-    "games_played": 50,
-    "wins": 31,
+    "games_played": 51,
+    "wins": 32,
     "losses": 19,
-    "win_pct": 0.62,
+    "win_pct": 0.6274509803921569,
     "predictions_made": 49,
-    "correct_predictions": 29,
-    "prediction_accuracy": 0.5918367346938775,
-    "avg_confidence": 0.7448201179504395,
+    "correct_predictions": 30,
+    "prediction_accuracy": 0.6122448979591837,
+    "avg_confidence": 0.7459537982940674,
     "conference": ""
   },
   {
@@ -6769,10 +6769,10 @@
   },
   {
     "display_name": "North Texas",
-    "games_played": 45,
+    "games_played": 46,
     "wins": 27,
-    "losses": 18,
-    "win_pct": 0.6,
+    "losses": 19,
+    "win_pct": 0.5869565217391305,
     "predictions_made": 44,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5227272727272727,
@@ -6788,7 +6788,7 @@
     "predictions_made": 41,
     "correct_predictions": 21,
     "prediction_accuracy": 0.5121951219512195,
-    "avg_confidence": 0.773488461971283,
+    "avg_confidence": 0.7777484059333801,
     "conference": "CAA"
   },
   {
@@ -6809,21 +6809,21 @@
     "wins": 15,
     "losses": 29,
     "win_pct": 0.3409090909090909,
-    "predictions_made": 43,
+    "predictions_made": 44,
     "correct_predictions": 32,
-    "prediction_accuracy": 0.7441860465116279,
-    "avg_confidence": 0.8055988550186157,
+    "prediction_accuracy": 0.7272727272727273,
+    "avg_confidence": 0.8063632845878601,
     "conference": "Big Sky"
   },
   {
     "display_name": "Northern Colorado",
-    "games_played": 45,
-    "wins": 26,
+    "games_played": 46,
+    "wins": 27,
     "losses": 19,
-    "win_pct": 0.5777777777777777,
+    "win_pct": 0.5869565217391305,
     "predictions_made": 42,
-    "correct_predictions": 16,
-    "prediction_accuracy": 0.38095238095238093,
+    "correct_predictions": 17,
+    "prediction_accuracy": 0.40476190476190477,
     "avg_confidence": 0.7037900686264038,
     "conference": "Big Sky"
   },
@@ -6848,18 +6848,18 @@
     "predictions_made": 47,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5106382978723404,
-    "avg_confidence": 0.7494561076164246,
+    "avg_confidence": 0.7497051954269409,
     "conference": ""
   },
   {
     "display_name": "Northern Kentucky Norse",
-    "games_played": 47,
-    "wins": 27,
+    "games_played": 48,
+    "wins": 28,
     "losses": 20,
-    "win_pct": 0.574468085106383,
+    "win_pct": 0.5833333333333334,
     "predictions_made": 44,
-    "correct_predictions": 26,
-    "prediction_accuracy": 0.5909090909090909,
+    "correct_predictions": 27,
+    "prediction_accuracy": 0.6136363636363636,
     "avg_confidence": 0.7298986911773682,
     "conference": ""
   },
@@ -6893,10 +6893,10 @@
     "wins": 0,
     "losses": 6,
     "win_pct": 0.0,
-    "predictions_made": 3,
+    "predictions_made": 4,
     "correct_predictions": 3,
-    "prediction_accuracy": 1.0,
-    "avg_confidence": 0.8500000834465027,
+    "prediction_accuracy": 0.75,
+    "avg_confidence": 0.8500000238418579,
     "conference": ""
   },
   {
@@ -6913,13 +6913,13 @@
   },
   {
     "display_name": "Northwestern",
-    "games_played": 46,
+    "games_played": 47,
     "wins": 21,
-    "losses": 25,
-    "win_pct": 0.45652173913043476,
+    "losses": 26,
+    "win_pct": 0.44680851063829785,
     "predictions_made": 43,
-    "correct_predictions": 30,
-    "prediction_accuracy": 0.6976744186046512,
+    "correct_predictions": 31,
+    "prediction_accuracy": 0.7209302325581395,
     "avg_confidence": 0.7636497020721436,
     "conference": "Big Ten"
   },
@@ -6956,7 +6956,7 @@
     "predictions_made": 43,
     "correct_predictions": 30,
     "prediction_accuracy": 0.6976744186046512,
-    "avg_confidence": 0.7532984614372253,
+    "avg_confidence": 0.753542423248291,
     "conference": ""
   },
   {
@@ -6989,10 +6989,10 @@
     "wins": 0,
     "losses": 5,
     "win_pct": 0.0,
-    "predictions_made": 3,
+    "predictions_made": 4,
     "correct_predictions": 3,
-    "prediction_accuracy": 1.0,
-    "avg_confidence": 0.8500000834465027,
+    "prediction_accuracy": 0.75,
+    "avg_confidence": 0.8500000238418579,
     "conference": ""
   },
   {
@@ -7064,7 +7064,7 @@
     "predictions_made": 41,
     "correct_predictions": 27,
     "prediction_accuracy": 0.6585365853658537,
-    "avg_confidence": 0.7499988079071045,
+    "avg_confidence": 0.7512848377227783,
     "conference": "MAC"
   },
   {
@@ -7109,10 +7109,10 @@
     "wins": 29,
     "losses": 20,
     "win_pct": 0.5918367346938775,
-    "predictions_made": 47,
+    "predictions_made": 48,
     "correct_predictions": 28,
-    "prediction_accuracy": 0.5957446808510638,
-    "avg_confidence": 0.7491281628608704,
+    "prediction_accuracy": 0.5833333333333334,
+    "avg_confidence": 0.7520750164985657,
     "conference": "SEC"
   },
   {
@@ -7153,13 +7153,13 @@
   },
   {
     "display_name": "Oklahoma State",
-    "games_played": 47,
-    "wins": 29,
+    "games_played": 48,
+    "wins": 30,
     "losses": 18,
-    "win_pct": 0.6170212765957447,
+    "win_pct": 0.625,
     "predictions_made": 46,
-    "correct_predictions": 32,
-    "prediction_accuracy": 0.6956521739130435,
+    "correct_predictions": 33,
+    "prediction_accuracy": 0.717391304347826,
     "avg_confidence": 0.7206372022628784,
     "conference": ""
   },
@@ -7169,10 +7169,10 @@
     "wins": 21,
     "losses": 25,
     "win_pct": 0.45652173913043476,
-    "predictions_made": 44,
+    "predictions_made": 45,
     "correct_predictions": 29,
-    "prediction_accuracy": 0.6590909090909091,
-    "avg_confidence": 0.7694995403289795,
+    "prediction_accuracy": 0.6444444444444445,
+    "avg_confidence": 0.7646942734718323,
     "conference": "Sun Belt"
   },
   {
@@ -7193,10 +7193,10 @@
     "wins": 26,
     "losses": 21,
     "win_pct": 0.5531914893617021,
-    "predictions_made": 45,
+    "predictions_made": 46,
     "correct_predictions": 27,
-    "prediction_accuracy": 0.6,
-    "avg_confidence": 0.7294479608535767,
+    "prediction_accuracy": 0.5869565217391305,
+    "avg_confidence": 0.7316421270370483,
     "conference": "SEC"
   },
   {
@@ -7213,14 +7213,14 @@
   },
   {
     "display_name": "Omaha",
-    "games_played": 46,
+    "games_played": 47,
     "wins": 22,
-    "losses": 24,
-    "win_pct": 0.4782608695652174,
-    "predictions_made": 42,
+    "losses": 25,
+    "win_pct": 0.46808510638297873,
+    "predictions_made": 43,
     "correct_predictions": 24,
-    "prediction_accuracy": 0.5714285714285714,
-    "avg_confidence": 0.7716277241706848,
+    "prediction_accuracy": 0.5581395348837209,
+    "avg_confidence": 0.7700163125991821,
     "conference": "Summit"
   },
   {
@@ -7237,10 +7237,10 @@
   },
   {
     "display_name": "Oregon Ducks",
-    "games_played": 44,
-    "wins": 19,
+    "games_played": 45,
+    "wins": 20,
     "losses": 25,
-    "win_pct": 0.4318181818181818,
+    "win_pct": 0.4444444444444444,
     "predictions_made": 41,
     "correct_predictions": 28,
     "prediction_accuracy": 0.6829268292682927,
@@ -7256,7 +7256,7 @@
     "predictions_made": 45,
     "correct_predictions": 31,
     "prediction_accuracy": 0.6888888888888889,
-    "avg_confidence": 0.7442688941955566,
+    "avg_confidence": 0.7466524839401245,
     "conference": ""
   },
   {
@@ -7328,7 +7328,7 @@
     "predictions_made": 45,
     "correct_predictions": 25,
     "prediction_accuracy": 0.5555555555555556,
-    "avg_confidence": 0.7657273411750793,
+    "avg_confidence": 0.7669617533683777,
     "conference": "WCC"
   },
   {
@@ -7361,9 +7361,9 @@
     "wins": 0,
     "losses": 1,
     "win_pct": 0.0,
-    "predictions_made": 1,
+    "predictions_made": 2,
     "correct_predictions": 1,
-    "prediction_accuracy": 1.0,
+    "prediction_accuracy": 0.5,
     "avg_confidence": 0.8500000238418579,
     "conference": ""
   },
@@ -7436,7 +7436,7 @@
     "predictions_made": 42,
     "correct_predictions": 30,
     "prediction_accuracy": 0.7142857142857143,
-    "avg_confidence": 0.7793608903884888,
+    "avg_confidence": 0.7794851660728455,
     "conference": "Big Ten"
   },
   {
@@ -7640,7 +7640,7 @@
     "predictions_made": 39,
     "correct_predictions": 25,
     "prediction_accuracy": 0.6410256410256411,
-    "avg_confidence": 0.7007302641868591,
+    "avg_confidence": 0.7002270817756653,
     "conference": ""
   },
   {
@@ -7676,7 +7676,7 @@
     "predictions_made": 45,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5111111111111111,
-    "avg_confidence": 0.751102864742279,
+    "avg_confidence": 0.7522520422935486,
     "conference": "WCC"
   },
   {
@@ -7697,10 +7697,10 @@
     "wins": 0,
     "losses": 3,
     "win_pct": 0.0,
-    "predictions_made": 3,
+    "predictions_made": 4,
     "correct_predictions": 3,
-    "prediction_accuracy": 1.0,
-    "avg_confidence": 0.8446187973022461,
+    "prediction_accuracy": 0.75,
+    "avg_confidence": 0.8459640741348267,
     "conference": ""
   },
   {
@@ -7724,7 +7724,7 @@
     "predictions_made": 44,
     "correct_predictions": 28,
     "prediction_accuracy": 0.6363636363636364,
-    "avg_confidence": 0.7608632445335388,
+    "avg_confidence": 0.7587554454803467,
     "conference": "ACC"
   },
   {
@@ -7793,18 +7793,18 @@
     "wins": 21,
     "losses": 27,
     "win_pct": 0.4375,
-    "predictions_made": 43,
+    "predictions_made": 44,
     "correct_predictions": 27,
-    "prediction_accuracy": 0.627906976744186,
-    "avg_confidence": 0.77195143699646,
+    "prediction_accuracy": 0.6136363636363636,
+    "avg_confidence": 0.7733299732208252,
     "conference": "WCC"
   },
   {
     "display_name": "Portland State",
-    "games_played": 44,
+    "games_played": 45,
     "wins": 29,
-    "losses": 15,
-    "win_pct": 0.6590909090909091,
+    "losses": 16,
+    "win_pct": 0.6444444444444445,
     "predictions_made": 42,
     "correct_predictions": 28,
     "prediction_accuracy": 0.6666666666666666,
@@ -7829,10 +7829,10 @@
     "wins": 21,
     "losses": 25,
     "win_pct": 0.45652173913043476,
-    "predictions_made": 43,
+    "predictions_made": 44,
     "correct_predictions": 29,
-    "prediction_accuracy": 0.6744186046511628,
-    "avg_confidence": 0.7646151781082153,
+    "prediction_accuracy": 0.6590909090909091,
+    "avg_confidence": 0.7665557861328125,
     "conference": "Big South"
   },
   {
@@ -7844,7 +7844,7 @@
     "predictions_made": 39,
     "correct_predictions": 20,
     "prediction_accuracy": 0.5128205128205128,
-    "avg_confidence": 0.7577100396156311,
+    "avg_confidence": 0.7583312392234802,
     "conference": "Ivy League"
   },
   {
@@ -7868,7 +7868,7 @@
     "predictions_made": 43,
     "correct_predictions": 25,
     "prediction_accuracy": 0.5813953488372093,
-    "avg_confidence": 0.7512497901916504,
+    "avg_confidence": 0.7507933974266052,
     "conference": "Big East"
   },
   {
@@ -7892,7 +7892,7 @@
     "predictions_made": 51,
     "correct_predictions": 32,
     "prediction_accuracy": 0.6274509803921569,
-    "avg_confidence": 0.7258485555648804,
+    "avg_confidence": 0.7292732000350952,
     "conference": "Big Ten"
   },
   {
@@ -7916,7 +7916,7 @@
     "predictions_made": 47,
     "correct_predictions": 31,
     "prediction_accuracy": 0.6595744680851063,
-    "avg_confidence": 0.7759772539138794,
+    "avg_confidence": 0.775607168674469,
     "conference": "ASUN"
   },
   {
@@ -7928,7 +7928,7 @@
     "predictions_made": 41,
     "correct_predictions": 20,
     "prediction_accuracy": 0.4878048780487805,
-    "avg_confidence": 0.7396538257598877,
+    "avg_confidence": 0.7409151792526245,
     "conference": "MAAC"
   },
   {
@@ -7952,7 +7952,7 @@
     "predictions_made": 42,
     "correct_predictions": 29,
     "prediction_accuracy": 0.6904761904761905,
-    "avg_confidence": 0.7425180077552795,
+    "avg_confidence": 0.745219886302948,
     "conference": "Big South"
   },
   {
@@ -8069,10 +8069,22 @@
     "wins": 0,
     "losses": 1,
     "win_pct": 0.0,
-    "predictions_made": 2,
+    "predictions_made": 1,
     "correct_predictions": 1,
-    "prediction_accuracy": 0.5,
-    "avg_confidence": 0.7764841318130493,
+    "prediction_accuracy": 1.0,
+    "avg_confidence": 0.7029682397842407,
+    "conference": ""
+  },
+  {
+    "display_name": "Regis University Rangers",
+    "games_played": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_pct": 0.0,
+    "predictions_made": 1,
+    "correct_predictions": 1,
+    "prediction_accuracy": 1.0,
+    "avg_confidence": 0.8500000238418579,
     "conference": ""
   },
   {
@@ -8096,7 +8108,7 @@
     "predictions_made": 41,
     "correct_predictions": 21,
     "prediction_accuracy": 0.5121951219512195,
-    "avg_confidence": 0.7155583500862122,
+    "avg_confidence": 0.7150797247886658,
     "conference": "Atlantic 10"
   },
   {
@@ -8132,7 +8144,7 @@
     "predictions_made": 42,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5476190476190477,
-    "avg_confidence": 0.7480674386024475,
+    "avg_confidence": 0.7476001977920532,
     "conference": "American"
   },
   {
@@ -8144,7 +8156,7 @@
     "predictions_made": 42,
     "correct_predictions": 19,
     "prediction_accuracy": 0.4523809523809524,
-    "avg_confidence": 0.7162575721740723,
+    "avg_confidence": 0.7166390419006348,
     "conference": "Atlantic 10"
   },
   {
@@ -8197,14 +8209,14 @@
   },
   {
     "display_name": "Robert Morris",
-    "games_played": 45,
+    "games_played": 46,
     "wins": 25,
-    "losses": 20,
-    "win_pct": 0.5555555555555556,
+    "losses": 21,
+    "win_pct": 0.5434782608695652,
     "predictions_made": 43,
-    "correct_predictions": 23,
-    "prediction_accuracy": 0.5348837209302325,
-    "avg_confidence": 0.7410333156585693,
+    "correct_predictions": 24,
+    "prediction_accuracy": 0.5581395348837209,
+    "avg_confidence": 0.7422595620155334,
     "conference": "Horizon"
   },
   {
@@ -8213,10 +8225,10 @@
     "wins": 0,
     "losses": 2,
     "win_pct": 0.0,
-    "predictions_made": 2,
+    "predictions_made": 3,
     "correct_predictions": 2,
-    "prediction_accuracy": 1.0,
-    "avg_confidence": 0.8441848158836365,
+    "prediction_accuracy": 0.6666666666666666,
+    "avg_confidence": 0.846123218536377,
     "conference": ""
   },
   {
@@ -8269,13 +8281,13 @@
   },
   {
     "display_name": "Rutgers",
-    "games_played": 45,
-    "wins": 21,
+    "games_played": 46,
+    "wins": 22,
     "losses": 24,
-    "win_pct": 0.4666666666666667,
+    "win_pct": 0.4782608695652174,
     "predictions_made": 43,
-    "correct_predictions": 30,
-    "prediction_accuracy": 0.6976744186046512,
+    "correct_predictions": 31,
+    "prediction_accuracy": 0.7209302325581395,
     "avg_confidence": 0.7692593336105347,
     "conference": "Big Ten"
   },
@@ -8300,7 +8312,7 @@
     "predictions_made": 38,
     "correct_predictions": 22,
     "prediction_accuracy": 0.5789473684210527,
-    "avg_confidence": 0.7493319511413574,
+    "avg_confidence": 0.749608039855957,
     "conference": "Southland"
   },
   {
@@ -8324,7 +8336,7 @@
     "predictions_made": 40,
     "correct_predictions": 12,
     "prediction_accuracy": 0.3,
-    "avg_confidence": 0.7408174872398376,
+    "avg_confidence": 0.7418319582939148,
     "conference": "ACC"
   },
   {
@@ -8456,15 +8468,15 @@
     "predictions_made": 38,
     "correct_predictions": 28,
     "prediction_accuracy": 0.7368421052631579,
-    "avg_confidence": 0.813789427280426,
+    "avg_confidence": 0.8152511715888977,
     "conference": ""
   },
   {
     "display_name": "Sacred Heart Pioneers",
-    "games_played": 45,
+    "games_played": 46,
     "wins": 18,
-    "losses": 27,
-    "win_pct": 0.4,
+    "losses": 28,
+    "win_pct": 0.391304347826087,
     "predictions_made": 42,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5714285714285714,
@@ -8504,7 +8516,7 @@
     "predictions_made": 45,
     "correct_predictions": 32,
     "prediction_accuracy": 0.7111111111111111,
-    "avg_confidence": 0.7377986311912537,
+    "avg_confidence": 0.737914502620697,
     "conference": ""
   },
   {
@@ -8533,13 +8545,13 @@
   },
   {
     "display_name": "Saint Louis",
-    "games_played": 47,
-    "wins": 37,
+    "games_played": 48,
+    "wins": 38,
     "losses": 10,
-    "win_pct": 0.7872340425531915,
+    "win_pct": 0.7916666666666666,
     "predictions_made": 45,
-    "correct_predictions": 33,
-    "prediction_accuracy": 0.7333333333333333,
+    "correct_predictions": 34,
+    "prediction_accuracy": 0.7555555555555555,
     "avg_confidence": 0.7740272283554077,
     "conference": "Atlantic 10"
   },
@@ -8576,7 +8588,7 @@
     "predictions_made": 43,
     "correct_predictions": 33,
     "prediction_accuracy": 0.7674418604651163,
-    "avg_confidence": 0.7686163187026978,
+    "avg_confidence": 0.7657773494720459,
     "conference": "WCC"
   },
   {
@@ -8588,7 +8600,7 @@
     "predictions_made": 37,
     "correct_predictions": 19,
     "prediction_accuracy": 0.5135135135135135,
-    "avg_confidence": 0.7839407920837402,
+    "avg_confidence": 0.7831876873970032,
     "conference": "MAAC"
   },
   {
@@ -8660,7 +8672,7 @@
     "predictions_made": 42,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5476190476190477,
-    "avg_confidence": 0.7640352845191956,
+    "avg_confidence": 0.7639093995094299,
     "conference": "Southern"
   },
   {
@@ -8677,14 +8689,14 @@
   },
   {
     "display_name": "San Diego Toreros",
-    "games_played": 45,
+    "games_played": 46,
     "wins": 21,
-    "losses": 24,
-    "win_pct": 0.4666666666666667,
+    "losses": 25,
+    "win_pct": 0.45652173913043476,
     "predictions_made": 42,
-    "correct_predictions": 22,
-    "prediction_accuracy": 0.5238095238095238,
-    "avg_confidence": 0.7360141277313232,
+    "correct_predictions": 23,
+    "prediction_accuracy": 0.5476190476190477,
+    "avg_confidence": 0.7353507280349731,
     "conference": ""
   },
   {
@@ -8696,7 +8708,7 @@
     "predictions_made": 43,
     "correct_predictions": 25,
     "prediction_accuracy": 0.5813953488372093,
-    "avg_confidence": 0.7311119437217712,
+    "avg_confidence": 0.7245827317237854,
     "conference": ""
   },
   {
@@ -8720,7 +8732,7 @@
     "predictions_made": 41,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5853658536585366,
-    "avg_confidence": 0.7511080503463745,
+    "avg_confidence": 0.7512352466583252,
     "conference": ""
   },
   {
@@ -8732,7 +8744,7 @@
     "predictions_made": 46,
     "correct_predictions": 29,
     "prediction_accuracy": 0.6304347826086957,
-    "avg_confidence": 0.7587977647781372,
+    "avg_confidence": 0.7611295580863953,
     "conference": "WCC"
   },
   {
@@ -8804,7 +8816,7 @@
     "predictions_made": 42,
     "correct_predictions": 12,
     "prediction_accuracy": 0.2857142857142857,
-    "avg_confidence": 0.741120457649231,
+    "avg_confidence": 0.7413702011108398,
     "conference": "WCC"
   },
   {
@@ -8816,7 +8828,7 @@
     "predictions_made": 43,
     "correct_predictions": 29,
     "prediction_accuracy": 0.6744186046511628,
-    "avg_confidence": 0.7641426920890808,
+    "avg_confidence": 0.7640197277069092,
     "conference": "Big East"
   },
   {
@@ -8857,10 +8869,10 @@
   },
   {
     "display_name": "Siena Saints",
-    "games_played": 48,
+    "games_played": 49,
     "wins": 33,
-    "losses": 15,
-    "win_pct": 0.6875,
+    "losses": 16,
+    "win_pct": 0.673469387755102,
     "predictions_made": 42,
     "correct_predictions": 27,
     "prediction_accuracy": 0.6428571428571429,
@@ -8921,10 +8933,10 @@
     "wins": 28,
     "losses": 19,
     "win_pct": 0.5957446808510638,
-    "predictions_made": 43,
+    "predictions_made": 44,
     "correct_predictions": 18,
-    "prediction_accuracy": 0.4186046511627907,
-    "avg_confidence": 0.7209398150444031,
+    "prediction_accuracy": 0.4090909090909091,
+    "avg_confidence": 0.7238730192184448,
     "conference": "Sun Belt"
   },
   {
@@ -8953,14 +8965,14 @@
   },
   {
     "display_name": "South Carolina Upstate",
-    "games_played": 46,
+    "games_played": 47,
     "wins": 18,
-    "losses": 28,
-    "win_pct": 0.391304347826087,
-    "predictions_made": 43,
-    "correct_predictions": 22,
-    "prediction_accuracy": 0.5116279069767442,
-    "avg_confidence": 0.7455087900161743,
+    "losses": 29,
+    "win_pct": 0.3829787234042553,
+    "predictions_made": 44,
+    "correct_predictions": 23,
+    "prediction_accuracy": 0.5227272727272727,
+    "avg_confidence": 0.7478836178779602,
     "conference": ""
   },
   {
@@ -8984,7 +8996,7 @@
     "predictions_made": 44,
     "correct_predictions": 25,
     "prediction_accuracy": 0.5681818181818182,
-    "avg_confidence": 0.733614981174469,
+    "avg_confidence": 0.7347903847694397,
     "conference": ""
   },
   {
@@ -8996,7 +9008,7 @@
     "predictions_made": 44,
     "correct_predictions": 27,
     "prediction_accuracy": 0.6136363636363636,
-    "avg_confidence": 0.7536523342132568,
+    "avg_confidence": 0.7537708282470703,
     "conference": "American"
   },
   {
@@ -9037,14 +9049,14 @@
   },
   {
     "display_name": "Southern",
-    "games_played": 46,
+    "games_played": 47,
     "wins": 19,
-    "losses": 27,
-    "win_pct": 0.41304347826086957,
-    "predictions_made": 43,
-    "correct_predictions": 26,
-    "prediction_accuracy": 0.6046511627906976,
-    "avg_confidence": 0.7148746848106384,
+    "losses": 28,
+    "win_pct": 0.40425531914893614,
+    "predictions_made": 44,
+    "correct_predictions": 27,
+    "prediction_accuracy": 0.6136363636363636,
+    "avg_confidence": 0.7179457545280457,
     "conference": "SWAC"
   },
   {
@@ -9077,10 +9089,10 @@
     "wins": 11,
     "losses": 32,
     "win_pct": 0.2558139534883721,
-    "predictions_made": 40,
+    "predictions_made": 41,
     "correct_predictions": 22,
-    "prediction_accuracy": 0.55,
-    "avg_confidence": 0.7878026366233826,
+    "prediction_accuracy": 0.5365853658536586,
+    "avg_confidence": 0.7893196940422058,
     "conference": "Ohio Valley"
   },
   {
@@ -9104,7 +9116,7 @@
     "predictions_made": 46,
     "correct_predictions": 31,
     "prediction_accuracy": 0.6739130434782609,
-    "avg_confidence": 0.7121787667274475,
+    "avg_confidence": 0.71175217628479,
     "conference": "Sun Belt"
   },
   {
@@ -9113,10 +9125,10 @@
     "wins": 0,
     "losses": 2,
     "win_pct": 0.0,
-    "predictions_made": 2,
+    "predictions_made": 3,
     "correct_predictions": 1,
-    "prediction_accuracy": 0.5,
-    "avg_confidence": 0.7663521766662598,
+    "prediction_accuracy": 0.3333333333333333,
+    "avg_confidence": 0.7942348122596741,
     "conference": ""
   },
   {
@@ -9128,7 +9140,7 @@
     "predictions_made": 39,
     "correct_predictions": 26,
     "prediction_accuracy": 0.6666666666666666,
-    "avg_confidence": 0.7534990310668945,
+    "avg_confidence": 0.7503688931465149,
     "conference": ""
   },
   {
@@ -9269,10 +9281,10 @@
     "wins": 26,
     "losses": 21,
     "win_pct": 0.5531914893617021,
-    "predictions_made": 44,
+    "predictions_made": 45,
     "correct_predictions": 23,
-    "prediction_accuracy": 0.5227272727272727,
-    "avg_confidence": 0.7362598180770874,
+    "prediction_accuracy": 0.5111111111111111,
+    "avg_confidence": 0.7387873530387878,
     "conference": ""
   },
   {
@@ -9320,7 +9332,7 @@
     "predictions_made": 48,
     "correct_predictions": 36,
     "prediction_accuracy": 0.75,
-    "avg_confidence": 0.7872698903083801,
+    "avg_confidence": 0.7871597409248352,
     "conference": ""
   },
   {
@@ -9416,7 +9428,7 @@
     "predictions_made": 17,
     "correct_predictions": 5,
     "prediction_accuracy": 0.29411764705882354,
-    "avg_confidence": 0.7076142430305481,
+    "avg_confidence": 0.7064598798751831,
     "conference": ""
   },
   {
@@ -9452,7 +9464,7 @@
     "predictions_made": 42,
     "correct_predictions": 24,
     "prediction_accuracy": 0.5714285714285714,
-    "avg_confidence": 0.7224043607711792,
+    "avg_confidence": 0.7219371795654297,
     "conference": ""
   },
   {
@@ -9485,10 +9497,10 @@
     "wins": 16,
     "losses": 30,
     "win_pct": 0.34782608695652173,
-    "predictions_made": 44,
+    "predictions_made": 45,
     "correct_predictions": 35,
-    "prediction_accuracy": 0.7954545454545454,
-    "avg_confidence": 0.7539031505584717,
+    "prediction_accuracy": 0.7777777777777778,
+    "avg_confidence": 0.7562828063964844,
     "conference": "ASUN"
   },
   {
@@ -9524,7 +9536,7 @@
     "predictions_made": 42,
     "correct_predictions": 17,
     "prediction_accuracy": 0.40476190476190477,
-    "avg_confidence": 0.7520502209663391,
+    "avg_confidence": 0.7536949515342712,
     "conference": "CAA"
   },
   {
@@ -9557,10 +9569,10 @@
     "wins": 22,
     "losses": 23,
     "win_pct": 0.4888888888888889,
-    "predictions_made": 41,
+    "predictions_made": 42,
     "correct_predictions": 22,
-    "prediction_accuracy": 0.5365853658536586,
-    "avg_confidence": 0.7095385789871216,
+    "prediction_accuracy": 0.5238095238095238,
+    "avg_confidence": 0.7131446003913879,
     "conference": ""
   },
   {
@@ -9572,18 +9584,18 @@
     "predictions_made": 41,
     "correct_predictions": 20,
     "prediction_accuracy": 0.4878048780487805,
-    "avg_confidence": 0.7539193034172058,
+    "avg_confidence": 0.7545101642608643,
     "conference": "American"
   },
   {
     "display_name": "Tennessee",
-    "games_played": 49,
-    "wins": 34,
+    "games_played": 50,
+    "wins": 35,
     "losses": 15,
-    "win_pct": 0.6938775510204082,
+    "win_pct": 0.7,
     "predictions_made": 47,
-    "correct_predictions": 26,
-    "prediction_accuracy": 0.5531914893617021,
+    "correct_predictions": 27,
+    "prediction_accuracy": 0.574468085106383,
     "avg_confidence": 0.729575514793396,
     "conference": "SEC"
   },
@@ -9620,7 +9632,7 @@
     "predictions_made": 44,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5227272727272727,
-    "avg_confidence": 0.762006938457489,
+    "avg_confidence": 0.7632694244384766,
     "conference": "Ohio Valley"
   },
   {
@@ -9728,7 +9740,7 @@
     "predictions_made": 40,
     "correct_predictions": 22,
     "prediction_accuracy": 0.55,
-    "avg_confidence": 0.7363221049308777,
+    "avg_confidence": 0.7358315587043762,
     "conference": "SWAC"
   },
   {
@@ -9749,10 +9761,10 @@
     "wins": 32,
     "losses": 13,
     "win_pct": 0.7111111111111111,
-    "predictions_made": 44,
+    "predictions_made": 45,
     "correct_predictions": 29,
-    "prediction_accuracy": 0.6590909090909091,
-    "avg_confidence": 0.7558394074440002,
+    "prediction_accuracy": 0.6444444444444445,
+    "avg_confidence": 0.7574958801269531,
     "conference": "Big 12"
   },
   {
@@ -9817,13 +9829,13 @@
   },
   {
     "display_name": "Toccoa Falls",
-    "games_played": 8,
+    "games_played": 9,
     "wins": 0,
-    "losses": 8,
+    "losses": 9,
     "win_pct": 0.0,
     "predictions_made": 8,
-    "correct_predictions": 6,
-    "prediction_accuracy": 0.75,
+    "correct_predictions": 7,
+    "prediction_accuracy": 0.875,
     "avg_confidence": 0.8483033180236816,
     "conference": ""
   },
@@ -9857,10 +9869,10 @@
     "wins": 26,
     "losses": 20,
     "win_pct": 0.5652173913043478,
-    "predictions_made": 43,
+    "predictions_made": 44,
     "correct_predictions": 26,
-    "prediction_accuracy": 0.6046511627906976,
-    "avg_confidence": 0.7499299049377441,
+    "prediction_accuracy": 0.5909090909090909,
+    "avg_confidence": 0.7467405200004578,
     "conference": "CAA"
   },
   {
@@ -9913,13 +9925,13 @@
   },
   {
     "display_name": "Troy",
-    "games_played": 47,
-    "wins": 27,
+    "games_played": 48,
+    "wins": 28,
     "losses": 20,
-    "win_pct": 0.574468085106383,
+    "win_pct": 0.5833333333333334,
     "predictions_made": 43,
-    "correct_predictions": 23,
-    "prediction_accuracy": 0.5348837209302325,
+    "correct_predictions": 24,
+    "prediction_accuracy": 0.5581395348837209,
     "avg_confidence": 0.7531797885894775,
     "conference": "Sun Belt"
   },
@@ -9956,7 +9968,7 @@
     "predictions_made": 42,
     "correct_predictions": 20,
     "prediction_accuracy": 0.47619047619047616,
-    "avg_confidence": 0.7119430303573608,
+    "avg_confidence": 0.7121928334236145,
     "conference": ""
   },
   {
@@ -9968,7 +9980,7 @@
     "predictions_made": 47,
     "correct_predictions": 35,
     "prediction_accuracy": 0.7446808510638298,
-    "avg_confidence": 0.7641661763191223,
+    "avg_confidence": 0.7581926584243774,
     "conference": ""
   },
   {
@@ -10025,21 +10037,21 @@
     "wins": 27,
     "losses": 18,
     "win_pct": 0.6,
-    "predictions_made": 42,
+    "predictions_made": 43,
     "correct_predictions": 22,
-    "prediction_accuracy": 0.5238095238095238,
-    "avg_confidence": 0.7261762619018555,
+    "prediction_accuracy": 0.5116279069767442,
+    "avg_confidence": 0.7292998433113098,
     "conference": "Big West"
   },
   {
     "display_name": "UC Irvine",
-    "games_played": 46,
-    "wins": 31,
+    "games_played": 47,
+    "wins": 32,
     "losses": 15,
-    "win_pct": 0.6739130434782609,
+    "win_pct": 0.6808510638297872,
     "predictions_made": 45,
-    "correct_predictions": 26,
-    "prediction_accuracy": 0.5777777777777777,
+    "correct_predictions": 27,
+    "prediction_accuracy": 0.6,
     "avg_confidence": 0.7757806777954102,
     "conference": "Big West"
   },
@@ -10076,7 +10088,7 @@
     "predictions_made": 42,
     "correct_predictions": 21,
     "prediction_accuracy": 0.5,
-    "avg_confidence": 0.7315315008163452,
+    "avg_confidence": 0.7316557168960571,
     "conference": ""
   },
   {
@@ -10088,7 +10100,7 @@
     "predictions_made": 39,
     "correct_predictions": 18,
     "prediction_accuracy": 0.46153846153846156,
-    "avg_confidence": 0.7579403519630432,
+    "avg_confidence": 0.759364664554596,
     "conference": "Big West"
   },
   {
@@ -10112,7 +10124,7 @@
     "predictions_made": 44,
     "correct_predictions": 29,
     "prediction_accuracy": 0.6590909090909091,
-    "avg_confidence": 0.742790937423706,
+    "avg_confidence": 0.7406830191612244,
     "conference": "Big 12"
   },
   {
@@ -10129,10 +10141,10 @@
   },
   {
     "display_name": "UConn",
-    "games_played": 51,
+    "games_played": 52,
     "wins": 42,
-    "losses": 9,
-    "win_pct": 0.8235294117647058,
+    "losses": 10,
+    "win_pct": 0.8076923076923077,
     "predictions_made": 50,
     "correct_predictions": 37,
     "prediction_accuracy": 0.74,
@@ -10157,10 +10169,10 @@
     "wins": 7,
     "losses": 39,
     "win_pct": 0.15217391304347827,
-    "predictions_made": 43,
+    "predictions_made": 44,
     "correct_predictions": 38,
-    "prediction_accuracy": 0.8837209302325582,
-    "avg_confidence": 0.816058337688446,
+    "prediction_accuracy": 0.8636363636363636,
+    "avg_confidence": 0.8168296813964844,
     "conference": ""
   },
   {
@@ -10176,14 +10188,26 @@
     "conference": "America East"
   },
   {
+    "display_name": "UMass Boston Beacons",
+    "games_played": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_pct": 0.0,
+    "predictions_made": 1,
+    "correct_predictions": 0,
+    "prediction_accuracy": 0.0,
+    "avg_confidence": 0.5722867846488953,
+    "conference": ""
+  },
+  {
     "display_name": "UMass Lowell River",
-    "games_played": 47,
+    "games_played": 48,
     "wins": 23,
-    "losses": 24,
-    "win_pct": 0.48936170212765956,
+    "losses": 25,
+    "win_pct": 0.4791666666666667,
     "predictions_made": 42,
-    "correct_predictions": 26,
-    "prediction_accuracy": 0.6190476190476191,
+    "correct_predictions": 27,
+    "prediction_accuracy": 0.6428571428571429,
     "avg_confidence": 0.7371468544006348,
     "conference": ""
   },
@@ -10201,13 +10225,13 @@
   },
   {
     "display_name": "UNC Greensboro",
-    "games_played": 47,
-    "wins": 19,
+    "games_played": 48,
+    "wins": 20,
     "losses": 28,
-    "win_pct": 0.40425531914893614,
+    "win_pct": 0.4166666666666667,
     "predictions_made": 46,
-    "correct_predictions": 24,
-    "prediction_accuracy": 0.5217391304347826,
+    "correct_predictions": 25,
+    "prediction_accuracy": 0.5434782608695652,
     "avg_confidence": 0.7260869741439819,
     "conference": "Southern"
   },
@@ -10217,10 +10241,10 @@
     "wins": 39,
     "losses": 8,
     "win_pct": 0.8297872340425532,
-    "predictions_made": 43,
+    "predictions_made": 44,
     "correct_predictions": 29,
-    "prediction_accuracy": 0.6744186046511628,
-    "avg_confidence": 0.7646383047103882,
+    "prediction_accuracy": 0.6590909090909091,
+    "avg_confidence": 0.7665784358978271,
     "conference": ""
   },
   {
@@ -10232,7 +10256,7 @@
     "predictions_made": 43,
     "correct_predictions": 22,
     "prediction_accuracy": 0.5116279069767442,
-    "avg_confidence": 0.7133196592330933,
+    "avg_confidence": 0.711162805557251,
     "conference": "Mountain West"
   },
   {
@@ -10261,13 +10285,13 @@
   },
   {
     "display_name": "UT Arlington",
-    "games_played": 45,
-    "wins": 25,
+    "games_played": 46,
+    "wins": 26,
     "losses": 20,
-    "win_pct": 0.5555555555555556,
+    "win_pct": 0.5652173913043478,
     "predictions_made": 43,
-    "correct_predictions": 28,
-    "prediction_accuracy": 0.6511627906976745,
+    "correct_predictions": 29,
+    "prediction_accuracy": 0.6744186046511628,
     "avg_confidence": 0.7465781569480896,
     "conference": "WAC"
   },
@@ -10292,7 +10316,7 @@
     "predictions_made": 45,
     "correct_predictions": 31,
     "prediction_accuracy": 0.6888888888888889,
-    "avg_confidence": 0.7438390851020813,
+    "avg_confidence": 0.7434030175209045,
     "conference": "Ohio Valley"
   },
   {
@@ -10316,19 +10340,31 @@
     "predictions_made": 42,
     "correct_predictions": 29,
     "prediction_accuracy": 0.6904761904761905,
-    "avg_confidence": 0.723193347454071,
+    "avg_confidence": 0.7227261662483215,
+    "conference": ""
+  },
+  {
+    "display_name": "UT Southern Firehawks",
+    "games_played": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_pct": 0.0,
+    "predictions_made": 2,
+    "correct_predictions": 0,
+    "prediction_accuracy": 0.0,
+    "avg_confidence": 0.7483960390090942,
     "conference": ""
   },
   {
     "display_name": "UTEP",
-    "games_played": 41,
-    "wins": 18,
+    "games_played": 42,
+    "wins": 19,
     "losses": 23,
-    "win_pct": 0.43902439024390244,
-    "predictions_made": 39,
+    "win_pct": 0.4523809523809524,
+    "predictions_made": 40,
     "correct_predictions": 21,
-    "prediction_accuracy": 0.5384615384615384,
-    "avg_confidence": 0.7407529354095459,
+    "prediction_accuracy": 0.525,
+    "avg_confidence": 0.7432149648666382,
     "conference": "Conference USA"
   },
   {
@@ -10412,7 +10448,7 @@
     "predictions_made": 40,
     "correct_predictions": 26,
     "prediction_accuracy": 0.65,
-    "avg_confidence": 0.7461563944816589,
+    "avg_confidence": 0.7431044578552246,
     "conference": "Big 12"
   },
   {
@@ -10424,18 +10460,18 @@
     "predictions_made": 46,
     "correct_predictions": 34,
     "prediction_accuracy": 0.7391304347826086,
-    "avg_confidence": 0.7822446227073669,
+    "avg_confidence": 0.7821297645568848,
     "conference": ""
   },
   {
     "display_name": "Utah Tech",
-    "games_played": 47,
+    "games_played": 48,
     "wins": 26,
-    "losses": 21,
-    "win_pct": 0.5531914893617021,
+    "losses": 22,
+    "win_pct": 0.5416666666666666,
     "predictions_made": 44,
-    "correct_predictions": 32,
-    "prediction_accuracy": 0.7272727272727273,
+    "correct_predictions": 33,
+    "prediction_accuracy": 0.75,
     "avg_confidence": 0.736249566078186,
     "conference": "WAC"
   },
@@ -10508,7 +10544,7 @@
     "predictions_made": 41,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5609756097560976,
-    "avg_confidence": 0.7481309175491333,
+    "avg_confidence": 0.7408934831619263,
     "conference": ""
   },
   {
@@ -10537,13 +10573,13 @@
   },
   {
     "display_name": "Vermont",
-    "games_played": 48,
-    "wins": 26,
+    "games_played": 49,
+    "wins": 27,
     "losses": 22,
-    "win_pct": 0.5416666666666666,
+    "win_pct": 0.5510204081632653,
     "predictions_made": 45,
-    "correct_predictions": 22,
-    "prediction_accuracy": 0.4888888888888889,
+    "correct_predictions": 23,
+    "prediction_accuracy": 0.5111111111111111,
     "avg_confidence": 0.7131066918373108,
     "conference": "America East"
   },
@@ -10604,15 +10640,15 @@
     "predictions_made": 43,
     "correct_predictions": 32,
     "prediction_accuracy": 0.7441860465116279,
-    "avg_confidence": 0.783562958240509,
+    "avg_confidence": 0.7831066250801086,
     "conference": "Big East"
   },
   {
     "display_name": "Virginia",
-    "games_played": 48,
-    "wins": 41,
+    "games_played": 49,
+    "wins": 42,
     "losses": 7,
-    "win_pct": 0.8541666666666666,
+    "win_pct": 0.8571428571428571,
     "predictions_made": 46,
     "correct_predictions": 36,
     "prediction_accuracy": 0.782608695652174,
@@ -10637,9 +10673,9 @@
     "wins": 0,
     "losses": 12,
     "win_pct": 0.0,
-    "predictions_made": 13,
+    "predictions_made": 14,
     "correct_predictions": 11,
-    "prediction_accuracy": 0.8461538461538461,
+    "prediction_accuracy": 0.7857142857142857,
     "avg_confidence": 0.8500000238418579,
     "conference": ""
   },
@@ -10724,7 +10760,7 @@
     "predictions_made": 41,
     "correct_predictions": 25,
     "prediction_accuracy": 0.6097560975609756,
-    "avg_confidence": 0.7423274517059326,
+    "avg_confidence": 0.7435888648033142,
     "conference": ""
   },
   {
@@ -10805,10 +10841,10 @@
     "wins": 23,
     "losses": 23,
     "win_pct": 0.5,
-    "predictions_made": 42,
+    "predictions_made": 43,
     "correct_predictions": 23,
-    "prediction_accuracy": 0.5476190476190477,
-    "avg_confidence": 0.7267250418663025,
+    "prediction_accuracy": 0.5348837209302325,
+    "avg_confidence": 0.723520040512085,
     "conference": "Big Ten"
   },
   {
@@ -10853,10 +10889,10 @@
     "wins": 17,
     "losses": 29,
     "win_pct": 0.3695652173913043,
-    "predictions_made": 41,
+    "predictions_made": 42,
     "correct_predictions": 23,
-    "prediction_accuracy": 0.5609756097560976,
-    "avg_confidence": 0.7084484696388245,
+    "prediction_accuracy": 0.5476190476190477,
+    "avg_confidence": 0.707304060459137,
     "conference": ""
   },
   {
@@ -10937,10 +10973,10 @@
     "wins": 4,
     "losses": 10,
     "win_pct": 0.2857142857142857,
-    "predictions_made": 15,
+    "predictions_made": 16,
     "correct_predictions": 7,
-    "prediction_accuracy": 0.4666666666666667,
-    "avg_confidence": 0.7819594144821167,
+    "prediction_accuracy": 0.4375,
+    "avg_confidence": 0.7862119674682617,
     "conference": ""
   },
   {
@@ -10952,7 +10988,7 @@
     "predictions_made": 42,
     "correct_predictions": 27,
     "prediction_accuracy": 0.6428571428571429,
-    "avg_confidence": 0.7524991035461426,
+    "avg_confidence": 0.7520849108695984,
     "conference": "ASUN"
   },
   {
@@ -10988,7 +11024,7 @@
     "predictions_made": 43,
     "correct_predictions": 30,
     "prediction_accuracy": 0.6976744186046512,
-    "avg_confidence": 0.7463307976722717,
+    "avg_confidence": 0.7475335001945496,
     "conference": "Southern"
   },
   {
@@ -11021,10 +11057,10 @@
     "wins": 26,
     "losses": 18,
     "win_pct": 0.5909090909090909,
-    "predictions_made": 42,
+    "predictions_made": 43,
     "correct_predictions": 20,
-    "prediction_accuracy": 0.47619047619047616,
-    "avg_confidence": 0.749457597732544,
+    "prediction_accuracy": 0.46511627906976744,
+    "avg_confidence": 0.7520397901535034,
     "conference": "Conference USA"
   },
   {
@@ -11144,7 +11180,7 @@
     "predictions_made": 46,
     "correct_predictions": 29,
     "prediction_accuracy": 0.6304347826086957,
-    "avg_confidence": 0.7212907671928406,
+    "avg_confidence": 0.7186368703842163,
     "conference": ""
   },
   {
@@ -11180,18 +11216,18 @@
     "predictions_made": 43,
     "correct_predictions": 25,
     "prediction_accuracy": 0.5813953488372093,
-    "avg_confidence": 0.7279564738273621,
+    "avg_confidence": 0.728585958480835,
     "conference": "CAA"
   },
   {
     "display_name": "William Carey",
-    "games_played": 2,
+    "games_played": 3,
     "wins": 0,
-    "losses": 2,
+    "losses": 3,
     "win_pct": 0.0,
     "predictions_made": 2,
-    "correct_predictions": 1,
-    "prediction_accuracy": 0.5,
+    "correct_predictions": 2,
+    "prediction_accuracy": 1.0,
     "avg_confidence": 0.8190176486968994,
     "conference": ""
   },
@@ -11281,14 +11317,14 @@
   },
   {
     "display_name": "Winthrop",
-    "games_played": 48,
-    "wins": 26,
+    "games_played": 49,
+    "wins": 27,
     "losses": 22,
-    "win_pct": 0.5416666666666666,
-    "predictions_made": 46,
-    "correct_predictions": 27,
-    "prediction_accuracy": 0.5869565217391305,
-    "avg_confidence": 0.7520235180854797,
+    "win_pct": 0.5510204081632653,
+    "predictions_made": 47,
+    "correct_predictions": 28,
+    "prediction_accuracy": 0.5957446808510638,
+    "avg_confidence": 0.754108190536499,
     "conference": "Big South"
   },
   {
@@ -11324,7 +11360,7 @@
     "predictions_made": 42,
     "correct_predictions": 25,
     "prediction_accuracy": 0.5952380952380952,
-    "avg_confidence": 0.7416759133338928,
+    "avg_confidence": 0.7429072260856628,
     "conference": "Southern"
   },
   {
@@ -11348,7 +11384,7 @@
     "predictions_made": 46,
     "correct_predictions": 23,
     "prediction_accuracy": 0.5,
-    "avg_confidence": 0.721112072467804,
+    "avg_confidence": 0.7204932570457458,
     "conference": ""
   },
   {
@@ -11372,7 +11408,7 @@
     "predictions_made": 44,
     "correct_predictions": 33,
     "prediction_accuracy": 0.75,
-    "avg_confidence": 0.7161994576454163,
+    "avg_confidence": 0.7163180112838745,
     "conference": "Mountain West"
   },
   {
@@ -11384,7 +11420,7 @@
     "predictions_made": 43,
     "correct_predictions": 32,
     "prediction_accuracy": 0.7441860465116279,
-    "avg_confidence": 0.7592281699180603,
+    "avg_confidence": 0.7605200409889221,
     "conference": "Big East"
   },
   {
@@ -11437,13 +11473,13 @@
   },
   {
     "display_name": "Youngstown State",
-    "games_played": 45,
-    "wins": 22,
+    "games_played": 46,
+    "wins": 23,
     "losses": 23,
-    "win_pct": 0.4888888888888889,
+    "win_pct": 0.5,
     "predictions_made": 44,
-    "correct_predictions": 26,
-    "prediction_accuracy": 0.5909090909090909,
+    "correct_predictions": 27,
+    "prediction_accuracy": 0.6136363636363636,
     "avg_confidence": 0.6977100968360901,
     "conference": ""
   }
