@@ -99,17 +99,6 @@
     "team_losses": 16
   },
   {
-    "team_id": "High Point",
-    "display_name": "High Point",
-    "conference": null,
-    "predictions_made": 37,
-    "correct_predictions": 33,
-    "prediction_accuracy": 0.8918918967247009,
-    "avg_confidence": 0.7739645178253586,
-    "team_wins": 45,
-    "team_losses": 6
-  },
-  {
     "team_id": "Miami (OH)",
     "display_name": "Miami (OH)",
     "conference": null,
@@ -119,6 +108,17 @@
     "avg_confidence": 0.798068371978966,
     "team_wins": 41,
     "team_losses": 4
+  },
+  {
+    "team_id": "High Point",
+    "display_name": "High Point",
+    "conference": null,
+    "predictions_made": 37,
+    "correct_predictions": 33,
+    "prediction_accuracy": 0.8918918967247009,
+    "avg_confidence": 0.7739645178253586,
+    "team_wins": 45,
+    "team_losses": 6
   },
   {
     "team_id": "Akron",
@@ -242,17 +242,6 @@
     "team_losses": 17
   },
   {
-    "team_id": "Iowa State",
-    "display_name": "Iowa State",
-    "conference": null,
-    "predictions_made": 37,
-    "correct_predictions": 31,
-    "prediction_accuracy": 0.837837815284729,
-    "avg_confidence": 0.8118595819215517,
-    "team_wins": 39,
-    "team_losses": 11
-  },
-  {
     "team_id": "Utah State",
     "display_name": "Utah State",
     "conference": null,
@@ -262,6 +251,17 @@
     "avg_confidence": 0.795875921442702,
     "team_wins": 40,
     "team_losses": 9
+  },
+  {
+    "team_id": "Iowa State",
+    "display_name": "Iowa State",
+    "conference": null,
+    "predictions_made": 37,
+    "correct_predictions": 31,
+    "prediction_accuracy": 0.837837815284729,
+    "avg_confidence": 0.8118595819215517,
+    "team_wins": 39,
+    "team_losses": 11
   },
   {
     "team_id": "Saint Mary's",
@@ -506,17 +506,6 @@
     "team_losses": 14
   },
   {
-    "team_id": "Butler",
-    "display_name": "Butler",
-    "conference": null,
-    "predictions_made": 19,
-    "correct_predictions": 15,
-    "prediction_accuracy": 0.7894737124443054,
-    "avg_confidence": 0.7495229714795163,
-    "team_wins": 24,
-    "team_losses": 21
-  },
-  {
     "team_id": "Duquesne",
     "display_name": "Duquesne",
     "conference": null,
@@ -526,6 +515,17 @@
     "avg_confidence": 0.77653611020038,
     "team_wins": 26,
     "team_losses": 20
+  },
+  {
+    "team_id": "Butler",
+    "display_name": "Butler",
+    "conference": null,
+    "predictions_made": 19,
+    "correct_predictions": 15,
+    "prediction_accuracy": 0.7894737124443054,
+    "avg_confidence": 0.7495229714795163,
+    "team_wins": 24,
+    "team_losses": 21
   },
   {
     "team_id": "George Mason",
