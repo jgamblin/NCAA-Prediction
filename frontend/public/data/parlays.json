@@ -6,12 +6,12 @@
     "num_legs": 2,
     "combined_odds": 2.844550848007202,
     "potential_payout": 28.44550895690918,
-    "won": null,
+    "won": false,
     "actual_payout": 0.0,
-    "profit": null,
+    "profit": -10.0,
     "strategy": "parlay_high_confidence_conservative",
-    "settled": false,
-    "settled_at": null,
+    "settled": true,
+    "settled_at": "2026-12-22T16:29:11.829561",
     "legs": [
       {
         "leg_number": 1,
@@ -20,13 +20,13 @@
         "opponent": "West Florida Argonauts",
         "moneyline": -159,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": true,
+        "actual_winner": "North Alabama",
         "home_team": "North Alabama",
         "away_team": "West Florida Argonauts",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 87,
+        "away_score": 77,
+        "game_status": "Final"
       },
       {
         "leg_number": 2,
@@ -35,13 +35,13 @@
         "opponent": "Iowa",
         "moneyline": -134,
         "confidence": 0.8392360210418701,
-        "won": null,
-        "actual_winner": null,
+        "won": false,
+        "actual_winner": "Iowa",
         "home_team": "Iowa",
         "away_team": "Alabama Crimson Tide",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 76,
+        "away_score": 69,
+        "game_status": "Final"
       }
     ]
   },

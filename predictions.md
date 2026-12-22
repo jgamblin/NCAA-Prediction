@@ -1,15 +1,15 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-12-21 14:58:42 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `93e8174`
+**Last Updated**: 2026-12-22 10:29:11 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `2442c9d`
 
 ---
 
 ## 🔎 Today Snapshot
 
-- **Games Predicted Today**: 46
-- **Average Confidence**: 74.5%
-- **High (≥70%)**: 33 · **Medium (60-70%)**: 0 · **Other (<60%)**: 13
+- **Games Predicted Today**: 87
+- **Average Confidence**: 72.1%
+- **High (≥70%)**: 49 · **Medium (60-70%)**: 13 · **Other (<60%)**: 25
 
 ### 🏅 Pick Streaks
 
@@ -30,63 +30,97 @@
 
 | # | Winner | Opponent | Confidence |
 |---|--------|---------|------------|
-| 1 | **Michigan** | Detroit Mercy | 85.0% |
-| 2 | **Vanderbilt** | Milwaukee | 85.0% |
-| 3 | **Western Illinois** | East West Phantoms | 85.0% |
-| 4 | **Virginia Tech** | VMI | 85.0% |
-| 5 | **Purdue** | California Baptist | 85.0% |
-| 6 | **Eastern Michigan** | Grace Christian | 85.0% |
-| 7 | **Iowa State** | Northern Arizona | 85.0% |
-| 8 | **West Virginia** | South Carolina State | 85.0% |
-| 9 | **Florida** | Florida A&M Rattlers | 85.0% |
-| 10 | **North Alabama** | West Florida Argonauts | 85.0% |
-| 11 | **High Point** | Loyola Maryland | 85.0% |
-| 12 | **Kennesaw State** | Reinhardt | 85.0% |
-| 13 | **Arizona** | Northern Illinois | 85.0% |
-| 14 | **Southern Indiana** | Wright State-Lake | 85.0% |
-| 15 | **Stephen F. Austin** | Texas A&M-Corpus Christi | 85.0% |
-| 16 | **McNeese** | East Texas A&M | 85.0% |
-| 17 | **Texas Longhorns** | Prairie View A&M | 85.0% |
-| 18 | **East Carolina** | Virginia Lynchburg | 85.0% |
-| 19 | **New Mexico State** | Nelson American Indian | 85.0% |
-| 20 | **North Carolina** | The Citadel | 85.0% |
-| 21 | **Utah Valley** | Justice | 85.0% |
-| 22 | **Alabama Crimson Tide** | Iowa | 83.9% |
-| 23 | **Kent State Golden Flashes** | UTEP | 83.9% |
-| 24 | **Utah State** | George Washington | 83.9% |
-| 25 | **Queens University** | West Georgia | 77.3% |
-| 26 | **Belmont** | Illinois State | 74.7% |
-| 27 | **Green Bay** | South Dakota State Jackrabbits | 71.8% |
-| 28 | **Cornell** | Cornell Big | 71.8% |
-| 29 | **Quinnipiac** | Pepperdine | 71.8% |
-| 30 | **Providence (MT) Argonauts** | Montana | 71.8% |
-| 31 | **Santa Clara** | Boise State | 70.2% |
-| 32 | **Omaha** | Howard | 70.2% |
-| 33 | **New Mexico** | Oregon State | 70.2% |
+| 1 | **Southeast Missouri State** | Saint Mary of the Woods Pomeroys | 85.0% |
+| 2 | **Kentucky** | Sacred Heart Pioneers | 85.0% |
+| 3 | **Huston Tillotson** | UTSA | 85.0% |
+| 4 | **Old Dominion** | Apprentice School | 85.0% |
+| 5 | **NC State** | Alabama A%26M | 85.0% |
+| 6 | **Bowling Green** | Cornerstone CORNERSTNE | 85.0% |
+| 7 | **North Texas** | Southwest | 85.0% |
+| 8 | **Eastern Illinois** | East West Phantoms | 85.0% |
+| 9 | **Montana State** | Northwest University | 85.0% |
+| 10 | **South Carolina Gamecocks** | North Carolina Central | 85.0% |
+| 11 | **Cal State Fullerton** | Grace (CA) Talons | 85.0% |
+| 12 | **UCLA** | UC Riverside | 85.0% |
+| 13 | **Liberty** | Maryland-Eastern Shore | 85.0% |
+| 14 | **Wake Forest** | Presbyterian | 85.0% |
+| 15 | **Ohio State** | Mississippi Valley State | 85.0% |
+| 16 | **LSU** | Louisiana Ragin' Cajuns | 85.0% |
+| 17 | **Syracuse Orange** | Binghamton | 85.0% |
+| 18 | **Auburn** | Lehigh Mountain | 85.0% |
+| 19 | **Brigham Young** | La Salle | 85.0% |
+| 20 | **Michigan State** | Oakland | 85.0% |
+| 21 | **Kansas** | Indiana State | 85.0% |
+| 22 | **California** | Northeastern | 85.0% |
+| 23 | **San Diego State** | Long Island University | 85.0% |
+| 24 | **Indiana** | Fairleigh Dickinson | 85.0% |
+| 25 | **Florida State** | Bethune-Cookman | 85.0% |
+| 26 | **George Mason** | Bryant | 85.0% |
+| 27 | **Virginia Commonwealth** | Morgan State | 85.0% |
+| 28 | **Southern Illinois** | Drake | 85.0% |
+| 29 | **Cincinnati** | Marist Red Foxes | 85.0% |
+| 30 | **Boston College** | Stonehill | 85.0% |
+| 31 | **Oral Roberts** | Central Baptist | 85.0% |
+| 32 | **Wisconsin** | Purdue Fort Wayne | 85.0% |
+| 33 | **Arkansas** | Central Michigan | 85.0% |
+| 34 | **DePaul Blue** | Canisius Golden Griffins | 85.0% |
+| 35 | **Memphis** | Little Rock | 85.0% |
+| 36 | **USC** | Western Michigan | 85.0% |
+| 37 | **Missouri** | Chicago State | 85.0% |
+| 38 | **TCU Horned Frogs** | Houston Christian | 85.0% |
+| 39 | **Samford** | Chattanooga Mocs | 83.5% |
+| 40 | **Wyoming** | Loyola Marymount | 81.7% |
+| 41 | **South Florida** | Charleston | 81.7% |
+| 42 | **UC San Diego Tritons** | San Jose State | 77.6% |
+| 43 | **Saint Joseph's** | Penn State | 77.6% |
+| 44 | **Portland** | Long Beach State Beach | 77.6% |
+| 45 | **Fairfield** | New Hampshire | 77.6% |
+| 46 | **Stony Brook** | Brown | 74.0% |
+| 47 | **Temple** | Princeton | 74.0% |
+| 48 | **Furman** | East Tennessee State | 74.0% |
+| 49 | **Oklahoma** | SMU | 74.0% |
+
+### 📊 Medium Confidence Picks (60–70%)
+
+| # | Winner | Opponent | Confidence |
+|---|--------|---------|------------|
+| 1 | **Charleston Southern** | IU Indianapolis | 67.8% |
+| 2 | **Western Carolina** | Wofford | 67.8% |
+| 3 | **Creighton** | Xavier | 67.8% |
+| 4 | **Washington State** | Eastern Washington | 67.8% |
+| 5 | **Western Kentucky** | Tulane Green Wave | 65.7% |
+| 6 | **UC Santa Barbara** | Fresno State | 65.7% |
+| 7 | **Coastal Carolina** | William & Mary | 65.7% |
+| 8 | **Mercer** | Tennessee Tech | 65.7% |
+| 9 | **Elon** | Radford | 65.7% |
+| 10 | **Crowley's Ridge Pioneers** | Arkansas State | 65.7% |
+| 11 | **North Dakota State** | Cal State Northridge | 65.7% |
+| 12 | **Pacific** | Sacramento State | 65.7% |
+| 13 | **UC Davis** | Seattle U | 65.7% |
 
 ### 👀 Games to Watch
 
 | # | Matchup | Confidence | Note |
 |---|---------|------------|------|
-| 1 | San Francisco Dons @ Tulsa Golden Hurricane | 55.3% | Close |
-| 2 | Texas Tech @ Duke | 55.3% | Close |
-| 3 | Bucknell @ Hofstra Pride | 55.3% | Close |
-| 4 | Jacksonville State @ Wichita State | 55.3% | Close |
-| 5 | Abilene Christian @ Florida Gulf Coast | 55.3% | Close |
-| 6 | Lindenwood @ Kansas State | 55.3% | Close |
-| 7 | Lamar @ UT Rio Grande Valley Vaqueros | 55.3% | Close |
-| 8 | Cleveland State @ Pittsburgh | 55.3% | Close |
+| 1 | Towson @ UCF | 51.0% | Toss-Up |
+| 2 | Kean @ Saint Peter's | 51.0% | Toss-Up |
+| 3 | Texas Southern @ Rice | 51.0% | Toss-Up |
+| 4 | Buffalo @ Rhode Island | 51.0% | Toss-Up |
+| 5 | North Carolina A&T @ Charlotte | 51.0% | Toss-Up |
+| 6 | Norfolk State @ Drexel | 51.0% | Toss-Up |
+| 7 | Southern Miss @ Ole Miss | 51.0% | Toss-Up |
+| 8 | North Dakota Fighting @ Colorado | 51.0% | Toss-Up |
 
 ### 📈 Distribution Summary
 
-- Home Teams Favored: 27
-- Away Teams Favored: 19
+- Home Teams Favored: 58
+- Away Teams Favored: 29
 - Max Confidence: 85.0%
-- Min Confidence: 55.3%
+- Min Confidence: 51.0%
 
 ### 📋 Full Data
 
-[→ View full predictions CSV (183 rows)](data/NCAA_Game_Predictions.csv)
+[→ View full predictions CSV (215 rows)](data/NCAA_Game_Predictions.csv)
 
 ---
 
