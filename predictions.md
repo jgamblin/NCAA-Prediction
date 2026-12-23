@@ -1,15 +1,15 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-12-23 07:15:25 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `81ace82`
+**Last Updated**: 2026-12-23 12:45:38 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `b236715`
 
 ---
 
 ## 🔎 Today Snapshot
 
-- **Games Predicted Today**: 10
-- **Average Confidence**: 77.2%
-- **High (≥70%)**: 9 · **Medium (60-70%)**: 1 · **Other (<60%)**: 0
+- **Games Predicted Today**: 9
+- **Average Confidence**: 77.7%
+- **High (≥70%)**: 8 · **Medium (60-70%)**: 1 · **Other (<60%)**: 0
 
 ### 🏅 Pick Streaks
 
@@ -31,14 +31,13 @@
 | # | Winner | Opponent | Confidence |
 |---|--------|---------|------------|
 | 1 | **UConn** | Georgetown Hoyas | 85.0% |
-| 2 | **Dayton** | SE Louisiana | 85.0% |
-| 3 | **Arizona State** | Idaho | 85.0% |
+| 2 | **Arizona State** | Idaho | 85.0% |
+| 3 | **Dayton** | SE Louisiana | 85.0% |
 | 4 | **Marshall** | WVU Tech Golden | 85.0% |
 | 5 | **St. John's** | Seton Hall | 81.6% |
 | 6 | **Ohio** | Robert Morris | 74.3% |
-| 7 | **NJIT** | Wagner Seahawks | 72.8% |
-| 8 | **Santa Clara** | Oregon State | 71.1% |
-| 9 | **Marquette** | Butler | 71.1% |
+| 7 | **Santa Clara** | Oregon State | 71.1% |
+| 8 | **Marquette** | Butler | 71.1% |
 
 ### 📊 Medium Confidence Picks (60–70%)
 
@@ -55,13 +54,13 @@
 ### 📈 Distribution Summary
 
 - Home Teams Favored: 4
-- Away Teams Favored: 6
+- Away Teams Favored: 5
 - Max Confidence: 85.0%
 - Min Confidence: 61.4%
 
 ### 📋 Full Data
 
-[→ View full predictions CSV (178 rows)](data/NCAA_Game_Predictions.csv)
+[→ View full predictions CSV (177 rows)](data/NCAA_Game_Predictions.csv)
 
 ---
 

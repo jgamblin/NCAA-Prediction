@@ -187,17 +187,6 @@
     "team_losses": 21
   },
   {
-    "team_id": "UNC Wilmington Seahawks",
-    "display_name": "UNC Wilmington Seahawks",
-    "conference": null,
-    "predictions_made": 29,
-    "correct_predictions": 25,
-    "prediction_accuracy": 0.8620689511299133,
-    "avg_confidence": 0.796600551440798,
-    "team_wins": 39,
-    "team_losses": 8
-  },
-  {
     "team_id": "Saint Joseph's",
     "display_name": "Saint Joseph's",
     "conference": null,
@@ -207,6 +196,17 @@
     "avg_confidence": 0.7395356276939655,
     "team_wins": 35,
     "team_losses": 14
+  },
+  {
+    "team_id": "UNC Wilmington Seahawks",
+    "display_name": "UNC Wilmington Seahawks",
+    "conference": null,
+    "predictions_made": 29,
+    "correct_predictions": 25,
+    "prediction_accuracy": 0.8620689511299133,
+    "avg_confidence": 0.796600551440798,
+    "team_wins": 39,
+    "team_losses": 8
   },
   {
     "team_id": "Wyoming",
@@ -253,17 +253,6 @@
     "team_losses": 19
   },
   {
-    "team_id": "Iowa State",
-    "display_name": "Iowa State",
-    "conference": null,
-    "predictions_made": 37,
-    "correct_predictions": 31,
-    "prediction_accuracy": 0.837837815284729,
-    "avg_confidence": 0.8118595819215517,
-    "team_wins": 39,
-    "team_losses": 11
-  },
-  {
     "team_id": "Saint Mary's",
     "display_name": "Saint Mary's",
     "conference": null,
@@ -284,6 +273,17 @@
     "avg_confidence": 0.795875921442702,
     "team_wins": 40,
     "team_losses": 9
+  },
+  {
+    "team_id": "Iowa State",
+    "display_name": "Iowa State",
+    "conference": null,
+    "predictions_made": 37,
+    "correct_predictions": 31,
+    "prediction_accuracy": 0.837837815284729,
+    "avg_confidence": 0.8118595819215517,
+    "team_wins": 39,
+    "team_losses": 11
   },
   {
     "team_id": "California",
@@ -517,17 +517,6 @@
     "team_losses": 13
   },
   {
-    "team_id": "James Madison",
-    "display_name": "James Madison",
-    "conference": null,
-    "predictions_made": 24,
-    "correct_predictions": 19,
-    "prediction_accuracy": 0.7916666865348816,
-    "avg_confidence": 0.7143967772523562,
-    "team_wins": 28,
-    "team_losses": 19
-  },
-  {
     "team_id": "Tennessee State",
     "display_name": "Tennessee State",
     "conference": null,
@@ -537,6 +526,17 @@
     "avg_confidence": 0.7431008319060007,
     "team_wins": 30,
     "team_losses": 14
+  },
+  {
+    "team_id": "James Madison",
+    "display_name": "James Madison",
+    "conference": null,
+    "predictions_made": 24,
+    "correct_predictions": 19,
+    "prediction_accuracy": 0.7916666865348816,
+    "avg_confidence": 0.7143967772523562,
+    "team_wins": 28,
+    "team_losses": 19
   },
   {
     "team_id": "Butler",
