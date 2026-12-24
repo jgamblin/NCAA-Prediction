@@ -1,15 +1,15 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-12-23 12:45:38 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `b236715`
+**Last Updated**: 2026-12-24 12:26:10 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `e70e8fd`
 
 ---
 
 ## 🔎 Today Snapshot
 
-- **Games Predicted Today**: 9
-- **Average Confidence**: 77.7%
-- **High (≥70%)**: 8 · **Medium (60-70%)**: 1 · **Other (<60%)**: 0
+- **Games Predicted Today**: 0
+- **Average Confidence**: 0.0%
+- **High (≥70%)**: 0 · **Medium (60-70%)**: 0 · **Other (<60%)**: 0
 
 ### 🏅 Pick Streaks
 
@@ -26,41 +26,13 @@
 | 2025-11-29 | 31 | ✅ | ❌ |
 | 2025-11-30 | 19 | ❌ | ❌ |
 
-### 🎯 High Confidence Picks (≥70%)
-
-| # | Winner | Opponent | Confidence |
-|---|--------|---------|------------|
-| 1 | **UConn** | Georgetown Hoyas | 85.0% |
-| 2 | **Arizona State** | Idaho | 85.0% |
-| 3 | **Dayton** | SE Louisiana | 85.0% |
-| 4 | **Marshall** | WVU Tech Golden | 85.0% |
-| 5 | **St. John's** | Seton Hall | 81.6% |
-| 6 | **Ohio** | Robert Morris | 74.3% |
-| 7 | **Santa Clara** | Oregon State | 71.1% |
-| 8 | **Marquette** | Butler | 71.1% |
-
-### 📊 Medium Confidence Picks (60–70%)
-
-| # | Winner | Opponent | Confidence |
-|---|--------|---------|------------|
-| 1 | **New Mexico** | Boise State | 61.4% |
-
 ### 👀 Games to Watch
 
-| # | Matchup | Confidence | Note |
-|---|---------|------------|------|
-| 1 | Boise State vs New Mexico | 61.4% |  |
-
-### 📈 Distribution Summary
-
-- Home Teams Favored: 4
-- Away Teams Favored: 5
-- Max Confidence: 85.0%
-- Min Confidence: 61.4%
+*No games available.*
 
 ### 📋 Full Data
 
-[→ View full predictions CSV (177 rows)](data/NCAA_Game_Predictions.csv)
+[→ View full predictions CSV (215 rows)](data/NCAA_Game_Predictions.csv)
 
 ---
 
