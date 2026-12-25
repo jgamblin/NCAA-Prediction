@@ -1,7 +1,7 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-12-24 12:26:10 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `e70e8fd`
+**Last Updated**: 2026-12-25 12:29:38 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `ad1dbad`
 
 ---
 
@@ -32,7 +32,7 @@
 
 ### 📋 Full Data
 
-[→ View full predictions CSV (215 rows)](data/NCAA_Game_Predictions.csv)
+[→ View full predictions CSV (228 rows)](data/NCAA_Game_Predictions.csv)
 
 ---
 
