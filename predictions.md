@@ -1,15 +1,15 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-12-26 11:29:48 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `329965d`
+**Last Updated**: 2026-12-27 11:59:23 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `f1f7a36`
 
 ---
 
 ## 🔎 Today Snapshot
 
-- **Games Predicted Today**: 0
-- **Average Confidence**: 0.0%
-- **High (≥70%)**: 0 · **Medium (60-70%)**: 0 · **Other (<60%)**: 0
+- **Games Predicted Today**: 4
+- **Average Confidence**: 85.0%
+- **High (≥70%)**: 4 · **Medium (60-70%)**: 0 · **Other (<60%)**: 0
 
 ### 🏅 Pick Streaks
 
@@ -26,13 +26,34 @@
 | 2025-11-29 | 31 | ✅ | ❌ |
 | 2025-11-30 | 19 | ❌ | ❌ |
 
+### 🎯 High Confidence Picks (≥70%)
+
+| # | Winner | Opponent | Confidence |
+|---|--------|---------|------------|
+| 1 | **Duquesne** | Cleary University | 85.0% |
+| 2 | **Saint Louis** | Missouri Baptist | 85.0% |
+| 3 | **Sam Houston State** | Our Lady of the Lake Saints | 85.0% |
+| 4 | **George Mason** | McDaniel Green Terror | 85.0% |
+
 ### 👀 Games to Watch
 
-*No games available.*
+| # | Matchup | Confidence | Note |
+|---|---------|------------|------|
+| 1 | Cleary University @ Duquesne | 85.0% |  |
+| 2 | Missouri Baptist @ Saint Louis | 85.0% |  |
+| 3 | Our Lady of the Lake Saints @ Sam Houston State | 85.0% |  |
+| 4 | McDaniel Green Terror @ George Mason | 85.0% |  |
+
+### 📈 Distribution Summary
+
+- Home Teams Favored: 4
+- Away Teams Favored: 0
+- Max Confidence: 85.0%
+- Min Confidence: 85.0%
 
 ### 📋 Full Data
 
-[→ View full predictions CSV (372 rows)](data/NCAA_Game_Predictions.csv)
+[→ View full predictions CSV (397 rows)](data/NCAA_Game_Predictions.csv)
 
 ---
 
