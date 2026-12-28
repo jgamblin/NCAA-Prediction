@@ -1,15 +1,15 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-12-27 11:59:23 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `f1f7a36`
+**Last Updated**: 2026-12-28 16:10:26 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `ffb7419`
 
 ---
 
 ## 🔎 Today Snapshot
 
-- **Games Predicted Today**: 4
-- **Average Confidence**: 85.0%
-- **High (≥70%)**: 4 · **Medium (60-70%)**: 0 · **Other (<60%)**: 0
+- **Games Predicted Today**: 26
+- **Average Confidence**: 79.8%
+- **High (≥70%)**: 21 · **Medium (60-70%)**: 1 · **Other (<60%)**: 4
 
 ### 🏅 Pick Streaks
 
@@ -30,30 +30,53 @@
 
 | # | Winner | Opponent | Confidence |
 |---|--------|---------|------------|
-| 1 | **Duquesne** | Cleary University | 85.0% |
-| 2 | **Saint Louis** | Missouri Baptist | 85.0% |
-| 3 | **Sam Houston State** | Our Lady of the Lake Saints | 85.0% |
-| 4 | **George Mason** | McDaniel Green Terror | 85.0% |
+| 1 | **UNC Wilmington Seahawks** | Columbia (SC) Fighting Koalas | 85.0% |
+| 2 | **Longwood** | Lynchburg | 85.0% |
+| 3 | **Portland** | Evergreen State Geoducks | 85.0% |
+| 4 | **Ole Miss** | Jackson State | 85.0% |
+| 5 | **Kentucky** | Gardner-Webb Runnin' | 85.0% |
+| 6 | **South Alabama** | Mobile | 85.0% |
+| 7 | **James Madison** | Notre Dame (MD) | 85.0% |
+| 8 | **Presbyterian** | Columbia International | 85.0% |
+| 9 | **High Point** | Pfeiffer | 85.0% |
+| 10 | **Texas Tech** | Mississippi Valley State | 85.0% |
+| 11 | **Western Kentucky** | Bethel (TN) | 85.0% |
+| 12 | **Central Arkansas** | Stetson | 85.0% |
+| 13 | **Southern Indiana** | Brescia | 85.0% |
+| 14 | **Arizona** | Incarnate Word | 85.0% |
+| 15 | **Tarleton** | West Florida Argonauts | 85.0% |
+| 16 | **Austin Peay Governors** | UT Southern Firehawks | 85.0% |
+| 17 | **Oklahoma** | UL Monroe Warhawks | 85.0% |
+| 18 | **UC Davis** | Pacific Union Pioneers | 85.0% |
+| 19 | **Idaho State Bengals** | Northwest Indian | 85.0% |
+| 20 | **South Carolina Upstate** | Virginia Lynchburg | 85.0% |
+| 21 | **Benedictine Mesa** | Northern Arizona | 81.6% |
+
+### 📊 Medium Confidence Picks (60–70%)
+
+| # | Winner | Opponent | Confidence |
+|---|--------|---------|------------|
+| 1 | **Johns Hopkins** | Towson | 69.7% |
 
 ### 👀 Games to Watch
 
 | # | Matchup | Confidence | Note |
 |---|---------|------------|------|
-| 1 | Cleary University @ Duquesne | 85.0% |  |
-| 2 | Missouri Baptist @ Saint Louis | 85.0% |  |
-| 3 | Our Lady of the Lake Saints @ Sam Houston State | 85.0% |  |
-| 4 | McDaniel Green Terror @ George Mason | 85.0% |  |
+| 1 | LSU vs Washington State | 56.0% | Close |
+| 2 | Mississippi State vs Campbell Fighting | 56.0% | Close |
+| 3 | Old Dominion vs Charleston Southern | 56.0% | Close |
+| 4 | Washington vs Cornell Big | 56.0% | Close |
 
 ### 📈 Distribution Summary
 
-- Home Teams Favored: 4
-- Away Teams Favored: 0
+- Home Teams Favored: 20
+- Away Teams Favored: 6
 - Max Confidence: 85.0%
-- Min Confidence: 85.0%
+- Min Confidence: 56.0%
 
 ### 📋 Full Data
 
-[→ View full predictions CSV (397 rows)](data/NCAA_Game_Predictions.csv)
+[→ View full predictions CSV (401 rows)](data/NCAA_Game_Predictions.csv)
 
 ---
 

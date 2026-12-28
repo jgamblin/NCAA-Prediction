@@ -341,6 +341,17 @@
     "team_losses": 25
   },
   {
+    "team_id": "Saint Louis",
+    "display_name": "Saint Louis",
+    "conference": null,
+    "predictions_made": 41,
+    "correct_predictions": 34,
+    "prediction_accuracy": 0.8292682766914368,
+    "avg_confidence": 0.7957126527297788,
+    "team_wins": 39,
+    "team_losses": 10
+  },
+  {
     "team_id": "Gonzaga",
     "display_name": "Gonzaga",
     "conference": null,
@@ -350,17 +361,6 @@
     "avg_confidence": 0.815200578875658,
     "team_wins": 38,
     "team_losses": 9
-  },
-  {
-    "team_id": "Saint Louis",
-    "display_name": "Saint Louis",
-    "conference": null,
-    "predictions_made": 40,
-    "correct_predictions": 33,
-    "prediction_accuracy": 0.824999988079071,
-    "avg_confidence": 0.7943554684519768,
-    "team_wins": 38,
-    "team_losses": 10
   },
   {
     "team_id": "UConn",
@@ -473,6 +473,17 @@
     "team_losses": 13
   },
   {
+    "team_id": "George Mason",
+    "display_name": "George Mason",
+    "conference": null,
+    "predictions_made": 35,
+    "correct_predictions": 28,
+    "prediction_accuracy": 0.800000011920929,
+    "avg_confidence": 0.7773619209017072,
+    "team_wins": 35,
+    "team_losses": 12
+  },
+  {
     "team_id": "Texas State",
     "display_name": "Texas State",
     "conference": null,
@@ -482,6 +493,17 @@
     "avg_confidence": 0.7579998898506165,
     "team_wins": 33,
     "team_losses": 15
+  },
+  {
+    "team_id": "Duquesne",
+    "display_name": "Duquesne",
+    "conference": null,
+    "predictions_made": 20,
+    "correct_predictions": 16,
+    "prediction_accuracy": 0.800000011920929,
+    "avg_confidence": 0.780209305882454,
+    "team_wins": 27,
+    "team_losses": 20
   },
   {
     "team_id": "Old Dominion",
@@ -506,17 +528,6 @@
     "team_losses": 13
   },
   {
-    "team_id": "George Mason",
-    "display_name": "George Mason",
-    "conference": null,
-    "predictions_made": 34,
-    "correct_predictions": 27,
-    "prediction_accuracy": 0.7941176295280457,
-    "avg_confidence": 0.7752255061093498,
-    "team_wins": 34,
-    "team_losses": 12
-  },
-  {
     "team_id": "Tennessee State",
     "display_name": "Tennessee State",
     "conference": null,
@@ -537,16 +548,5 @@
     "avg_confidence": 0.7143967772523562,
     "team_wins": 28,
     "team_losses": 19
-  },
-  {
-    "team_id": "Duquesne",
-    "display_name": "Duquesne",
-    "conference": null,
-    "predictions_made": 19,
-    "correct_predictions": 15,
-    "prediction_accuracy": 0.7894737124443054,
-    "avg_confidence": 0.77653611020038,
-    "team_wins": 26,
-    "team_losses": 20
   }
 ]
