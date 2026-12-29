@@ -1,10 +1,11 @@
 {
-  "last_updated": "2026-12-29T16:36:19.876906",
+  "last_updated": "2026-12-29T19:44:45.545282",
   "database_stats": {
     "total_games": 38543,
     "games_by_status": {
-      "Scheduled": 442,
-      "Final": 38101
+      "Scheduled": 433,
+      "Final": 38102,
+      "In Progress": 8
     },
     "total_teams": 1718,
     "total_predictions": 8728
