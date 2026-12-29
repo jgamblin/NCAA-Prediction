@@ -1,5 +1,51 @@
 [
   {
+    "id": 109,
+    "date": "2026-12-29T00:00:00",
+    "bet_amount": 10.0,
+    "num_legs": 2,
+    "combined_odds": 2.0773351192474365,
+    "potential_payout": 20.773351669311523,
+    "won": null,
+    "actual_payout": 0.0,
+    "profit": null,
+    "strategy": "parlay_high_confidence_conservative",
+    "settled": false,
+    "settled_at": null,
+    "legs": [
+      {
+        "leg_number": 1,
+        "game_id": "401924864",
+        "bet_team": "Quinnipiac",
+        "opponent": "Rider",
+        "moneyline": -212,
+        "confidence": 0.8500000238418579,
+        "won": null,
+        "actual_winner": null,
+        "home_team": "Rider",
+        "away_team": "Quinnipiac",
+        "home_score": 0,
+        "away_score": 0,
+        "game_status": "Scheduled"
+      },
+      {
+        "leg_number": 2,
+        "game_id": "401921092",
+        "bet_team": "UMBC",
+        "opponent": "Coppin State",
+        "moneyline": -243,
+        "confidence": 0.8500000238418579,
+        "won": null,
+        "actual_winner": null,
+        "home_team": "UMBC",
+        "away_team": "Coppin State",
+        "home_score": 0,
+        "away_score": 0,
+        "game_status": "Scheduled"
+      }
+    ]
+  },
+  {
     "id": 108,
     "date": "2026-12-21T00:00:00",
     "bet_amount": 10.0,
