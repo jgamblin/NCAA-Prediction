@@ -1,11 +1,11 @@
 [
   {
-    "id": 109,
-    "date": "2026-12-29T00:00:00",
+    "id": 110,
+    "date": "2026-12-30T00:00:00",
     "bet_amount": 10.0,
     "num_legs": 2,
-    "combined_odds": 2.0773351192474365,
-    "potential_payout": 20.773351669311523,
+    "combined_odds": 2.612109661102295,
+    "potential_payout": 26.121097564697266,
     "won": null,
     "actual_payout": 0.0,
     "profit": null,
@@ -15,18 +15,64 @@
     "legs": [
       {
         "leg_number": 1,
+        "game_id": "401920581",
+        "bet_team": "St. John's",
+        "opponent": "Providence",
+        "moneyline": -175,
+        "confidence": 0.8411291241645813,
+        "won": null,
+        "actual_winner": null,
+        "home_team": "Providence",
+        "away_team": "St. John's",
+        "home_score": 0,
+        "away_score": 0,
+        "game_status": "Scheduled"
+      },
+      {
+        "leg_number": 2,
+        "game_id": "401920780",
+        "bet_team": "Colgate",
+        "opponent": "Bucknell",
+        "moneyline": -151,
+        "confidence": 0.8095957636833191,
+        "won": null,
+        "actual_winner": null,
+        "home_team": "Bucknell",
+        "away_team": "Colgate",
+        "home_score": 0,
+        "away_score": 0,
+        "game_status": "Scheduled"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "date": "2026-12-29T00:00:00",
+    "bet_amount": 10.0,
+    "num_legs": 2,
+    "combined_odds": 2.0773351192474365,
+    "potential_payout": 20.773351669311523,
+    "won": false,
+    "actual_payout": 0.0,
+    "profit": -10.0,
+    "strategy": "parlay_high_confidence_conservative",
+    "settled": true,
+    "settled_at": "2026-12-30T19:10:08.357015",
+    "legs": [
+      {
+        "leg_number": 1,
         "game_id": "401924864",
         "bet_team": "Quinnipiac",
         "opponent": "Rider",
         "moneyline": -212,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": true,
+        "actual_winner": "Quinnipiac",
         "home_team": "Rider",
         "away_team": "Quinnipiac",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 61,
+        "away_score": 70,
+        "game_status": "Final"
       },
       {
         "leg_number": 2,
@@ -35,13 +81,13 @@
         "opponent": "Coppin State",
         "moneyline": -243,
         "confidence": 0.8500000238418579,
-        "won": null,
-        "actual_winner": null,
+        "won": false,
+        "actual_winner": "Coppin State",
         "home_team": "UMBC",
         "away_team": "Coppin State",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 63,
+        "away_score": 75,
+        "game_status": "Final"
       }
     ]
   },
