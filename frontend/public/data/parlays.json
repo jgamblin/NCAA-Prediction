@@ -6,12 +6,12 @@
     "num_legs": 2,
     "combined_odds": 2.612109661102295,
     "potential_payout": 26.121097564697266,
-    "won": null,
+    "won": false,
     "actual_payout": 0.0,
-    "profit": null,
+    "profit": -10.0,
     "strategy": "parlay_high_confidence_conservative",
-    "settled": false,
-    "settled_at": null,
+    "settled": true,
+    "settled_at": "2026-12-31T19:39:22.690281",
     "legs": [
       {
         "leg_number": 1,
@@ -20,13 +20,13 @@
         "opponent": "Providence",
         "moneyline": -175,
         "confidence": 0.8411291241645813,
-        "won": null,
-        "actual_winner": null,
+        "won": false,
+        "actual_winner": "Providence",
         "home_team": "Providence",
         "away_team": "St. John's",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 79,
+        "away_score": 58,
+        "game_status": "Final"
       },
       {
         "leg_number": 2,
@@ -35,13 +35,13 @@
         "opponent": "Bucknell",
         "moneyline": -151,
         "confidence": 0.8095957636833191,
-        "won": null,
-        "actual_winner": null,
+        "won": true,
+        "actual_winner": "Colgate",
         "home_team": "Bucknell",
         "away_team": "Colgate",
-        "home_score": 0,
-        "away_score": 0,
-        "game_status": "Scheduled"
+        "home_score": 45,
+        "away_score": 68,
+        "game_status": "Final"
       }
     ]
   },
