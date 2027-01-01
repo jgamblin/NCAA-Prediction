@@ -1,15 +1,15 @@
 # 🏀 NCAA Basketball Predictions
 
-**Last Updated**: 2026-12-31 13:39:22 CST
-**Lineage**: config `7dd58a0bb0e2` · commit `a1ccea3`
+**Last Updated**: 2027-01-01 13:36:18 CST
+**Lineage**: config `7dd58a0bb0e2` · commit `dc70b85`
 
 ---
 
 ## 🔎 Today Snapshot
 
-- **Games Predicted Today**: 31
-- **Average Confidence**: 70.1%
-- **High (≥70%)**: 18 · **Medium (60-70%)**: 0 · **Other (<60%)**: 13
+- **Games Predicted Today**: 7
+- **Average Confidence**: 63.8%
+- **High (≥70%)**: 2 · **Medium (60-70%)**: 1 · **Other (<60%)**: 4
 
 ### 🏅 Pick Streaks
 
@@ -30,48 +30,35 @@
 
 | # | Winner | Opponent | Confidence |
 |---|--------|---------|------------|
-| 1 | **Gonzaga** | Cornell Big | 85.0% |
-| 2 | **San Diego State** | Life Pacific | 85.0% |
-| 3 | **UConn** | Butler | 85.0% |
-| 4 | **UC Irvine** | Long Beach State Beach | 85.0% |
-| 5 | **Tennessee State** | Southern Indiana | 85.0% |
-| 6 | **Southeast Missouri State** | Eastern Illinois | 83.5% |
-| 7 | **Northern Colorado** | Montana | 77.8% |
-| 8 | **Cal Poly** | UC Riverside | 77.8% |
-| 9 | **Middle Tennessee** | Jacksonville State | 77.8% |
-| 10 | **Louisiana Tech** | Coastal Carolina | 77.8% |
-| 11 | **Cal State Northridge** | Sacramento State | 77.8% |
-| 12 | **Louisiana Ragin' Cajuns** | Georgia Southern | 76.6% |
-| 13 | **North Florida Ospreys** | Abilene Christian | 76.6% |
-| 14 | **Florida International** | New Mexico State | 76.6% |
-| 15 | **Charlotte** | Florida Atlantic | 76.6% |
-| 16 | **Eastern Kentucky Colonels** | West Florida Argonauts | 76.6% |
-| 17 | **UC San Diego Tritons** | Cal State Fullerton | 72.5% |
-| 18 | **Utah Tech** | Idaho | 72.5% |
+| 1 | **Utah State** | Westminster (UT) Griffins | 85.0% |
+| 2 | **Fairfield** | Rider | 85.0% |
+
+### 📊 Medium Confidence Picks (60–70%)
+
+| # | Winner | Opponent | Confidence |
+|---|--------|---------|------------|
+| 1 | **Presbyterian** | Radford | 60.6% |
 
 ### 👀 Games to Watch
 
 | # | Matchup | Confidence | Note |
 |---|---------|------------|------|
-| 1 | Utah Valley vs Cal State Bakersfield | 57.4% | Close |
-| 2 | Weber State vs Northern Arizona | 57.4% | Close |
-| 3 | Sam Houston State vs Missouri State | 57.4% | Close |
-| 4 | UT Arlington vs Jacksonville | 57.4% | Close |
-| 5 | Charleston vs Northeastern | 57.4% | Close |
-| 6 | Montana State vs Portland State | 57.4% | Close |
-| 7 | Kennesaw State vs Western Kentucky | 57.4% | Close |
-| 8 | Eastern Washington vs Southern Utah Thunderbirds | 57.4% | Close |
+| 1 | Siena Saints vs Iona | 54.0% | Toss-Up |
+| 2 | Murray State vs Drake | 54.0% | Toss-Up |
+| 3 | Longwood vs Charleston Southern | 54.0% | Toss-Up |
+| 4 | Belmont vs UIC | 54.0% | Toss-Up |
+| 5 | Radford vs Presbyterian | 60.6% |  |
 
 ### 📈 Distribution Summary
 
-- Home Teams Favored: 2
-- Away Teams Favored: 29
+- Home Teams Favored: 1
+- Away Teams Favored: 6
 - Max Confidence: 85.0%
-- Min Confidence: 57.4%
+- Min Confidence: 54.0%
 
 ### 📋 Full Data
 
-[→ View full predictions CSV (376 rows)](data/NCAA_Game_Predictions.csv)
+[→ View full predictions CSV (358 rows)](data/NCAA_Game_Predictions.csv)
 
 ---
 
